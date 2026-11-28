@@ -546,7 +546,7 @@
             "count": 5
           },
           {
-            "value": "four",
+            "value": "sour",
             "count": 3
           },
           {
@@ -586,11 +586,11 @@
             "count": 3
           },
           {
-            "value": "slated",
+            "value": "stared",
             "count": 2
           },
           {
-            "value": "audios",
+            "value": "slated",
             "count": 2
           }
         ]
@@ -606,11 +606,11 @@
             "count": 2
           },
           {
-            "value": "watered",
+            "value": "creates",
             "count": 1
           },
           {
-            "value": "poverty",
+            "value": "drastic",
             "count": 1
           }
         ]
@@ -622,15 +622,15 @@
         "solved": 28,
         "openers": [
           {
-            "value": "puddings",
-            "count": 2
-          },
-          {
             "value": "climbers",
             "count": 2
           },
           {
-            "value": "creating",
+            "value": "puddings",
+            "count": 2
+          },
+          {
+            "value": "wavering",
             "count": 1
           }
         ]
@@ -646,11 +646,11 @@
             "count": 3
           },
           {
-            "value": "chocolate",
+            "value": "hyperbole",
             "count": 1
           },
           {
-            "value": "clumpiest",
+            "value": "picturing",
             "count": 1
           }
         ]
@@ -666,11 +666,11 @@
             "count": 3
           },
           {
-            "value": "telescopic",
+            "value": "reimbursed",
             "count": 1
           },
           {
-            "value": "flourishes",
+            "value": "allegories",
             "count": 1
           }
         ]
@@ -744,11 +744,11 @@
         "count": 81
       },
       {
-        "word": "able",
+        "word": "turntable",
         "count": 75
       },
       {
-        "word": "turntable",
+        "word": "able",
         "count": 75
       },
       {
@@ -757,11 +757,11 @@
       }
     ],
     "rarestFound": [
-      "balun",
-      "blatt",
-      "buret",
-      "ternal",
-      "labret"
+      "bluet",
+      "tatler",
+      "laer",
+      "raun",
+      "blert"
     ],
     "differentWordsFound": 225
   }
