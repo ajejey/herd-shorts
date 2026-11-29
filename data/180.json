@@ -628,11 +628,11 @@
             "count": 3
           },
           {
-            "value": "plot",
+            "value": "mask",
             "count": 2
           },
           {
-            "value": "mask",
+            "value": "game",
             "count": 2
           }
         ]
@@ -684,15 +684,15 @@
         "solved": 21,
         "openers": [
           {
-            "value": "drawing",
+            "value": "troughs",
             "count": 1
           },
           {
-            "value": "restore",
+            "value": "throats",
             "count": 1
           },
           {
-            "value": "trading",
+            "value": "castles",
             "count": 1
           }
         ]
@@ -708,11 +708,11 @@
             "count": 2
           },
           {
-            "value": "draughty",
+            "value": "strategy",
             "count": 1
           },
           {
-            "value": "friendly",
+            "value": "musicals",
             "count": 1
           }
         ]
@@ -724,15 +724,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "junkyards",
+            "value": "presented",
             "count": 1
           },
           {
-            "value": "daughters",
+            "value": "mountains",
             "count": 1
           },
           {
-            "value": "retractor",
+            "value": "overhasty",
             "count": 1
           }
         ]
@@ -744,15 +744,15 @@
         "solved": 15,
         "openers": [
           {
-            "value": "chimpanzee",
+            "value": "quarantine",
             "count": 1
           },
           {
-            "value": "eccentrics",
+            "value": "explosions",
             "count": 1
           },
           {
-            "value": "playground",
+            "value": "educations",
             "count": 1
           }
         ]
@@ -768,11 +768,11 @@
     "fewestGuesses": 1,
     "firstGuesses": [
       {
-        "value": "cat",
+        "value": "water",
         "count": 5
       },
       {
-        "value": "water",
+        "value": "cat",
         "count": 5
       },
       {
@@ -780,11 +780,11 @@
         "count": 3
       },
       {
-        "value": "fire",
+        "value": "hot",
         "count": 3
       },
       {
-        "value": "hot",
+        "value": "fire",
         "count": 3
       }
     ],
@@ -802,11 +802,11 @@
         "count": 6
       },
       {
-        "value": "people",
+        "value": "eyes",
         "count": 5
       },
       {
-        "value": "eyes",
+        "value": "people",
         "count": 5
       }
     ]
@@ -839,11 +839,11 @@
       }
     ],
     "rarestFound": [
-      "troad",
-      "tetra",
       "torta",
       "fetor",
-      "dora"
+      "terf",
+      "frate",
+      "moer"
     ],
     "differentWordsFound": 184
   }
