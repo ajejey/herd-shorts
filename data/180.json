@@ -1,0 +1,850 @@
+{
+  "day": 180,
+  "lastFinished": 180,
+  "guesstimate": [
+    {
+      "id": 59,
+      "question": "If you uncoiled the DNA from just one of your cells, about how many meters long would it be?",
+      "unit": "meters",
+      "answer": 2,
+      "fact": "It all packs into a nucleus only about six thousandths of a millimeter across.",
+      "players": 65,
+      "median": 60,
+      "exact": 5,
+      "close": 5,
+      "closeRule": "within 10%",
+      "guesses": [
+        0.3,
+        0.8,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        8,
+        10,
+        10,
+        12,
+        12,
+        15,
+        20,
+        20,
+        23,
+        25,
+        27,
+        27,
+        30,
+        48,
+        50,
+        60,
+        60,
+        81,
+        100,
+        100,
+        150,
+        150,
+        185,
+        350,
+        400,
+        500,
+        628,
+        1000,
+        1000,
+        2000,
+        2000,
+        4000,
+        5000,
+        8000,
+        10000,
+        10000,
+        10000,
+        10000,
+        12000,
+        20000,
+        40000,
+        100000,
+        100000,
+        500000,
+        1000000,
+        3000000,
+        50000000,
+        1000000000,
+        100000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 74,
+      "question": "Roughly how many red blood cells are in an adult human body?",
+      "unit": "red blood cells",
+      "answer": 25000000000000,
+      "fact": "They make up more than 80 percent of all the human cells in your body.",
+      "players": 62,
+      "median": 2000000,
+      "exact": 2,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        46,
+        100,
+        200,
+        650,
+        700,
+        1000,
+        2000,
+        2000,
+        2000,
+        2000,
+        6000,
+        10000,
+        10000,
+        12000,
+        28000,
+        50000,
+        50000,
+        50000,
+        100000,
+        100000,
+        100000,
+        120000,
+        300000,
+        350000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        4000000,
+        4500000,
+        5000000,
+        5000000,
+        5000000,
+        6000000,
+        8000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        12000000,
+        100000000,
+        153000000,
+        840000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        4000000000,
+        5000000000,
+        100000000000,
+        100000000000,
+        1000000000000,
+        2000000000000,
+        2000000000000,
+        8000000000000,
+        20000000000000,
+        25000000000000,
+        25000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 183,
+      "question": "Roughly how many square miles is Russia, the world's largest country?",
+      "unit": "square miles",
+      "answer": 6600000,
+      "fact": "That is slightly more than the whole surface area of Pluto.",
+      "players": 61,
+      "median": 2500000,
+      "exact": 1,
+      "close": 4,
+      "closeRule": "within 10%",
+      "guesses": [
+        106,
+        480,
+        500,
+        1000,
+        1600,
+        6000,
+        6000,
+        6000,
+        9000,
+        20000,
+        48000,
+        58000,
+        98453,
+        100000,
+        100000,
+        200000,
+        200000,
+        200000,
+        200000,
+        270000,
+        300000,
+        325000,
+        400000,
+        450000,
+        500000,
+        1000000,
+        1000000,
+        1100000,
+        1200000,
+        1500000,
+        2500000,
+        3000000,
+        4000000,
+        4560000,
+        5700000,
+        6000000,
+        6000000,
+        6000000,
+        6600000,
+        9000000,
+        10000000,
+        10563000,
+        15000000,
+        50000000,
+        50000000,
+        50000000,
+        50000000,
+        60000000,
+        66666666,
+        75000000,
+        100000000,
+        100000000,
+        100000000,
+        175000000,
+        250000000,
+        797009099,
+        1000000000,
+        1500000000,
+        10000000000,
+        1000000000000,
+        99999992282828
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people do when it snows.",
+    "answers": 1420,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Snowman",
+        "count": 486,
+        "pct": 34
+      },
+      {
+        "shown": "Sled",
+        "count": 143,
+        "pct": 10
+      },
+      {
+        "shown": "Snowball fight",
+        "count": 122,
+        "pct": 9
+      },
+      {
+        "shown": "Shovel",
+        "count": 120,
+        "pct": 8
+      },
+      {
+        "shown": "ski",
+        "count": 109,
+        "pct": 8
+      },
+      {
+        "shown": "snow angels",
+        "count": 97,
+        "pct": 7
+      },
+      {
+        "shown": "stay inside",
+        "count": 66,
+        "pct": 5
+      },
+      {
+        "shown": "play",
+        "count": 46,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "tp",
+      "prompt": "Toilet paper roll?",
+      "a": "Over",
+      "b": "Under",
+      "counts": [
+        265,
+        46
+      ],
+      "players": 311
+    },
+    {
+      "id": "hotdog",
+      "prompt": "Is a hot dog a sandwich?",
+      "a": "Yes, obviously",
+      "b": "Absolutely not",
+      "counts": [
+        96,
+        215
+      ],
+      "players": 311
+    },
+    {
+      "id": "fiction",
+      "prompt": "Reading?",
+      "a": "Fiction",
+      "b": "Nonfiction",
+      "counts": [
+        225,
+        86
+      ],
+      "players": 311
+    },
+    {
+      "id": "posting",
+      "prompt": "Social media?",
+      "a": "I post a lot",
+      "b": "I just scroll",
+      "counts": [
+        22,
+        289
+      ],
+      "players": 311
+    },
+    {
+      "id": "carryon",
+      "prompt": "Packing for a trip?",
+      "a": "Carry-on only",
+      "b": "Bring everything",
+      "counts": [
+        170,
+        141
+      ],
+      "players": 311
+    },
+    {
+      "id": "host",
+      "prompt": "Host or guest?",
+      "a": "Host",
+      "b": "Guest",
+      "counts": [
+        103,
+        208
+      ],
+      "players": 311
+    },
+    {
+      "id": "early",
+      "prompt": "Meetings at 8am?",
+      "a": "Get it over with",
+      "b": "Absolutely not",
+      "counts": [
+        150,
+        161
+      ],
+      "players": 311
+    }
+  ],
+  "doodle": {
+    "id": "5377294803664896",
+    "answer": "drums",
+    "key": "drums",
+    "lines": 12,
+    "strokes": [
+      [
+        107,
+        59,
+        75,
+        65,
+        36,
+        63,
+        18,
+        57,
+        9,
+        49,
+        9,
+        40,
+        14,
+        30,
+        30,
+        18,
+        45,
+        15,
+        73,
+        16,
+        109,
+        24,
+        121,
+        31,
+        124,
+        40,
+        118,
+        49,
+        101,
+        62,
+        81,
+        70
+      ],
+      [
+        10,
+        43,
+        10,
+        55,
+        1,
+        93,
+        3,
+        106,
+        13,
+        119,
+        32,
+        131,
+        55,
+        138,
+        89,
+        141,
+        110,
+        136,
+        128,
+        120,
+        126,
+        38
+      ],
+      [
+        86,
+        37,
+        143,
+        24
+      ],
+      [
+        95,
+        38,
+        85,
+        36,
+        82,
+        42,
+        83,
+        47,
+        90,
+        46,
+        97,
+        40
+      ],
+      [
+        127,
+        2,
+        118,
+        0,
+        102,
+        6,
+        67,
+        32,
+        64,
+        26,
+        58,
+        25,
+        53,
+        33,
+        56,
+        40,
+        65,
+        42,
+        71,
+        34
+      ],
+      [
+        10,
+        65,
+        29,
+        79,
+        58,
+        86,
+        107,
+        85,
+        122,
+        76
+      ],
+      [
+        0,
+        83,
+        31,
+        102,
+        69,
+        112,
+        115,
+        114,
+        129,
+        110,
+        134,
+        104
+      ],
+      [
+        4,
+        88,
+        13,
+        77,
+        22,
+        73,
+        35,
+        101,
+        40,
+        99,
+        57,
+        84,
+        72,
+        105,
+        90,
+        81,
+        98,
+        111,
+        109,
+        91,
+        114,
+        87,
+        119,
+        90,
+        130,
+        108
+      ],
+      [
+        224,
+        61,
+        188,
+        62,
+        163,
+        55,
+        158,
+        49,
+        159,
+        41,
+        166,
+        33,
+        178,
+        29,
+        203,
+        24,
+        218,
+        25,
+        231,
+        29,
+        247,
+        39,
+        250,
+        45,
+        242,
+        54,
+        214,
+        64
+      ],
+      [
+        155,
+        47,
+        156,
+        104,
+        174,
+        117,
+        201,
+        124,
+        232,
+        119,
+        254,
+        107,
+        248,
+        54
+      ],
+      [
+        160,
+        60,
+        175,
+        68,
+        211,
+        76,
+        230,
+        76,
+        248,
+        71
+      ],
+      [
+        160,
+        80,
+        174,
+        90,
+        206,
+        98,
+        228,
+        98,
+        247,
+        93
+      ]
+    ],
+    "players": 110,
+    "finished": 102,
+    "got": 100,
+    "gotByLine": [
+      2,
+      2,
+      37,
+      16,
+      9,
+      8,
+      0,
+      9,
+      6,
+      3,
+      1,
+      7
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 64,
+    "finished": 33,
+    "climbedAll": 15,
+    "rungs": [
+      {
+        "word": "mask",
+        "letters": 4,
+        "reached": 64,
+        "solved": 47,
+        "openers": [
+          {
+            "value": "star",
+            "count": 3
+          },
+          {
+            "value": "plot",
+            "count": 2
+          },
+          {
+            "value": "mask",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "power",
+        "letters": 5,
+        "reached": 44,
+        "solved": 35,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 8
+          },
+          {
+            "value": "stare",
+            "count": 3
+          },
+          {
+            "value": "adieu",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "parody",
+        "letters": 6,
+        "reached": 32,
+        "solved": 27,
+        "openers": [
+          {
+            "value": "audios",
+            "count": 3
+          },
+          {
+            "value": "trades",
+            "count": 2
+          },
+          {
+            "value": "ground",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "musical",
+        "letters": 7,
+        "reached": 27,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "drawing",
+            "count": 1
+          },
+          {
+            "value": "restore",
+            "count": 1
+          },
+          {
+            "value": "trading",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "stronger",
+        "letters": 8,
+        "reached": 21,
+        "solved": 19,
+        "openers": [
+          {
+            "value": "champion",
+            "count": 2
+          },
+          {
+            "value": "draughty",
+            "count": 1
+          },
+          {
+            "value": "friendly",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "direction",
+        "letters": 9,
+        "reached": 19,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "junkyards",
+            "count": 1
+          },
+          {
+            "value": "daughters",
+            "count": 1
+          },
+          {
+            "value": "retractor",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "greenhouse",
+        "letters": 10,
+        "reached": 16,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "chimpanzee",
+            "count": 1
+          },
+          {
+            "value": "eccentrics",
+            "count": 1
+          },
+          {
+            "value": "playground",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "blind",
+    "players": 99,
+    "found": 43,
+    "gaveUp": 19,
+    "medianGuesses": 39,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "cat",
+        "count": 5
+      },
+      {
+        "value": "water",
+        "count": 5
+      },
+      {
+        "value": "dog",
+        "count": 3
+      },
+      {
+        "value": "fire",
+        "count": 3
+      },
+      {
+        "value": "hot",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "dumb",
+        "count": 8
+      },
+      {
+        "value": "sight",
+        "count": 8
+      },
+      {
+        "value": "eye",
+        "count": 6
+      },
+      {
+        "value": "people",
+        "count": 5
+      },
+      {
+        "value": "eyes",
+        "count": 5
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "formatted",
+    "hidden": 47,
+    "players": 64,
+    "foundBigWord": 51,
+    "mostFound": [
+      {
+        "word": "form",
+        "count": 54
+      },
+      {
+        "word": "formatted",
+        "count": 51
+      },
+      {
+        "word": "mate",
+        "count": 48
+      },
+      {
+        "word": "fort",
+        "count": 47
+      },
+      {
+        "word": "formed",
+        "count": 45
+      }
+    ],
+    "rarestFound": [
+      "troad",
+      "tetra",
+      "torta",
+      "fetor",
+      "dora"
+    ],
+    "differentWordsFound": 184
+  }
+}
