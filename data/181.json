@@ -514,15 +514,15 @@
         "solved": 73,
         "openers": [
           {
-            "value": "heat",
-            "count": 2
-          },
-          {
-            "value": "lead",
-            "count": 2
-          },
-          {
             "value": "love",
+            "count": 2
+          },
+          {
+            "value": "wild",
+            "count": 2
+          },
+          {
+            "value": "dark",
             "count": 2
           }
         ]
@@ -538,11 +538,11 @@
             "count": 6
           },
           {
-            "value": "adieu",
+            "value": "build",
             "count": 2
           },
           {
-            "value": "plane",
+            "value": "house",
             "count": 2
           }
         ]
@@ -562,7 +562,7 @@
             "count": 3
           },
           {
-            "value": "player",
+            "value": "dragon",
             "count": 2
           }
         ]
@@ -574,15 +574,15 @@
         "solved": 41,
         "openers": [
           {
-            "value": "tinkers",
+            "value": "invests",
             "count": 1
           },
           {
-            "value": "planter",
+            "value": "strayed",
             "count": 1
           },
           {
-            "value": "mundane",
+            "value": "traders",
             "count": 1
           }
         ]
@@ -598,7 +598,7 @@
             "count": 3
           },
           {
-            "value": "straight",
+            "value": "strangle",
             "count": 2
           },
           {
@@ -618,11 +618,11 @@
             "count": 6
           },
           {
-            "value": "questions",
+            "value": "important",
             "count": 1
           },
           {
-            "value": "jewellery",
+            "value": "grandiose",
             "count": 1
           }
         ]
@@ -638,11 +638,11 @@
             "count": 2
           },
           {
-            "value": "psychology",
+            "value": "especially",
             "count": 1
           },
           {
-            "value": "especially",
+            "value": "psychology",
             "count": 1
           }
         ]
@@ -670,11 +670,11 @@
         "count": 4
       },
       {
-        "value": "food",
+        "value": "dog",
         "count": 3
       },
       {
-        "value": "animal",
+        "value": "house",
         "count": 3
       }
     ],
@@ -729,11 +729,11 @@
       }
     ],
     "rarestFound": [
-      "varlet",
-      "velate",
-      "avel",
-      "vela",
-      "elater"
+      "eten",
+      "elver",
+      "tela",
+      "nerval",
+      "apter"
     ],
     "differentWordsFound": 235
   }
