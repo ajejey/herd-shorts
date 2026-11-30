@@ -1,0 +1,740 @@
+{
+  "day": 181,
+  "lastFinished": 181,
+  "guesstimate": [
+    {
+      "id": 391,
+      "question": "Gangnam Style broke YouTube's view counter in 2014 by passing how many views?",
+      "unit": "views",
+      "answer": 2147483647,
+      "fact": "It is the largest number a standard 32-bit signed integer can hold.",
+      "players": 88,
+      "median": 950000000,
+      "exact": 0,
+      "close": 9,
+      "closeRule": "within 10%",
+      "guesses": [
+        1.25,
+        1.4,
+        50,
+        100,
+        200000,
+        200000,
+        1000000,
+        1000000,
+        1200000,
+        1500000,
+        2000000,
+        2000000,
+        2000000,
+        3000000,
+        5000000,
+        5000000,
+        5000000,
+        5600000,
+        8000000,
+        8000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        14000000,
+        20000000,
+        20000000,
+        25000000,
+        40000000,
+        43000000,
+        56000000,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        120000000,
+        120000000,
+        150000000,
+        180000000,
+        258000000,
+        500000000,
+        600000000,
+        900000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1073741824,
+        1200000000,
+        1500000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        3000000000,
+        4000000000,
+        5000000000,
+        5000000000,
+        6000000000,
+        8000000000,
+        8000000000,
+        9000000000,
+        50000000000,
+        200000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 42,
+      "question": "How many bones are in one human hand, including the wrist?",
+      "unit": "bones",
+      "answer": 27,
+      "fact": "Eight of them are small carpal bones packed into the wrist.",
+      "players": 87,
+      "median": 30,
+      "exact": 3,
+      "close": 15,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        6,
+        10,
+        12,
+        15,
+        15,
+        16,
+        16,
+        17,
+        18,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        21,
+        22,
+        22,
+        22,
+        23,
+        23,
+        23,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        25,
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        27,
+        27,
+        28,
+        28,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        32,
+        32,
+        32,
+        32,
+        34,
+        35,
+        35,
+        36,
+        36,
+        38,
+        39,
+        42,
+        43,
+        44,
+        45,
+        45,
+        48,
+        50,
+        50,
+        50,
+        50,
+        50,
+        51,
+        56,
+        59,
+        63,
+        75,
+        85,
+        85,
+        89,
+        150,
+        206,
+        206,
+        210,
+        236,
+        252,
+        300,
+        316
+      ],
+      "sampled": false
+    },
+    {
+      "id": 279,
+      "question": "How many runners started the first New York City Marathon in 1970?",
+      "unit": "runners",
+      "answer": 127,
+      "fact": "Only 55 finished, after four laps of Central Park.",
+      "players": 86,
+      "median": 236,
+      "exact": 0,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        5,
+        6,
+        12,
+        12,
+        15,
+        20,
+        20,
+        23,
+        30,
+        41,
+        46,
+        50,
+        50,
+        52,
+        53,
+        55,
+        57,
+        58,
+        60,
+        66,
+        80,
+        95,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        115,
+        120,
+        125,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        222,
+        250,
+        250,
+        250,
+        250,
+        250,
+        260,
+        300,
+        300,
+        300,
+        350,
+        400,
+        400,
+        500,
+        500,
+        600,
+        962,
+        1000,
+        1000,
+        1000,
+        1000,
+        1200,
+        1250,
+        1500,
+        1500,
+        3000,
+        3000,
+        5000,
+        5000,
+        5000,
+        5900,
+        8000,
+        10000,
+        10000,
+        23000,
+        40000,
+        50000,
+        100000,
+        125000,
+        150000,
+        200000,
+        215000,
+        250000,
+        100000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "What's the worst household chore?",
+    "answers": 4149,
+    "survey": false,
+    "tiles": [
+      {
+        "shown": "dishes",
+        "count": 1434,
+        "pct": 35
+      },
+      {
+        "shown": "Laundry",
+        "count": 439,
+        "pct": 11
+      },
+      {
+        "shown": "cleaning toilet",
+        "count": 310,
+        "pct": 7
+      },
+      {
+        "shown": "washing dishes",
+        "count": 304,
+        "pct": 7
+      },
+      {
+        "shown": "cleaning",
+        "count": 298,
+        "pct": 7
+      },
+      {
+        "shown": "Cleaning bathroom",
+        "count": 163,
+        "pct": 4
+      },
+      {
+        "shown": "vacuuming",
+        "count": 127,
+        "pct": 3
+      },
+      {
+        "shown": "mopping",
+        "count": 96,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "hug",
+      "prompt": "Greeting a friend?",
+      "a": "A big hug",
+      "b": "A wave works",
+      "counts": [
+        158,
+        133
+      ],
+      "players": 291
+    },
+    {
+      "id": "voicenotes",
+      "prompt": "Voice notes?",
+      "a": "Love sending them",
+      "b": "Just type it",
+      "counts": [
+        90,
+        201
+      ],
+      "players": 291
+    },
+    {
+      "id": "rainy",
+      "prompt": "A rainy day?",
+      "a": "Cozy inside",
+      "b": "Splash outside",
+      "counts": [
+        270,
+        21
+      ],
+      "players": 291
+    },
+    {
+      "id": "longhaul",
+      "prompt": "A long flight?",
+      "a": "Sleep the whole way",
+      "b": "Movie marathon",
+      "counts": [
+        117,
+        174
+      ],
+      "players": 291
+    },
+    {
+      "id": "brunch",
+      "prompt": "Brunch is…",
+      "a": "The best meal",
+      "b": "Overpriced eggs",
+      "counts": [
+        147,
+        144
+      ],
+      "players": 291
+    },
+    {
+      "id": "desk",
+      "prompt": "Your desk?",
+      "a": "Spotless",
+      "b": "Organized chaos",
+      "counts": [
+        90,
+        201
+      ],
+      "players": 291
+    },
+    {
+      "id": "laundry",
+      "prompt": "Clean laundry?",
+      "a": "Folded right away",
+      "b": "Lives on the chair",
+      "counts": [
+        141,
+        150
+      ],
+      "players": 291
+    }
+  ],
+  "doodle": {
+    "id": "5952858618855424",
+    "answer": "fork",
+    "key": "fork",
+    "lines": 5,
+    "strokes": [
+      [
+        43,
+        98,
+        47,
+        135,
+        42,
+        255
+      ],
+      [
+        42,
+        95,
+        17,
+        90,
+        9,
+        85,
+        3,
+        74,
+        0,
+        46,
+        6,
+        0
+      ],
+      [
+        45,
+        84,
+        47,
+        0
+      ],
+      [
+        45,
+        94,
+        55,
+        89,
+        70,
+        76,
+        84,
+        57,
+        87,
+        30,
+        81,
+        3
+      ],
+      [
+        53,
+        86,
+        60,
+        14
+      ]
+    ],
+    "players": 127,
+    "finished": 123,
+    "got": 121,
+    "gotByLine": [
+      0,
+      31,
+      60,
+      20,
+      10
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 97,
+    "finished": 52,
+    "climbedAll": 15,
+    "rungs": [
+      {
+        "word": "wild",
+        "letters": 4,
+        "reached": 97,
+        "solved": 73,
+        "openers": [
+          {
+            "value": "heat",
+            "count": 2
+          },
+          {
+            "value": "lead",
+            "count": 2
+          },
+          {
+            "value": "love",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "place",
+        "letters": 5,
+        "reached": 66,
+        "solved": 57,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 6
+          },
+          {
+            "value": "adieu",
+            "count": 2
+          },
+          {
+            "value": "plane",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "though",
+        "letters": 6,
+        "reached": 54,
+        "solved": 49,
+        "openers": [
+          {
+            "value": "audios",
+            "count": 3
+          },
+          {
+            "value": "places",
+            "count": 3
+          },
+          {
+            "value": "player",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "strange",
+        "letters": 7,
+        "reached": 48,
+        "solved": 41,
+        "openers": [
+          {
+            "value": "tinkers",
+            "count": 1
+          },
+          {
+            "value": "planter",
+            "count": 1
+          },
+          {
+            "value": "mundane",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "headline",
+        "letters": 8,
+        "reached": 38,
+        "solved": 28,
+        "openers": [
+          {
+            "value": "stranger",
+            "count": 3
+          },
+          {
+            "value": "straight",
+            "count": 2
+          },
+          {
+            "value": "strength",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "incumbent",
+        "letters": 9,
+        "reached": 28,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "headlines",
+            "count": 6
+          },
+          {
+            "value": "questions",
+            "count": 1
+          },
+          {
+            "value": "jewellery",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "disdainful",
+        "letters": 10,
+        "reached": 20,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "incumbents",
+            "count": 2
+          },
+          {
+            "value": "psychology",
+            "count": 1
+          },
+          {
+            "value": "especially",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "price",
+    "players": 110,
+    "found": 54,
+    "gaveUp": 14,
+    "medianGuesses": 38,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "cat",
+        "count": 6
+      },
+      {
+        "value": "ocean",
+        "count": 5
+      },
+      {
+        "value": "water",
+        "count": 4
+      },
+      {
+        "value": "food",
+        "count": 3
+      },
+      {
+        "value": "animal",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "buy",
+        "count": 23
+      },
+      {
+        "value": "purchase",
+        "count": 20
+      },
+      {
+        "value": "sale",
+        "count": 17
+      },
+      {
+        "value": "discount",
+        "count": 11
+      },
+      {
+        "value": "cost",
+        "count": 3
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "prevalent",
+    "hidden": 52,
+    "players": 93,
+    "foundBigWord": 69,
+    "mostFound": [
+      {
+        "word": "lent",
+        "count": 79
+      },
+      {
+        "word": "vent",
+        "count": 73
+      },
+      {
+        "word": "prevalent",
+        "count": 69
+      },
+      {
+        "word": "rent",
+        "count": 67
+      },
+      {
+        "word": "prevent",
+        "count": 66
+      }
+    ],
+    "rarestFound": [
+      "varlet",
+      "velate",
+      "avel",
+      "vela",
+      "elater"
+    ],
+    "differentWordsFound": 235
+  }
+}
