@@ -1,0 +1,849 @@
+{
+  "day": 182,
+  "lastFinished": 182,
+  "guesstimate": [
+    {
+      "id": 288,
+      "question": "Roughly how many pounds of milk does it take to make one pound of cheese?",
+      "unit": "pounds",
+      "answer": 10,
+      "fact": "The leftover liquid is whey, which ends up in protein powders.",
+      "players": 103,
+      "median": 10,
+      "exact": 9,
+      "close": 11,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2.5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3.5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        12,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        15,
+        15,
+        15,
+        15,
+        16,
+        18,
+        25,
+        26,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        32,
+        34,
+        34,
+        40,
+        45,
+        45,
+        50,
+        50,
+        50,
+        54,
+        60,
+        60,
+        67,
+        75,
+        100,
+        100,
+        100,
+        200,
+        264,
+        450
+      ],
+      "sampled": false
+    },
+    {
+      "id": 90,
+      "question": "Roughly how many miles can a migrating monarch butterfly travel?",
+      "unit": "miles",
+      "answer": 3000,
+      "fact": "No single monarch makes the round trip; it takes several generations.",
+      "players": 103,
+      "median": 500,
+      "exact": 2,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        4,
+        4,
+        5,
+        9,
+        10,
+        12,
+        13,
+        15,
+        20,
+        20,
+        20,
+        20,
+        24,
+        30,
+        30,
+        30,
+        35,
+        35,
+        35,
+        40,
+        46,
+        47,
+        50,
+        50,
+        60,
+        80,
+        89,
+        90,
+        100,
+        100,
+        120,
+        142,
+        150,
+        150,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        250,
+        250,
+        300,
+        300,
+        300,
+        350,
+        350,
+        350,
+        500,
+        500,
+        500,
+        500,
+        540,
+        543,
+        562,
+        588,
+        600,
+        700,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1200,
+        1250,
+        1500,
+        1850,
+        2000,
+        2000,
+        2000,
+        2000,
+        2000,
+        2500,
+        3000,
+        3000,
+        3892,
+        4000,
+        4000,
+        4000,
+        4500,
+        5000,
+        5000,
+        8000,
+        10000,
+        10000,
+        10000,
+        19486,
+        25000,
+        30000,
+        100000,
+        400000,
+        500000,
+        1000000,
+        2000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 202,
+      "question": "In what year was William Shakespeare born?",
+      "unit": "year",
+      "answer": 1564,
+      "fact": "He is the first known writer to use hundreds of English words, like \"eyeball\".",
+      "players": 100,
+      "median": 1652,
+      "exact": 5,
+      "close": 8,
+      "closeRule": "within 2 years",
+      "guesses": [
+        1234,
+        1358,
+        1368,
+        1400,
+        1432,
+        1433,
+        1434,
+        1450,
+        1460,
+        1463,
+        1465,
+        1472,
+        1512,
+        1520,
+        1530,
+        1530,
+        1532,
+        1542,
+        1547,
+        1560,
+        1561,
+        1561,
+        1563,
+        1564,
+        1564,
+        1564,
+        1564,
+        1564,
+        1565,
+        1566,
+        1568,
+        1574,
+        1589,
+        1598,
+        1600,
+        1600,
+        1604,
+        1610,
+        1620,
+        1620,
+        1623,
+        1627,
+        1631,
+        1643,
+        1647,
+        1649,
+        1650,
+        1650,
+        1650,
+        1650,
+        1654,
+        1658,
+        1678,
+        1680,
+        1691,
+        1705,
+        1722,
+        1730,
+        1732,
+        1734,
+        1740,
+        1740,
+        1746,
+        1753,
+        1756,
+        1757,
+        1765,
+        1780,
+        1786,
+        1789,
+        1799,
+        1805,
+        1817,
+        1818,
+        1818,
+        1823,
+        1823,
+        1823,
+        1828,
+        1837,
+        1845,
+        1850,
+        1850,
+        1860,
+        1863,
+        1867,
+        1873,
+        1875,
+        1880,
+        1889,
+        1890,
+        1893,
+        1898,
+        1910,
+        1930,
+        1935,
+        1950,
+        1952,
+        1961,
+        1978
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people wear to stay warm.",
+    "answers": 1179,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Coat",
+        "count": 367,
+        "pct": 31
+      },
+      {
+        "shown": "Jacket",
+        "count": 310,
+        "pct": 26
+      },
+      {
+        "shown": "sweater",
+        "count": 154,
+        "pct": 13
+      },
+      {
+        "shown": "Scarf",
+        "count": 72,
+        "pct": 6
+      },
+      {
+        "shown": "Hat",
+        "count": 49,
+        "pct": 4
+      },
+      {
+        "shown": "gloves",
+        "count": 46,
+        "pct": 4
+      },
+      {
+        "shown": "Hoodies",
+        "count": 35,
+        "pct": 3
+      },
+      {
+        "shown": "socks",
+        "count": 19,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "iced",
+      "prompt": "Iced coffee in winter?",
+      "a": "Iced, always",
+      "b": "Hot, obviously",
+      "counts": [
+        156,
+        263
+      ],
+      "players": 419
+    },
+    {
+      "id": "snooze",
+      "prompt": "Snooze button?",
+      "a": "Up at the first alarm",
+      "b": "Snooze five times",
+      "counts": [
+        206,
+        213
+      ],
+      "players": 419
+    },
+    {
+      "id": "worklunch",
+      "prompt": "Lunch at work?",
+      "a": "With the team",
+      "b": "Alone, in peace",
+      "counts": [
+        135,
+        284
+      ],
+      "players": 419
+    },
+    {
+      "id": "upgrade",
+      "prompt": "New phone?",
+      "a": "Every year",
+      "b": "When it breaks",
+      "counts": [
+        27,
+        392
+      ],
+      "players": 419
+    },
+    {
+      "id": "askway",
+      "prompt": "Lost in a new city?",
+      "a": "Check the map",
+      "b": "Ask a local",
+      "counts": [
+        330,
+        89
+      ],
+      "players": 419
+    },
+    {
+      "id": "gifts",
+      "prompt": "Gifts for you?",
+      "a": "Surprise me",
+      "b": "Send a wish list",
+      "counts": [
+        255,
+        164
+      ],
+      "players": 419
+    },
+    {
+      "id": "karaoke",
+      "prompt": "Karaoke?",
+      "a": "Hand me the mic",
+      "b": "I’ll watch",
+      "counts": [
+        145,
+        274
+      ],
+      "players": 419
+    }
+  ],
+  "doodle": {
+    "id": "5992036807213056",
+    "answer": "hammer",
+    "key": "hammer",
+    "lines": 7,
+    "strokes": [
+      [
+        89,
+        21,
+        76,
+        26,
+        37,
+        27,
+        31,
+        7,
+        25,
+        2,
+        11,
+        0,
+        4,
+        15,
+        0,
+        63,
+        3,
+        69,
+        16,
+        76,
+        24,
+        71,
+        32,
+        57,
+        34,
+        15
+      ],
+      [
+        20,
+        76,
+        56,
+        58,
+        81,
+        58
+      ],
+      [
+        96,
+        58,
+        123,
+        38,
+        148,
+        31,
+        178,
+        32,
+        192,
+        44,
+        201,
+        56
+      ],
+      [
+        107,
+        23,
+        111,
+        14,
+        130,
+        4,
+        150,
+        0,
+        177,
+        0,
+        184,
+        2,
+        192,
+        12,
+        202,
+        36
+      ],
+      [
+        92,
+        11,
+        88,
+        21,
+        85,
+        97,
+        85,
+        177,
+        81,
+        198,
+        83,
+        204
+      ],
+      [
+        118,
+        51,
+        115,
+        63,
+        115,
+        174,
+        125,
+        252,
+        118,
+        255,
+        84,
+        255,
+        77,
+        252,
+        75,
+        246,
+        76,
+        231,
+        88,
+        194
+      ],
+      [
+        98,
+        6,
+        110,
+        1
+      ]
+    ],
+    "players": 172,
+    "finished": 163,
+    "got": 163,
+    "gotByLine": [
+      17,
+      3,
+      8,
+      3,
+      50,
+      64,
+      18
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 121,
+    "finished": 53,
+    "climbedAll": 21,
+    "rungs": [
+      {
+        "word": "rule",
+        "letters": 4,
+        "reached": 121,
+        "solved": 106,
+        "openers": [
+          {
+            "value": "rule",
+            "count": 3
+          },
+          {
+            "value": "read",
+            "count": 3
+          },
+          {
+            "value": "heat",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "snail",
+        "letters": 5,
+        "reached": 97,
+        "solved": 88,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 9
+          },
+          {
+            "value": "stare",
+            "count": 4
+          },
+          {
+            "value": "train",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "word": "intent",
+        "letters": 6,
+        "reached": 80,
+        "solved": 58,
+        "openers": [
+          {
+            "value": "snails",
+            "count": 2
+          },
+          {
+            "value": "monkey",
+            "count": 2
+          },
+          {
+            "value": "champs",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "fifteen",
+        "letters": 7,
+        "reached": 54,
+        "solved": 39,
+        "openers": [
+          {
+            "value": "planets",
+            "count": 2
+          },
+          {
+            "value": "sparkle",
+            "count": 2
+          },
+          {
+            "value": "staring",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "preserve",
+        "letters": 8,
+        "reached": 37,
+        "solved": 32,
+        "openers": [
+          {
+            "value": "sparkles",
+            "count": 2
+          },
+          {
+            "value": "educated",
+            "count": 1
+          },
+          {
+            "value": "holidays",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "microwave",
+        "letters": 9,
+        "reached": 30,
+        "solved": 24,
+        "openers": [
+          {
+            "value": "sparkling",
+            "count": 3
+          },
+          {
+            "value": "happiness",
+            "count": 2
+          },
+          {
+            "value": "calculate",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "stinginess",
+        "letters": 10,
+        "reached": 24,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "microwaves",
+            "count": 8
+          },
+          {
+            "value": "camouflage",
+            "count": 2
+          },
+          {
+            "value": "managerial",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "thrill",
+    "players": 147,
+    "found": 56,
+    "gaveUp": 36,
+    "medianGuesses": 42,
+    "fewestGuesses": 8,
+    "firstGuesses": [
+      {
+        "value": "ocean",
+        "count": 7
+      },
+      {
+        "value": "food",
+        "count": 6
+      },
+      {
+        "value": "dog",
+        "count": 6
+      },
+      {
+        "value": "water",
+        "count": 6
+      },
+      {
+        "value": "hot",
+        "count": 5
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "exciting",
+        "count": 16
+      },
+      {
+        "value": "pleasure",
+        "count": 15
+      },
+      {
+        "value": "excitement",
+        "count": 14
+      },
+      {
+        "value": "delight",
+        "count": 10
+      },
+      {
+        "value": "adventure",
+        "count": 8
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "selective",
+    "hidden": 26,
+    "players": 87,
+    "foundBigWord": 65,
+    "mostFound": [
+      {
+        "word": "live",
+        "count": 72
+      },
+      {
+        "word": "select",
+        "count": 67
+      },
+      {
+        "word": "selective",
+        "count": 65
+      },
+      {
+        "word": "vile",
+        "count": 55
+      },
+      {
+        "word": "lives",
+        "count": 54
+      }
+    ],
+    "rarestFound": [
+      "evet",
+      "cetes",
+      "eisel",
+      "vlei",
+      "vesicle"
+    ],
+    "differentWordsFound": 143
+  }
+}
