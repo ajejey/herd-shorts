@@ -623,15 +623,15 @@
         "solved": 106,
         "openers": [
           {
-            "value": "love",
-            "count": 3
-          },
-          {
             "value": "rule",
             "count": 3
           },
           {
-            "value": "play",
+            "value": "read",
+            "count": 3
+          },
+          {
+            "value": "hard",
             "count": 3
           }
         ]
@@ -651,7 +651,7 @@
             "count": 4
           },
           {
-            "value": "stare",
+            "value": "train",
             "count": 4
           }
         ]
@@ -663,11 +663,11 @@
         "solved": 58,
         "openers": [
           {
-            "value": "monkey",
+            "value": "champs",
             "count": 2
           },
           {
-            "value": "champs",
+            "value": "snails",
             "count": 2
           },
           {
@@ -687,11 +687,11 @@
             "count": 2
           },
           {
-            "value": "staring",
+            "value": "planets",
             "count": 2
           },
           {
-            "value": "planets",
+            "value": "clothes",
             "count": 2
           }
         ]
@@ -707,11 +707,11 @@
             "count": 2
           },
           {
-            "value": "yourself",
+            "value": "waterski",
             "count": 1
           },
           {
-            "value": "brighter",
+            "value": "splendor",
             "count": 1
           }
         ]
@@ -771,11 +771,11 @@
         "count": 7
       },
       {
-        "value": "food",
+        "value": "water",
         "count": 6
       },
       {
-        "value": "water",
+        "value": "food",
         "count": 6
       },
       {
@@ -833,16 +833,16 @@
         "count": 55
       },
       {
-        "word": "lives",
+        "word": "tile",
         "count": 54
       }
     ],
     "rarestFound": [
-      "istle",
-      "vlei",
-      "telic",
-      "vesicle",
-      "evet"
+      "evites",
+      "cits",
+      "cetes",
+      "seelie",
+      "telic"
     ],
     "differentWordsFound": 143
   }
