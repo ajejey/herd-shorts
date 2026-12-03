@@ -1,0 +1,853 @@
+{
+  "day": 184,
+  "lastFinished": 184,
+  "guesstimate": [
+    {
+      "id": 371,
+      "question": "Roughly how many languages are spoken in the world today?",
+      "unit": "languages",
+      "answer": 7000,
+      "fact": "About 40 percent of them are endangered.",
+      "players": 111,
+      "median": 391,
+      "exact": 2,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        7,
+        9,
+        30,
+        45,
+        48,
+        50,
+        53,
+        54,
+        67,
+        82,
+        87,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        102,
+        110,
+        115,
+        120,
+        127,
+        130,
+        137,
+        145,
+        150,
+        150,
+        162,
+        164,
+        168,
+        174,
+        183,
+        185,
+        190,
+        198,
+        200,
+        200,
+        200,
+        216,
+        219,
+        223,
+        249,
+        250,
+        250,
+        250,
+        255,
+        280,
+        300,
+        313,
+        317,
+        350,
+        350,
+        386,
+        391,
+        400,
+        400,
+        415,
+        428,
+        500,
+        500,
+        500,
+        500,
+        570,
+        617,
+        645,
+        760,
+        800,
+        900,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1200,
+        1200,
+        1500,
+        1500,
+        1600,
+        1800,
+        2000,
+        2005,
+        2035,
+        2300,
+        3000,
+        3000,
+        3000,
+        4500,
+        5000,
+        5000,
+        5481,
+        5487,
+        5600,
+        7000,
+        7000,
+        7170,
+        8000,
+        10000,
+        12000,
+        14000,
+        15600,
+        20000,
+        23000,
+        200000,
+        1000000,
+        7000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 305,
+      "question": "Roughly how many Scoville units does a ghost pepper measure?",
+      "unit": "Scoville units",
+      "answer": 1000000,
+      "fact": "In 2007 it was named the world's hottest chili pepper.",
+      "players": 108,
+      "median": 12500,
+      "exact": 11,
+      "close": 12,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        7,
+        7,
+        9,
+        9,
+        10,
+        10,
+        10,
+        11,
+        12,
+        12,
+        14,
+        20,
+        23,
+        25,
+        27,
+        34,
+        42,
+        49,
+        52,
+        98,
+        100,
+        100,
+        100,
+        100,
+        110,
+        120,
+        200,
+        200,
+        258,
+        300,
+        350,
+        364,
+        562,
+        700,
+        900,
+        1000,
+        1500,
+        2500,
+        3000,
+        4000,
+        4000,
+        4000,
+        4500,
+        6000,
+        7000,
+        7777,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        15000,
+        18000,
+        20000,
+        30000,
+        30000,
+        55000,
+        60000,
+        60000,
+        70000,
+        99000,
+        100000,
+        150000,
+        150000,
+        175000,
+        250000,
+        280000,
+        400000,
+        800000,
+        850000,
+        900000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1200000,
+        1200000,
+        1400000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        2500000,
+        4500000,
+        5600000,
+        9000000,
+        9200000,
+        10000000,
+        10000000,
+        10000000,
+        12000000,
+        20000000,
+        65000000,
+        3000000000,
+        7000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 54,
+      "question": "Roughly how much does an adult human brain weigh, in pounds?",
+      "unit": "pounds",
+      "answer": 3,
+      "fact": "About 60 percent of the brain's dry weight is fat.",
+      "players": 106,
+      "median": 8,
+      "exact": 14,
+      "close": 14,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        1.2,
+        1.43,
+        1.7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2.5,
+        2.6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3.5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4.5,
+        5,
+        5,
+        5,
+        5,
+        5.5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7.5,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        16,
+        18,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        22,
+        23,
+        23,
+        24,
+        24,
+        25,
+        25,
+        27,
+        30,
+        36,
+        39,
+        39,
+        50,
+        78,
+        80,
+        83,
+        150,
+        400,
+        400,
+        500,
+        500,
+        500,
+        2000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people put on a Christmas tree.",
+    "answers": 1585,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "ornaments",
+        "count": 570,
+        "pct": 36
+      },
+      {
+        "shown": "star",
+        "count": 563,
+        "pct": 36
+      },
+      {
+        "shown": "Lights",
+        "count": 160,
+        "pct": 10
+      },
+      {
+        "shown": "balls",
+        "count": 53,
+        "pct": 3
+      },
+      {
+        "shown": "Presents",
+        "count": 40,
+        "pct": 3
+      },
+      {
+        "shown": "Angel",
+        "count": 25,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "olives",
+      "prompt": "Olives?",
+      "a": "On everything",
+      "b": "Pick them off",
+      "counts": [
+        160,
+        270
+      ],
+      "players": 430
+    },
+    {
+      "id": "petsbed",
+      "prompt": "Pets on the bed?",
+      "a": "Of course",
+      "b": "Never",
+      "counts": [
+        312,
+        118
+      ],
+      "players": 430
+    },
+    {
+      "id": "cruise",
+      "prompt": "A cruise?",
+      "a": "Dream vacation",
+      "b": "Floating nightmare",
+      "counts": [
+        199,
+        231
+      ],
+      "players": 430
+    },
+    {
+      "id": "officeparty",
+      "prompt": "Office holiday party?",
+      "a": "Wouldn’t miss it",
+      "b": "A polite 30 minutes",
+      "counts": [
+        139,
+        291
+      ],
+      "players": 430
+    },
+    {
+      "id": "smalltalk",
+      "prompt": "Small talk?",
+      "a": "I’m great at it",
+      "b": "Skip to the real stuff",
+      "counts": [
+        160,
+        270
+      ],
+      "players": 430
+    },
+    {
+      "id": "aiemails",
+      "prompt": "Let AI write your emails?",
+      "a": "Yes, saves time",
+      "b": "I write my own",
+      "counts": [
+        136,
+        294
+      ],
+      "players": 430
+    },
+    {
+      "id": "vacationmail",
+      "prompt": "Work messages on vacation?",
+      "a": "A quick check",
+      "b": "Fully offline",
+      "counts": [
+        194,
+        236
+      ],
+      "players": 430
+    }
+  ],
+  "doodle": {
+    "id": "5294503571226624",
+    "answer": "mushroom",
+    "key": "mushroom",
+    "lines": 8,
+    "strokes": [
+      [
+        86,
+        246,
+        92,
+        235,
+        100,
+        175,
+        100,
+        126,
+        97,
+        114
+      ],
+      [
+        136,
+        236,
+        133,
+        208,
+        135,
+        144,
+        155,
+        92
+      ],
+      [
+        84,
+        95,
+        124,
+        120,
+        167,
+        123
+      ],
+      [
+        3,
+        122,
+        0,
+        110,
+        2,
+        92,
+        12,
+        67,
+        21,
+        49,
+        51,
+        20,
+        103,
+        1,
+        155,
+        0,
+        169,
+        2,
+        204,
+        15,
+        230,
+        30,
+        240,
+        44,
+        249,
+        82,
+        248,
+        130
+      ],
+      [
+        9,
+        84,
+        7,
+        152
+      ],
+      [
+        25,
+        141,
+        25,
+        141
+      ],
+      [
+        18,
+        113,
+        22,
+        120,
+        46,
+        122,
+        63,
+        98,
+        72,
+        94,
+        97,
+        95,
+        113,
+        104
+      ],
+      [
+        158,
+        119,
+        160,
+        105,
+        169,
+        98,
+        180,
+        95,
+        229,
+        97,
+        249,
+        107,
+        255,
+        114
+      ]
+    ],
+    "players": 185,
+    "finished": 162,
+    "got": 96,
+    "gotByLine": [
+      1,
+      1,
+      1,
+      28,
+      10,
+      2,
+      16,
+      37
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 111,
+    "finished": 68,
+    "climbedAll": 23,
+    "rungs": [
+      {
+        "word": "miss",
+        "letters": 4,
+        "reached": 111,
+        "solved": 75,
+        "openers": [
+          {
+            "value": "star",
+            "count": 5
+          },
+          {
+            "value": "spot",
+            "count": 4
+          },
+          {
+            "value": "miss",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "terse",
+        "letters": 5,
+        "reached": 69,
+        "solved": 61,
+        "openers": [
+          {
+            "value": "stare",
+            "count": 5
+          },
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "adieu",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "circle",
+        "letters": 6,
+        "reached": 58,
+        "solved": 47,
+        "openers": [
+          {
+            "value": "trades",
+            "count": 2
+          },
+          {
+            "value": "please",
+            "count": 2
+          },
+          {
+            "value": "streak",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "restart",
+        "letters": 7,
+        "reached": 47,
+        "solved": 43,
+        "openers": [
+          {
+            "value": "strange",
+            "count": 1
+          },
+          {
+            "value": "flowers",
+            "count": 1
+          },
+          {
+            "value": "cleared",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "approach",
+        "letters": 8,
+        "reached": 43,
+        "solved": 35,
+        "openers": [
+          {
+            "value": "restarts",
+            "count": 2
+          },
+          {
+            "value": "learners",
+            "count": 1
+          },
+          {
+            "value": "resinate",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "patronage",
+        "letters": 9,
+        "reached": 34,
+        "solved": 30,
+        "openers": [
+          {
+            "value": "picturing",
+            "count": 2
+          },
+          {
+            "value": "education",
+            "count": 2
+          },
+          {
+            "value": "avalanche",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "speculator",
+        "letters": 10,
+        "reached": 29,
+        "solved": 23,
+        "openers": [
+          {
+            "value": "patronages",
+            "count": 3
+          },
+          {
+            "value": "questioned",
+            "count": 1
+          },
+          {
+            "value": "tastefully",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "matter",
+    "players": 167,
+    "found": 23,
+    "gaveUp": 75,
+    "medianGuesses": 62,
+    "fewestGuesses": 2,
+    "firstGuesses": [
+      {
+        "value": "sea",
+        "count": 11
+      },
+      {
+        "value": "water",
+        "count": 8
+      },
+      {
+        "value": "ocean",
+        "count": 8
+      },
+      {
+        "value": "person",
+        "count": 7
+      },
+      {
+        "value": "hot",
+        "count": 7
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "fact",
+        "count": 11
+      },
+      {
+        "value": "reason",
+        "count": 6
+      },
+      {
+        "value": "regardless",
+        "count": 6
+      },
+      {
+        "value": "understand",
+        "count": 3
+      },
+      {
+        "value": "particular",
+        "count": 3
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "worthless",
+    "hidden": 73,
+    "players": 108,
+    "foundBigWord": 97,
+    "mostFound": [
+      {
+        "word": "worth",
+        "count": 101
+      },
+      {
+        "word": "less",
+        "count": 101
+      },
+      {
+        "word": "worthless",
+        "count": 97
+      },
+      {
+        "word": "rest",
+        "count": 76
+      },
+      {
+        "word": "west",
+        "count": 61
+      }
+    ],
+    "rarestFound": [
+      "sowth",
+      "wero",
+      "towser",
+      "toshers",
+      "tosher"
+    ],
+    "differentWordsFound": 309
+  }
+}
