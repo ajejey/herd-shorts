@@ -667,15 +667,15 @@
         "solved": 47,
         "openers": [
           {
-            "value": "trades",
-            "count": 2
-          },
-          {
-            "value": "please",
-            "count": 2
-          },
-          {
             "value": "streak",
+            "count": 2
+          },
+          {
+            "value": "thinks",
+            "count": 2
+          },
+          {
+            "value": "trades",
             "count": 2
           }
         ]
@@ -687,15 +687,15 @@
         "solved": 43,
         "openers": [
           {
-            "value": "strange",
+            "value": "picture",
             "count": 1
           },
           {
-            "value": "flowers",
+            "value": "plowers",
             "count": 1
           },
           {
-            "value": "cleared",
+            "value": "seether",
             "count": 1
           }
         ]
@@ -711,11 +711,11 @@
             "count": 2
           },
           {
-            "value": "learners",
+            "value": "preheats",
             "count": 1
           },
           {
-            "value": "resinate",
+            "value": "entrance",
             "count": 1
           }
         ]
@@ -727,15 +727,15 @@
         "solved": 30,
         "openers": [
           {
-            "value": "picturing",
-            "count": 2
-          },
-          {
             "value": "education",
             "count": 2
           },
           {
-            "value": "avalanche",
+            "value": "picturing",
+            "count": 2
+          },
+          {
+            "value": "flighting",
             "count": 1
           }
         ]
@@ -751,11 +751,11 @@
             "count": 3
           },
           {
-            "value": "questioned",
+            "value": "preventing",
             "count": 1
           },
           {
-            "value": "tastefully",
+            "value": "deflowered",
             "count": 1
           }
         ]
@@ -775,15 +775,15 @@
         "count": 11
       },
       {
-        "value": "water",
-        "count": 8
-      },
-      {
         "value": "ocean",
         "count": 8
       },
       {
-        "value": "person",
+        "value": "water",
+        "count": 8
+      },
+      {
+        "value": "food",
         "count": 7
       },
       {
@@ -797,19 +797,19 @@
         "count": 11
       },
       {
-        "value": "reason",
-        "count": 6
-      },
-      {
         "value": "regardless",
         "count": 6
       },
       {
-        "value": "understand",
-        "count": 3
+        "value": "reason",
+        "count": 6
       },
       {
         "value": "particular",
+        "count": 3
+      },
+      {
+        "value": "understand",
         "count": 3
       }
     ]
@@ -821,11 +821,11 @@
     "foundBigWord": 97,
     "mostFound": [
       {
-        "word": "worth",
+        "word": "less",
         "count": 101
       },
       {
-        "word": "less",
+        "word": "worth",
         "count": 101
       },
       {
@@ -842,11 +842,11 @@
       }
     ],
     "rarestFound": [
-      "sowth",
-      "wero",
-      "towser",
-      "toshers",
-      "tosher"
+      "ostlers",
+      "hostlers",
+      "estro",
+      "helot",
+      "rhos"
     ],
     "differentWordsFound": 309
   }
