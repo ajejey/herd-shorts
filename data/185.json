@@ -931,11 +931,11 @@
             "count": 4
           },
           {
-            "value": "rate",
+            "value": "pear",
             "count": 3
           },
           {
-            "value": "pear",
+            "value": "play",
             "count": 3
           }
         ]
@@ -951,11 +951,11 @@
             "count": 7
           },
           {
-            "value": "train",
+            "value": "house",
             "count": 3
           },
           {
-            "value": "crane",
+            "value": "adieu",
             "count": 3
           }
         ]
@@ -975,7 +975,7 @@
             "count": 2
           },
           {
-            "value": "trials",
+            "value": "stared",
             "count": 2
           }
         ]
@@ -991,11 +991,11 @@
             "count": 4
           },
           {
-            "value": "blasted",
+            "value": "exposer",
             "count": 1
           },
           {
-            "value": "roasted",
+            "value": "hamburg",
             "count": 1
           }
         ]
@@ -1015,7 +1015,7 @@
             "count": 2
           },
           {
-            "value": "sneakily",
+            "value": "mountain",
             "count": 1
           }
         ]
@@ -1031,11 +1031,11 @@
             "count": 2
           },
           {
-            "value": "enchanted",
+            "value": "automated",
             "count": 1
           },
           {
-            "value": "education",
+            "value": "aptitudes",
             "count": 1
           }
         ]
@@ -1051,11 +1051,11 @@
             "count": 6
           },
           {
-            "value": "managerial",
+            "value": "technology",
             "count": 2
           },
           {
-            "value": "technology",
+            "value": "managerial",
             "count": 2
           }
         ]
@@ -1079,11 +1079,11 @@
         "count": 8
       },
       {
-        "value": "animal",
+        "value": "sea",
         "count": 7
       },
       {
-        "value": "sea",
+        "value": "animal",
         "count": 7
       },
       {
@@ -1142,11 +1142,11 @@
       }
     ],
     "rarestFound": [
-      "preace",
-      "petre",
-      "toecap",
-      "peart",
-      "recta"
+      "rato",
+      "cartop",
+      "copra",
+      "recto",
+      "prao"
     ],
     "differentWordsFound": 154
   }
