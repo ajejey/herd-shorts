@@ -1,0 +1,811 @@
+{
+  "day": 186,
+  "lastFinished": 186,
+  "guesstimate": [
+    {
+      "id": 96,
+      "question": "How many gallons of water can a very thirsty camel drink in about 13 minutes?",
+      "unit": "gallons",
+      "answer": 30,
+      "fact": "Its humps store fat, not water.",
+      "players": 94,
+      "median": 20,
+      "exact": 8,
+      "close": 10,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        12,
+        12,
+        12,
+        13,
+        13,
+        14,
+        15,
+        15,
+        15,
+        16,
+        17,
+        20,
+        20,
+        20,
+        20,
+        20,
+        21,
+        23,
+        24,
+        25,
+        25,
+        26,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        32,
+        32,
+        34,
+        35,
+        39,
+        45,
+        45,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        60,
+        60,
+        67,
+        75,
+        80,
+        80,
+        80,
+        88,
+        123,
+        125,
+        130,
+        200,
+        400,
+        600,
+        1000,
+        1000,
+        5600
+      ],
+      "sampled": false
+    },
+    {
+      "id": 120,
+      "question": "Roughly how many miles does light travel in one second?",
+      "unit": "miles",
+      "answer": 186000,
+      "fact": "That is fast enough to circle the Earth about seven and a half times.",
+      "players": 91,
+      "median": 200000,
+      "exact": 4,
+      "close": 9,
+      "closeRule": "within 10%",
+      "guesses": [
+        0.0001,
+        1,
+        1.2,
+        10,
+        20,
+        20,
+        30,
+        32,
+        35,
+        42,
+        60,
+        100,
+        100,
+        100,
+        180,
+        300,
+        500,
+        700,
+        1000,
+        2000,
+        2500,
+        5000,
+        6000,
+        7777,
+        9000,
+        10000,
+        10000,
+        10000,
+        11000,
+        18000,
+        24000,
+        45000,
+        54000,
+        84000,
+        100000,
+        100000,
+        100000,
+        100000,
+        140000,
+        180000,
+        186000,
+        186000,
+        186000,
+        186000,
+        186282,
+        200000,
+        200000,
+        200000,
+        285000,
+        330000,
+        387000,
+        392000,
+        400000,
+        480000,
+        500000,
+        500000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        2000000,
+        2000000,
+        3000000,
+        3000000,
+        5000000,
+        10000000,
+        10000000,
+        27000000,
+        50000000,
+        80000000,
+        150000000,
+        300000000,
+        600000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1250000000,
+        2000000000,
+        3000000000,
+        3600000000,
+        7000000999,
+        8000000000,
+        10000000000,
+        10000000000,
+        20000000000,
+        1999999999999
+      ],
+      "sampled": false
+    },
+    {
+      "id": 312,
+      "question": "Roughly how many years old is the oldest known bread, found in Jordan?",
+      "unit": "years",
+      "answer": 14400,
+      "fact": "Hunter-gatherers baked it thousands of years before farming began.",
+      "players": 88,
+      "median": 4275,
+      "exact": 1,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        10,
+        50,
+        50,
+        83,
+        84,
+        100,
+        100,
+        105,
+        120,
+        120,
+        126,
+        158,
+        200,
+        250,
+        250,
+        400,
+        450,
+        540,
+        700,
+        800,
+        800,
+        800,
+        1000,
+        1200,
+        1200,
+        1235,
+        1500,
+        1500,
+        2000,
+        2000,
+        2000,
+        2026,
+        2100,
+        2200,
+        2500,
+        3000,
+        3000,
+        3000,
+        3500,
+        4000,
+        4000,
+        4000,
+        4000,
+        4050,
+        4500,
+        4500,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        6000,
+        6000,
+        6000,
+        6000,
+        6000,
+        8000,
+        8000,
+        10000,
+        10000,
+        10000,
+        10000,
+        11000,
+        14000,
+        14000,
+        14400,
+        20000,
+        25000,
+        40000,
+        40000,
+        50000,
+        70000,
+        90000,
+        100000,
+        100000,
+        100000,
+        150000,
+        198765,
+        200000,
+        200000,
+        200000,
+        500000,
+        800000,
+        1000000,
+        1000000,
+        1200000,
+        5000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "What's the most overrated food?",
+    "answers": 4094,
+    "survey": false,
+    "tiles": [
+      {
+        "shown": "pizza",
+        "count": 1844,
+        "pct": 45
+      },
+      {
+        "shown": "Sushi",
+        "count": 395,
+        "pct": 10
+      },
+      {
+        "shown": "burger",
+        "count": 384,
+        "pct": 9
+      },
+      {
+        "shown": "Pasta",
+        "count": 232,
+        "pct": 6
+      },
+      {
+        "shown": "Steak",
+        "count": 113,
+        "pct": 3
+      },
+      {
+        "shown": "Hot dogs",
+        "count": 67,
+        "pct": 2
+      },
+      {
+        "shown": "fries",
+        "count": 62,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "cancelled",
+      "prompt": "Plans get cancelled. You feel…",
+      "a": "Relieved",
+      "b": "Disappointed",
+      "counts": [
+        225,
+        149
+      ],
+      "players": 374
+    },
+    {
+      "id": "bonus",
+      "prompt": "A bonus lands. You…",
+      "a": "Save it",
+      "b": "Treat yourself",
+      "counts": [
+        197,
+        177
+      ],
+      "players": 374
+    },
+    {
+      "id": "gamenight",
+      "prompt": "Game night?",
+      "a": "Play to win",
+      "b": "Just for fun",
+      "counts": [
+        198,
+        176
+      ],
+      "players": 374
+    },
+    {
+      "id": "souvenir",
+      "prompt": "Souvenirs?",
+      "a": "Always buy some",
+      "b": "Photos are enough",
+      "counts": [
+        195,
+        179
+      ],
+      "players": 374
+    },
+    {
+      "id": "dishwasher",
+      "prompt": "Loading the dishwasher?",
+      "a": "There’s a right way",
+      "b": "Just throw it in",
+      "counts": [
+        273,
+        101
+      ],
+      "players": 374
+    },
+    {
+      "id": "passwords",
+      "prompt": "Your passwords?",
+      "a": "A password manager",
+      "b": "Same one everywhere",
+      "counts": [
+        181,
+        193
+      ],
+      "players": 374
+    },
+    {
+      "id": "share",
+      "prompt": "Dinner with friends?",
+      "a": "Share every dish",
+      "b": "My plate, my food",
+      "counts": [
+        166,
+        208
+      ],
+      "players": 374
+    }
+  ],
+  "doodle": {
+    "id": "6348785871486976",
+    "answer": "smiley face",
+    "key": "smiley face",
+    "lines": 5,
+    "strokes": [
+      [
+        122,
+        249,
+        107,
+        252,
+        63,
+        230,
+        33,
+        205,
+        19,
+        188,
+        7,
+        167,
+        0,
+        144,
+        5,
+        89,
+        17,
+        63,
+        37,
+        38,
+        50,
+        25,
+        77,
+        10,
+        108,
+        1,
+        141,
+        0,
+        168,
+        4,
+        193,
+        12,
+        228,
+        37,
+        253,
+        80,
+        255,
+        89,
+        252,
+        108,
+        237,
+        145,
+        216,
+        181,
+        193,
+        210,
+        154,
+        245,
+        130,
+        251,
+        99,
+        242,
+        88,
+        235
+      ],
+      [
+        61,
+        90,
+        61,
+        90
+      ],
+      [
+        47,
+        91,
+        46,
+        82,
+        49,
+        78,
+        55,
+        72,
+        67,
+        69,
+        83,
+        72,
+        91,
+        84
+      ],
+      [
+        145,
+        112,
+        148,
+        99,
+        158,
+        85,
+        168,
+        76,
+        183,
+        71,
+        198,
+        72,
+        208,
+        79,
+        214,
+        101
+      ],
+      [
+        74,
+        169,
+        79,
+        180,
+        91,
+        194,
+        111,
+        203,
+        121,
+        203,
+        127,
+        200,
+        145,
+        179
+      ]
+    ],
+    "players": 155,
+    "finished": 148,
+    "got": 143,
+    "gotByLine": [
+      8,
+      12,
+      62,
+      18,
+      43
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 99,
+    "finished": 69,
+    "climbedAll": 14,
+    "rungs": [
+      {
+        "word": "saga",
+        "letters": 4,
+        "reached": 99,
+        "solved": 42,
+        "openers": [
+          {
+            "value": "fire",
+            "count": 5
+          },
+          {
+            "value": "saga",
+            "count": 2
+          },
+          {
+            "value": "meat",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "amaze",
+        "letters": 5,
+        "reached": 39,
+        "solved": 29,
+        "openers": [
+          {
+            "value": "stare",
+            "count": 3
+          },
+          {
+            "value": "adieu",
+            "count": 2
+          },
+          {
+            "value": "audio",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "active",
+        "letters": 6,
+        "reached": 28,
+        "solved": 20,
+        "openers": [
+          {
+            "value": "beamer",
+            "count": 2
+          },
+          {
+            "value": "climbs",
+            "count": 2
+          },
+          {
+            "value": "pounce",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "archive",
+        "letters": 7,
+        "reached": 18,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "romance",
+            "count": 1
+          },
+          {
+            "value": "chevron",
+            "count": 1
+          },
+          {
+            "value": "aquatic",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "perverse",
+        "letters": 8,
+        "reached": 18,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "archived",
+            "count": 1
+          },
+          {
+            "value": "starings",
+            "count": 1
+          },
+          {
+            "value": "settlers",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "valueless",
+        "letters": 9,
+        "reached": 15,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "education",
+            "count": 3
+          },
+          {
+            "value": "daughters",
+            "count": 1
+          },
+          {
+            "value": "knowledge",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "contention",
+        "letters": 10,
+        "reached": 15,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "generation",
+            "count": 1
+          },
+          {
+            "value": "valuations",
+            "count": 1
+          },
+          {
+            "value": "graduation",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "trust",
+    "players": 122,
+    "found": 42,
+    "gaveUp": 40,
+    "medianGuesses": 36.5,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "ocean",
+        "count": 6
+      },
+      {
+        "value": "sea",
+        "count": 5
+      },
+      {
+        "value": "food",
+        "count": 4
+      },
+      {
+        "value": "hot",
+        "count": 4
+      },
+      {
+        "value": "water",
+        "count": 4
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "money",
+        "count": 34
+      },
+      {
+        "value": "faith",
+        "count": 9
+      },
+      {
+        "value": "hope",
+        "count": 8
+      },
+      {
+        "value": "fund",
+        "count": 5
+      },
+      {
+        "value": "believe",
+        "count": 4
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "retrieval",
+    "hidden": 41,
+    "players": 83,
+    "foundBigWord": 57,
+    "mostFound": [
+      {
+        "word": "retrieval",
+        "count": 57
+      },
+      {
+        "word": "trial",
+        "count": 53
+      },
+      {
+        "word": "trail",
+        "count": 52
+      },
+      {
+        "word": "real",
+        "count": 51
+      },
+      {
+        "word": "tear",
+        "count": 50
+      }
+    ],
+    "rarestFound": [
+      "leva",
+      "revie",
+      "reiver",
+      "levier",
+      "lieve"
+    ],
+    "differentWordsFound": 196
+  }
+}
