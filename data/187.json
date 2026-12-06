@@ -1,0 +1,725 @@
+{
+  "day": 187,
+  "lastFinished": 187,
+  "guesstimate": [
+    {
+      "id": 125,
+      "question": "Roughly how many years old is the universe?",
+      "unit": "years",
+      "answer": 13800000000,
+      "fact": "The oldest light we can detect was released about 380,000 years after the Big Bang.",
+      "players": 70,
+      "median": 8000000000,
+      "exact": 0,
+      "close": 8,
+      "closeRule": "within 10%",
+      "guesses": [
+        2026,
+        5000,
+        10000,
+        500000,
+        1000000,
+        1200000,
+        2000000,
+        3000000,
+        35000000,
+        100000000,
+        200000000,
+        500000000,
+        700000000,
+        750000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1200000000,
+        1200000000,
+        2000000000,
+        3000000000,
+        3000000000,
+        3000000000,
+        3200000000,
+        3500000000,
+        3639875357,
+        4000000000,
+        4500000000,
+        5000000000,
+        6000000000,
+        6000000000,
+        6000000000,
+        6000000000,
+        6000000000,
+        8000000000,
+        8000000000,
+        8000000000,
+        9900000000,
+        10000000000,
+        10000000000,
+        10000000000,
+        10000000000,
+        13000000000,
+        13400000000,
+        14000000000,
+        14000000000,
+        14000000000,
+        14000000000,
+        15000000000,
+        15000000000,
+        25000000000,
+        42000000000,
+        45000000000,
+        60000000000,
+        100000000000,
+        150000000000,
+        200000000000,
+        284022222222,
+        650000000000,
+        700000000000,
+        1000000000000,
+        1000000000000,
+        5800000000000,
+        8290000000000,
+        10000000000000,
+        50000000000000,
+        99999900000000,
+        300000000000000,
+        500000000000000,
+        1000000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 357,
+      "question": "How many different games of tic-tac-toe are possible?",
+      "unit": "games",
+      "answer": 255168,
+      "fact": "If both sides play perfectly, every game ends in a draw.",
+      "players": 69,
+      "median": 90,
+      "exact": 1,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        4,
+        4,
+        5,
+        6,
+        6,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        12,
+        12,
+        15,
+        15,
+        17,
+        18,
+        20,
+        24,
+        27,
+        30,
+        36,
+        36,
+        36,
+        44,
+        45,
+        45,
+        51,
+        55,
+        56,
+        60,
+        81,
+        81,
+        90,
+        90,
+        97,
+        100,
+        100,
+        132,
+        162,
+        200,
+        450,
+        500,
+        723,
+        729,
+        1000,
+        1078,
+        9820,
+        10000,
+        10000,
+        25000,
+        48620,
+        51000,
+        60000,
+        255168,
+        300000,
+        300000,
+        360000,
+        362800,
+        362880,
+        500000,
+        950000,
+        2400000,
+        6000000,
+        12000000,
+        100000000,
+        1000000000,
+        9484080000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 85,
+      "question": "How many teeth does an adult dog have?",
+      "unit": "teeth",
+      "answer": 42,
+      "fact": "Puppies have only 28 baby teeth.",
+      "players": 68,
+      "median": 32,
+      "exact": 2,
+      "close": 14,
+      "closeRule": "within 10%",
+      "guesses": [
+        12,
+        14,
+        18,
+        18,
+        20,
+        20,
+        22,
+        22,
+        23,
+        24,
+        24,
+        24,
+        24,
+        24,
+        25,
+        25,
+        26,
+        26,
+        28,
+        28,
+        28,
+        28,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        34,
+        35,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        37,
+        37,
+        38,
+        38,
+        38,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        41,
+        42,
+        42,
+        43,
+        43,
+        48,
+        50,
+        52,
+        54,
+        56,
+        89,
+        200
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a food served at an office holiday party.",
+    "answers": 1237,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Pizza",
+        "count": 314,
+        "pct": 25
+      },
+      {
+        "shown": "cake",
+        "count": 132,
+        "pct": 11
+      },
+      {
+        "shown": "cookies",
+        "count": 91,
+        "pct": 7
+      },
+      {
+        "shown": "Sandwichs",
+        "count": 72,
+        "pct": 6
+      },
+      {
+        "shown": "chips",
+        "count": 57,
+        "pct": 5
+      },
+      {
+        "shown": "mac and cheese",
+        "count": 44,
+        "pct": 4
+      },
+      {
+        "shown": "Donut",
+        "count": 23,
+        "pct": 2
+      },
+      {
+        "shown": "pie",
+        "count": 22,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "takeout",
+      "prompt": "Friday night dinner?",
+      "a": "Cook at home",
+      "b": "Takeout, always",
+      "counts": [
+        117,
+        130
+      ],
+      "players": 247
+    },
+    {
+      "id": "tipscreen",
+      "prompt": "Tip screen at the coffee counter?",
+      "a": "Always tip",
+      "b": "Skip it",
+      "counts": [
+        89,
+        158
+      ],
+      "players": 247
+    },
+    {
+      "id": "thanks",
+      "prompt": "Thank-you notes?",
+      "a": "Handwritten",
+      "b": "A text is fine",
+      "counts": [
+        144,
+        103
+      ],
+      "players": 247
+    },
+    {
+      "id": "dishes",
+      "prompt": "Dishes after dinner?",
+      "a": "Right away",
+      "b": "Tomorrow’s problem",
+      "counts": [
+        157,
+        90
+      ],
+      "players": 247
+    },
+    {
+      "id": "pace",
+      "prompt": "Vacation pace?",
+      "a": "See every sight",
+      "b": "Do nothing at all",
+      "counts": [
+        159,
+        88
+      ],
+      "players": 247
+    },
+    {
+      "id": "nightstand",
+      "prompt": "Phone at bedtime?",
+      "a": "On the nightstand",
+      "b": "In another room",
+      "counts": [
+        210,
+        37
+      ],
+      "players": 247
+    },
+    {
+      "id": "musicals",
+      "prompt": "Musicals?",
+      "a": "Love them",
+      "b": "Please no",
+      "counts": [
+        124,
+        123
+      ],
+      "players": 247
+    }
+  ],
+  "doodle": {
+    "id": "5087476429357056",
+    "answer": "pear",
+    "key": "pear",
+    "lines": 6,
+    "strokes": [
+      [
+        83,
+        50,
+        83,
+        50
+      ],
+      [
+        69,
+        0,
+        77,
+        9,
+        87,
+        30,
+        90,
+        55
+      ],
+      [
+        71,
+        2,
+        58,
+        10,
+        75,
+        26,
+        79,
+        50,
+        87,
+        51
+      ],
+      [
+        76,
+        50,
+        62,
+        58,
+        49,
+        73,
+        44,
+        93,
+        45,
+        117
+      ],
+      [
+        93,
+        51,
+        105,
+        58,
+        113,
+        71,
+        119,
+        117
+      ],
+      [
+        42,
+        115,
+        32,
+        135,
+        6,
+        164,
+        1,
+        177,
+        0,
+        207,
+        10,
+        228,
+        25,
+        242,
+        46,
+        251,
+        75,
+        255,
+        111,
+        254,
+        139,
+        245,
+        179,
+        221,
+        193,
+        199,
+        194,
+        179,
+        178,
+        147,
+        158,
+        130,
+        127,
+        117
+      ]
+    ],
+    "players": 93,
+    "finished": 89,
+    "got": 88,
+    "gotByLine": [
+      1,
+      0,
+      2,
+      35,
+      12,
+      38
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 60,
+    "finished": 35,
+    "climbedAll": 19,
+    "rungs": [
+      {
+        "word": "goat",
+        "letters": 4,
+        "reached": 60,
+        "solved": 49,
+        "openers": [
+          {
+            "value": "read",
+            "count": 3
+          },
+          {
+            "value": "name",
+            "count": 2
+          },
+          {
+            "value": "play",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "store",
+        "letters": 5,
+        "reached": 47,
+        "solved": 44,
+        "openers": [
+          {
+            "value": "stare",
+            "count": 4
+          },
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "train",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "string",
+        "letters": 6,
+        "reached": 41,
+        "solved": 37,
+        "openers": [
+          {
+            "value": "stored",
+            "count": 2
+          },
+          {
+            "value": "trades",
+            "count": 2
+          },
+          {
+            "value": "easter",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "luggage",
+        "letters": 7,
+        "reached": 36,
+        "solved": 34,
+        "openers": [
+          {
+            "value": "stringy",
+            "count": 2
+          },
+          {
+            "value": "traders",
+            "count": 1
+          },
+          {
+            "value": "directs",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "withdrew",
+        "letters": 8,
+        "reached": 33,
+        "solved": 24,
+        "openers": [
+          {
+            "value": "elephant",
+            "count": 2
+          },
+          {
+            "value": "treasure",
+            "count": 1
+          },
+          {
+            "value": "fumbling",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "foresight",
+        "letters": 9,
+        "reached": 23,
+        "solved": 22,
+        "openers": [
+          {
+            "value": "elephants",
+            "count": 3
+          },
+          {
+            "value": "dumpsters",
+            "count": 1
+          },
+          {
+            "value": "bettering",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "connection",
+        "letters": 10,
+        "reached": 22,
+        "solved": 19,
+        "openers": [
+          {
+            "value": "foresights",
+            "count": 1
+          },
+          {
+            "value": "managerial",
+            "count": 1
+          },
+          {
+            "value": "princesses",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "sheet",
+    "players": 72,
+    "found": 26,
+    "gaveUp": 30,
+    "medianGuesses": 34.5,
+    "fewestGuesses": 6,
+    "firstGuesses": [
+      {
+        "value": "sea",
+        "count": 4
+      },
+      {
+        "value": "person",
+        "count": 3
+      },
+      {
+        "value": "water",
+        "count": 3
+      },
+      {
+        "value": "animal",
+        "count": 2
+      },
+      {
+        "value": "baby",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "paper",
+        "count": 25
+      },
+      {
+        "value": "material",
+        "count": 5
+      },
+      {
+        "value": "chart",
+        "count": 2
+      },
+      {
+        "value": "cover",
+        "count": 2
+      },
+      {
+        "value": "piece",
+        "count": 1
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "destining",
+    "hidden": 45,
+    "players": 51,
+    "foundBigWord": 38,
+    "mostFound": [
+      {
+        "word": "sing",
+        "count": 42
+      },
+      {
+        "word": "destining",
+        "count": 38
+      },
+      {
+        "word": "sting",
+        "count": 38
+      },
+      {
+        "word": "nest",
+        "count": 36
+      },
+      {
+        "word": "dine",
+        "count": 35
+      }
+    ],
+    "rarestFound": [
+      "seining",
+      "gien",
+      "indites",
+      "nied",
+      "desi"
+    ],
+    "differentWordsFound": 193
+  }
+}
