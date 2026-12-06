@@ -503,11 +503,11 @@
             "count": 3
           },
           {
-            "value": "name",
+            "value": "love",
             "count": 2
           },
           {
-            "value": "play",
+            "value": "name",
             "count": 2
           }
         ]
@@ -539,11 +539,11 @@
         "solved": 37,
         "openers": [
           {
-            "value": "stored",
+            "value": "trades",
             "count": 2
           },
           {
-            "value": "trades",
+            "value": "trains",
             "count": 2
           },
           {
@@ -563,11 +563,11 @@
             "count": 2
           },
           {
-            "value": "traders",
+            "value": "pointer",
             "count": 1
           },
           {
-            "value": "directs",
+            "value": "prowler",
             "count": 1
           }
         ]
@@ -583,11 +583,11 @@
             "count": 2
           },
           {
-            "value": "treasure",
+            "value": "blunders",
             "count": 1
           },
           {
-            "value": "fumbling",
+            "value": "vampires",
             "count": 1
           }
         ]
@@ -603,11 +603,11 @@
             "count": 3
           },
           {
-            "value": "dumpsters",
+            "value": "strengths",
             "count": 1
           },
           {
-            "value": "bettering",
+            "value": "moonlight",
             "count": 1
           }
         ]
@@ -619,15 +619,15 @@
         "solved": 19,
         "openers": [
           {
-            "value": "foresights",
-            "count": 1
-          },
-          {
-            "value": "managerial",
-            "count": 1
-          },
-          {
             "value": "princesses",
+            "count": 1
+          },
+          {
+            "value": "importable",
+            "count": 1
+          },
+          {
+            "value": "friendship",
             "count": 1
           }
         ]
@@ -647,11 +647,11 @@
         "count": 4
       },
       {
-        "value": "person",
+        "value": "water",
         "count": 3
       },
       {
-        "value": "water",
+        "value": "person",
         "count": 3
       },
       {
@@ -681,7 +681,7 @@
         "count": 2
       },
       {
-        "value": "piece",
+        "value": "materials",
         "count": 1
       }
     ]
@@ -714,11 +714,11 @@
       }
     ],
     "rarestFound": [
-      "seining",
-      "gien",
-      "indites",
-      "nied",
-      "desi"
+      "tein",
+      "sinding",
+      "nies",
+      "desi",
+      "sned"
     ],
     "differentWordsFound": 193
   }
