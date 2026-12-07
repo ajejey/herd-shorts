@@ -1,0 +1,695 @@
+{
+  "day": 188,
+  "lastFinished": 188,
+  "guesstimate": [
+    {
+      "id": 129,
+      "question": "Roughly how fast does the International Space Station travel, in mph?",
+      "unit": "mph",
+      "answer": 17500,
+      "fact": "Its crew sees about 16 sunrises and 16 sunsets every day.",
+      "players": 70,
+      "median": 3227.5,
+      "exact": 1,
+      "close": 4,
+      "closeRule": "within 10%",
+      "guesses": [
+        16,
+        40,
+        50,
+        50,
+        60,
+        60,
+        70,
+        92,
+        100,
+        100,
+        120,
+        130,
+        170,
+        200,
+        214,
+        250,
+        300,
+        300,
+        360,
+        364,
+        437,
+        500,
+        500,
+        500,
+        564,
+        600,
+        700,
+        882,
+        1200,
+        1200,
+        2000,
+        2000,
+        2600,
+        3000,
+        3000,
+        3455,
+        4000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5500,
+        10000,
+        11000,
+        12000,
+        15000,
+        17000,
+        17000,
+        17500,
+        18000,
+        20000,
+        20000,
+        20008,
+        22000,
+        22000,
+        25000,
+        40000,
+        42000,
+        63000,
+        88672,
+        100000,
+        100000,
+        100000,
+        180000,
+        200000,
+        1000000,
+        5000000,
+        9000000,
+        9000000,
+        30000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 92,
+      "question": "How many degrees can an owl turn its head?",
+      "unit": "degrees",
+      "answer": 270,
+      "fact": "It has to: its eyes are fixed tubes that cannot move in their sockets.",
+      "players": 70,
+      "median": 270,
+      "exact": 11,
+      "close": 17,
+      "closeRule": "within 10%",
+      "guesses": [
+        90,
+        90,
+        160,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        200,
+        200,
+        200,
+        240,
+        260,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        270,
+        280,
+        280,
+        280,
+        280,
+        285,
+        300,
+        300,
+        300,
+        305,
+        340,
+        350,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        360,
+        720,
+        1440
+      ],
+      "sampled": false
+    },
+    {
+      "id": 315,
+      "question": "Roughly how many cocoa beans does it take to make one pound of chocolate?",
+      "unit": "cocoa beans",
+      "answer": 400,
+      "fact": "The Aztecs used cocoa beans as money.",
+      "players": 70,
+      "median": 250,
+      "exact": 2,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        6,
+        10,
+        14,
+        14,
+        15,
+        20,
+        25,
+        30,
+        30,
+        30,
+        40,
+        50,
+        50,
+        50,
+        50,
+        60,
+        69,
+        70,
+        80,
+        80,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        150,
+        150,
+        180,
+        200,
+        200,
+        200,
+        210,
+        250,
+        250,
+        300,
+        300,
+        300,
+        300,
+        400,
+        400,
+        450,
+        500,
+        500,
+        680,
+        890,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1400,
+        1500,
+        1500,
+        1500,
+        2485,
+        3000,
+        3000,
+        4320,
+        5627,
+        6000,
+        10000,
+        10000,
+        12000,
+        20000,
+        40000,
+        300000,
+        1000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a cookie people bake for the holidays.",
+    "answers": 793,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Chocolate chip",
+        "count": 238,
+        "pct": 30
+      },
+      {
+        "shown": "gingerbread",
+        "count": 197,
+        "pct": 25
+      },
+      {
+        "shown": "sugar",
+        "count": 169,
+        "pct": 21
+      },
+      {
+        "shown": "Chocolate",
+        "count": 43,
+        "pct": 5
+      },
+      {
+        "shown": "snicker doodle",
+        "count": 35,
+        "pct": 4
+      },
+      {
+        "shown": "Christmas cookies",
+        "count": 16,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "selfies",
+      "prompt": "Selfies on vacation?",
+      "a": "Tons of them",
+      "b": "Barely any",
+      "counts": [
+        105,
+        151
+      ],
+      "players": 256
+    },
+    {
+      "id": "matching",
+      "prompt": "Matching couple outfits?",
+      "a": "Cute",
+      "b": "Cringe",
+      "counts": [
+        127,
+        129
+      ],
+      "players": 256
+    },
+    {
+      "id": "unknown",
+      "prompt": "Unknown number calling?",
+      "a": "Answer it",
+      "b": "Let it ring",
+      "counts": [
+        65,
+        191
+      ],
+      "players": 256
+    },
+    {
+      "id": "audiobooks",
+      "prompt": "Audiobooks count as reading?",
+      "a": "Yes",
+      "b": "No",
+      "counts": [
+        109,
+        147
+      ],
+      "players": 256
+    },
+    {
+      "id": "shower",
+      "prompt": "Shower in the…",
+      "a": "Morning",
+      "b": "Evening",
+      "counts": [
+        100,
+        156
+      ],
+      "players": 256
+    },
+    {
+      "id": "avotoast",
+      "prompt": "$14 avocado toast?",
+      "a": "Worth it",
+      "b": "Make it at home",
+      "counts": [
+        20,
+        236
+      ],
+      "players": 256
+    },
+    {
+      "id": "salary",
+      "prompt": "Tell coworkers your salary?",
+      "a": "Yes, be open",
+      "b": "Keep it private",
+      "counts": [
+        76,
+        180
+      ],
+      "players": 256
+    }
+  ],
+  "doodle": {
+    "id": "6691628544688128",
+    "answer": "canoe",
+    "key": "canoe",
+    "lines": 5,
+    "strokes": [
+      [
+        8,
+        11,
+        55,
+        10,
+        135,
+        2,
+        199,
+        0,
+        222,
+        0,
+        244,
+        5
+      ],
+      [
+        0,
+        10,
+        15,
+        17,
+        61,
+        28,
+        150,
+        33,
+        209,
+        32,
+        243,
+        19,
+        253,
+        19
+      ],
+      [
+        11,
+        15,
+        9,
+        37,
+        27,
+        65,
+        40,
+        69,
+        144,
+        76,
+        189,
+        78,
+        202,
+        76,
+        235,
+        54,
+        255,
+        30
+      ],
+      [
+        105,
+        5,
+        115,
+        19,
+        134,
+        35
+      ],
+      [
+        117,
+        8,
+        146,
+        36
+      ]
+    ],
+    "players": 99,
+    "finished": 93,
+    "got": 91,
+    "gotByLine": [
+      0,
+      4,
+      27,
+      45,
+      15
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 75,
+    "finished": 48,
+    "climbedAll": 10,
+    "rungs": [
+      {
+        "word": "hazy",
+        "letters": 4,
+        "reached": 75,
+        "solved": 31,
+        "openers": [
+          {
+            "value": "read",
+            "count": 3
+          },
+          {
+            "value": "star",
+            "count": 3
+          },
+          {
+            "value": "love",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "badge",
+        "letters": 5,
+        "reached": 30,
+        "solved": 22,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 2
+          },
+          {
+            "value": "ocean",
+            "count": 2
+          },
+          {
+            "value": "stare",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "rhythm",
+        "letters": 6,
+        "reached": 20,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "waters",
+            "count": 2
+          },
+          {
+            "value": "throat",
+            "count": 1
+          },
+          {
+            "value": "prince",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "manager",
+        "letters": 7,
+        "reached": 17,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "schools",
+            "count": 1
+          },
+          {
+            "value": "brained",
+            "count": 1
+          },
+          {
+            "value": "pounder",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "imprison",
+        "letters": 8,
+        "reached": 16,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "managers",
+            "count": 2
+          },
+          {
+            "value": "managing",
+            "count": 1
+          },
+          {
+            "value": "recycles",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "ventricle",
+        "letters": 9,
+        "reached": 13,
+        "solved": 11,
+        "openers": [
+          {
+            "value": "placement",
+            "count": 1
+          },
+          {
+            "value": "refreshed",
+            "count": 1
+          },
+          {
+            "value": "selective",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "distilling",
+        "letters": 10,
+        "reached": 11,
+        "solved": 10,
+        "openers": [
+          {
+            "value": "broomstick",
+            "count": 1
+          },
+          {
+            "value": "strawberry",
+            "count": 1
+          },
+          {
+            "value": "chimpanzee",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "fortress",
+    "players": 90,
+    "found": 36,
+    "gaveUp": 28,
+    "medianGuesses": 34.5,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "water",
+        "count": 6
+      },
+      {
+        "value": "fire",
+        "count": 4
+      },
+      {
+        "value": "animal",
+        "count": 4
+      },
+      {
+        "value": "food",
+        "count": 4
+      },
+      {
+        "value": "pizza",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "castle",
+        "count": 35
+      },
+      {
+        "value": "tower",
+        "count": 19
+      },
+      {
+        "value": "stronghold",
+        "count": 6
+      },
+      {
+        "value": "citadel",
+        "count": 4
+      },
+      {
+        "value": "bastion",
+        "count": 3
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "startling",
+    "hidden": 61,
+    "players": 71,
+    "foundBigWord": 56,
+    "mostFound": [
+      {
+        "word": "start",
+        "count": 64
+      },
+      {
+        "word": "tart",
+        "count": 63
+      },
+      {
+        "word": "ring",
+        "count": 56
+      },
+      {
+        "word": "startling",
+        "count": 56
+      },
+      {
+        "word": "star",
+        "count": 51
+      }
+    ],
+    "rarestFound": [
+      "trats",
+      "strig",
+      "airt",
+      "tirls",
+      "alist"
+    ],
+    "differentWordsFound": 339
+  }
+}
