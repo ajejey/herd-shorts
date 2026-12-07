@@ -469,7 +469,7 @@
         "solved": 31,
         "openers": [
           {
-            "value": "read",
+            "value": "love",
             "count": 3
           },
           {
@@ -477,7 +477,7 @@
             "count": 3
           },
           {
-            "value": "love",
+            "value": "read",
             "count": 3
           }
         ]
@@ -489,15 +489,15 @@
         "solved": 22,
         "openers": [
           {
-            "value": "audio",
-            "count": 2
-          },
-          {
             "value": "ocean",
             "count": 2
           },
           {
             "value": "stare",
+            "count": 2
+          },
+          {
+            "value": "audio",
             "count": 2
           }
         ]
@@ -517,7 +517,7 @@
             "count": 1
           },
           {
-            "value": "prince",
+            "value": "plough",
             "count": 1
           }
         ]
@@ -529,15 +529,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "schools",
+            "value": "wealthy",
             "count": 1
           },
           {
-            "value": "brained",
+            "value": "amounts",
             "count": 1
           },
           {
-            "value": "pounder",
+            "value": "roasted",
             "count": 1
           }
         ]
@@ -553,11 +553,11 @@
             "count": 2
           },
           {
-            "value": "managing",
+            "value": "recycles",
             "count": 1
           },
           {
-            "value": "recycles",
+            "value": "multiple",
             "count": 1
           }
         ]
@@ -569,15 +569,15 @@
         "solved": 11,
         "openers": [
           {
-            "value": "placement",
-            "count": 1
-          },
-          {
             "value": "refreshed",
             "count": 1
           },
           {
-            "value": "selective",
+            "value": "chaperone",
+            "count": 1
+          },
+          {
+            "value": "slaughter",
             "count": 1
           }
         ]
@@ -589,15 +589,15 @@
         "solved": 10,
         "openers": [
           {
-            "value": "broomstick",
+            "value": "negativity",
+            "count": 1
+          },
+          {
+            "value": "throughout",
             "count": 1
           },
           {
             "value": "strawberry",
-            "count": 1
-          },
-          {
-            "value": "chimpanzee",
             "count": 1
           }
         ]
@@ -629,7 +629,7 @@
         "count": 4
       },
       {
-        "value": "pizza",
+        "value": "person",
         "count": 3
       }
     ],
@@ -651,7 +651,7 @@
         "count": 4
       },
       {
-        "value": "bastion",
+        "value": "siege",
         "count": 3
       }
     ]
@@ -671,11 +671,11 @@
         "count": 63
       },
       {
-        "word": "ring",
+        "word": "startling",
         "count": 56
       },
       {
-        "word": "startling",
+        "word": "ring",
         "count": 56
       },
       {
@@ -685,10 +685,10 @@
     ],
     "rarestFound": [
       "trats",
-      "strig",
-      "airt",
-      "tirls",
-      "alist"
+      "antis",
+      "laris",
+      "rangis",
+      "staig"
     ],
     "differentWordsFound": 339
   }
