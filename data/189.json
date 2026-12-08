@@ -1,0 +1,844 @@
+{
+  "day": 189,
+  "lastFinished": 189,
+  "guesstimate": [
+    {
+      "id": 146,
+      "question": "Roughly how far is Neptune from the Sun, in miles?",
+      "unit": "miles",
+      "answer": 2800000000,
+      "fact": "Neptune has the fastest winds in the solar system, over 1,200 mph.",
+      "players": 112,
+      "median": 3628394.5,
+      "exact": 0,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        7,
+        56,
+        100,
+        150,
+        320,
+        695,
+        800,
+        2000,
+        3000,
+        3000,
+        3000,
+        3098,
+        3892,
+        4000,
+        5000,
+        6000,
+        7000,
+        8500,
+        8912,
+        11000,
+        15000,
+        20000,
+        30000,
+        34932,
+        52000,
+        70000,
+        75000,
+        90000,
+        100000,
+        100000,
+        100000,
+        130000,
+        246856,
+        250000,
+        300000,
+        350000,
+        500000,
+        500000,
+        500000,
+        738000,
+        750000,
+        800000,
+        856483,
+        900000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1546284,
+        1700000,
+        2000000,
+        2023454,
+        3000000,
+        3000000,
+        3456789,
+        3800000,
+        4000000,
+        6000000,
+        6000000,
+        6058420,
+        7000000,
+        7500000,
+        8000000,
+        8000000,
+        9000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        12450000,
+        20000000,
+        20000000,
+        30000000,
+        31000000,
+        46000000,
+        50000000,
+        87000000,
+        98000000,
+        100000000,
+        100000000,
+        100000000,
+        150000000,
+        150000000,
+        300000000,
+        500000000,
+        500000000,
+        600000000,
+        700000000,
+        700000000,
+        750000000,
+        800000000,
+        800000000,
+        1000000000,
+        1300000000,
+        3000000000,
+        4000000000,
+        4000000000,
+        5000000000,
+        10000000000,
+        29230989021,
+        40000000000,
+        60000000000,
+        160000000000,
+        200000000000,
+        435000000000,
+        750000000000,
+        800000000000,
+        1000000000000,
+        32908741209847,
+        60000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 119,
+      "question": "On average, roughly how far is the Moon from Earth, in miles?",
+      "unit": "miles",
+      "answer": 239000,
+      "fact": "All the other planets could fit side by side in the gap between Earth and Moon.",
+      "players": 106,
+      "median": 714232.5,
+      "exact": 1,
+      "close": 7,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        150,
+        500,
+        500,
+        1000,
+        1000,
+        1100,
+        1500,
+        5000,
+        7000,
+        10000,
+        10000,
+        30000,
+        57000,
+        60000,
+        60000,
+        75000,
+        80000,
+        89070,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        110000,
+        130000,
+        150000,
+        160000,
+        160000,
+        190000,
+        190000,
+        190000,
+        200000,
+        200000,
+        220000,
+        239000,
+        240000,
+        240000,
+        250000,
+        250000,
+        256000,
+        283000,
+        284000,
+        300000,
+        300000,
+        350000,
+        350000,
+        400000,
+        500000,
+        500000,
+        500000,
+        628465,
+        800000,
+        900000,
+        900000,
+        900000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1250000,
+        1500000,
+        1500000,
+        1500000,
+        1600000,
+        2000000,
+        2345432,
+        3000000,
+        3000000,
+        3452854,
+        3800000,
+        5000000,
+        5000000,
+        6000000,
+        6450000,
+        10000000,
+        10000000,
+        12000000,
+        12000000,
+        20005000,
+        23442342,
+        50000000,
+        56000000,
+        60000000,
+        70000000,
+        123456789,
+        230000000,
+        612900000,
+        1000000000,
+        2000000000,
+        2000000000,
+        2358888888,
+        6000000000,
+        6000000000,
+        8888888888,
+        12000000000,
+        60000000000,
+        67080000000,
+        234567898765432,
+        342890432094324
+      ],
+      "sampled": false
+    },
+    {
+      "id": 34,
+      "question": "How many miles long is the Grand Canyon?",
+      "unit": "miles",
+      "answer": 277,
+      "fact": "In places it is more than a mile deep.",
+      "players": 105,
+      "median": 400,
+      "exact": 0,
+      "close": 7,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        10,
+        10,
+        10,
+        14,
+        15,
+        25,
+        25,
+        26,
+        30,
+        35,
+        36,
+        40,
+        40,
+        45,
+        46,
+        50,
+        50,
+        52,
+        56,
+        60,
+        60,
+        60,
+        63,
+        75,
+        77,
+        97,
+        100,
+        100,
+        100,
+        100,
+        125.5,
+        130,
+        138,
+        150,
+        170,
+        200,
+        200,
+        200,
+        200,
+        222,
+        235,
+        248,
+        250,
+        270,
+        275,
+        275,
+        276,
+        282,
+        300,
+        320,
+        400,
+        400,
+        500,
+        500,
+        500,
+        500,
+        531,
+        558,
+        589,
+        600,
+        600,
+        650,
+        800,
+        840,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1111,
+        1200,
+        2000,
+        2200,
+        2317,
+        2345,
+        3000,
+        4500,
+        4501,
+        5000,
+        5233,
+        6000,
+        8700,
+        9000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        28000,
+        30000,
+        30000,
+        30000,
+        38999,
+        60000,
+        69523,
+        83000,
+        100000,
+        100000,
+        342342,
+        500000,
+        500000,
+        500000,
+        600000,
+        98765432
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people clean right before guests arrive.",
+    "answers": 830,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Bathroom",
+        "count": 147,
+        "pct": 18
+      },
+      {
+        "shown": "house",
+        "count": 140,
+        "pct": 17
+      },
+      {
+        "shown": "Floors",
+        "count": 117,
+        "pct": 14
+      },
+      {
+        "shown": "Kitchen",
+        "count": 95,
+        "pct": 11
+      },
+      {
+        "shown": "Toilet",
+        "count": 69,
+        "pct": 8
+      },
+      {
+        "shown": "table",
+        "count": 66,
+        "pct": 8
+      },
+      {
+        "shown": "Living room",
+        "count": 48,
+        "pct": 6
+      },
+      {
+        "shown": "Room",
+        "count": 30,
+        "pct": 4
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "snacks",
+      "prompt": "Road trip snacks?",
+      "a": "Gas station surprise",
+      "b": "Packed from home",
+      "counts": [
+        245,
+        157
+      ],
+      "players": 402
+    },
+    {
+      "id": "heat",
+      "prompt": "Spice level?",
+      "a": "Bring the heat",
+      "b": "Mild, please",
+      "counts": [
+        175,
+        227
+      ],
+      "players": 402
+    },
+    {
+      "id": "lend",
+      "prompt": "Lend money to friends?",
+      "a": "Sure, happy to",
+      "b": "Never",
+      "counts": [
+        248,
+        154
+      ],
+      "players": 402
+    },
+    {
+      "id": "bookfirst",
+      "prompt": "Book or movie first?",
+      "a": "Read it first",
+      "b": "Movie is fine",
+      "counts": [
+        188,
+        214
+      ],
+      "players": 402
+    },
+    {
+      "id": "bed",
+      "prompt": "Make your bed?",
+      "a": "Every day",
+      "b": "What for?",
+      "counts": [
+        186,
+        216
+      ],
+      "players": 402
+    },
+    {
+      "id": "crew",
+      "prompt": "Your friend group?",
+      "a": "A big crew",
+      "b": "Two or three close",
+      "counts": [
+        104,
+        298
+      ],
+      "players": 402
+    },
+    {
+      "id": "phone",
+      "prompt": "iPhone or Android?",
+      "a": "iPhone",
+      "b": "Android",
+      "counts": [
+        261,
+        141
+      ],
+      "players": 402
+    }
+  ],
+  "doodle": {
+    "id": "5786877242114048",
+    "answer": "bread",
+    "key": "bread",
+    "lines": 5,
+    "strokes": [
+      [
+        213,
+        5,
+        199,
+        2,
+        99,
+        2,
+        55,
+        10,
+        18,
+        26,
+        3,
+        43,
+        0,
+        53,
+        5,
+        73,
+        14,
+        87,
+        41,
+        102,
+        87,
+        105,
+        140,
+        95,
+        217,
+        69,
+        248,
+        51,
+        254,
+        42,
+        255,
+        33,
+        253,
+        26,
+        247,
+        21,
+        209,
+        8,
+        167,
+        9
+      ],
+      [
+        48,
+        12,
+        43,
+        33,
+        43,
+        47,
+        47,
+        54,
+        58,
+        63
+      ],
+      [
+        79,
+        9,
+        76,
+        25,
+        86,
+        57,
+        98,
+        67,
+        112,
+        69
+      ],
+      [
+        125,
+        6,
+        121,
+        10,
+        122,
+        25,
+        134,
+        41,
+        148,
+        46
+      ],
+      [
+        175,
+        12,
+        171,
+        20,
+        175,
+        35,
+        183,
+        46,
+        197,
+        54
+      ]
+    ],
+    "players": 194,
+    "finished": 184,
+    "got": 174,
+    "gotByLine": [
+      4,
+      17,
+      65,
+      37,
+      51
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 126,
+    "finished": 71,
+    "climbedAll": 16,
+    "rungs": [
+      {
+        "word": "zero",
+        "letters": 4,
+        "reached": 126,
+        "solved": 62,
+        "openers": [
+          {
+            "value": "help",
+            "count": 4
+          },
+          {
+            "value": "spot",
+            "count": 3
+          },
+          {
+            "value": "fire",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "plant",
+        "letters": 5,
+        "reached": 58,
+        "solved": 53,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 3
+          },
+          {
+            "value": "stare",
+            "count": 3
+          },
+          {
+            "value": "train",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "become",
+        "letters": 6,
+        "reached": 51,
+        "solved": 39,
+        "openers": [
+          {
+            "value": "trains",
+            "count": 3
+          },
+          {
+            "value": "thread",
+            "count": 2
+          },
+          {
+            "value": "beamer",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "monster",
+        "letters": 7,
+        "reached": 36,
+        "solved": 34,
+        "openers": [
+          {
+            "value": "becomes",
+            "count": 3
+          },
+          {
+            "value": "fighter",
+            "count": 2
+          },
+          {
+            "value": "thirsty",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "yourself",
+        "letters": 8,
+        "reached": 34,
+        "solved": 22,
+        "openers": [
+          {
+            "value": "monsters",
+            "count": 4
+          },
+          {
+            "value": "formally",
+            "count": 1
+          },
+          {
+            "value": "november",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "effectual",
+        "letters": 9,
+        "reached": 22,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "education",
+            "count": 2
+          },
+          {
+            "value": "aeroplane",
+            "count": 1
+          },
+          {
+            "value": "sparklers",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "unfinished",
+        "letters": 10,
+        "reached": 17,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "educations",
+            "count": 2
+          },
+          {
+            "value": "importance",
+            "count": 1
+          },
+          {
+            "value": "complained",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "yarn",
+    "players": 153,
+    "found": 64,
+    "gaveUp": 40,
+    "medianGuesses": 25,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "water",
+        "count": 6
+      },
+      {
+        "value": "hot",
+        "count": 6
+      },
+      {
+        "value": "cat",
+        "count": 6
+      },
+      {
+        "value": "dog",
+        "count": 5
+      },
+      {
+        "value": "food",
+        "count": 5
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "wool",
+        "count": 34
+      },
+      {
+        "value": "knit",
+        "count": 29
+      },
+      {
+        "value": "crochet",
+        "count": 23
+      },
+      {
+        "value": "knitting",
+        "count": 12
+      },
+      {
+        "value": "fabric",
+        "count": 11
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "inherited",
+    "hidden": 41,
+    "players": 100,
+    "foundBigWord": 67,
+    "mostFound": [
+      {
+        "word": "herd",
+        "count": 73
+      },
+      {
+        "word": "deer",
+        "count": 67
+      },
+      {
+        "word": "inherited",
+        "count": 67
+      },
+      {
+        "word": "reed",
+        "count": 60
+      },
+      {
+        "word": "there",
+        "count": 59
+      }
+    ],
+    "rarestFound": [
+      "threne",
+      "tedier",
+      "dietine",
+      "ethe",
+      "hete"
+    ],
+    "differentWordsFound": 161
+  }
+}
