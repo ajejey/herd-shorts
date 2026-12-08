@@ -622,11 +622,11 @@
             "count": 4
           },
           {
-            "value": "spot",
+            "value": "zero",
             "count": 3
           },
           {
-            "value": "fire",
+            "value": "spot",
             "count": 3
           }
         ]
@@ -638,15 +638,15 @@
         "solved": 53,
         "openers": [
           {
-            "value": "audio",
-            "count": 3
-          },
-          {
-            "value": "stare",
-            "count": 3
-          },
-          {
             "value": "train",
+            "count": 3
+          },
+          {
+            "value": "climb",
+            "count": 3
+          },
+          {
+            "value": "audio",
             "count": 3
           }
         ]
@@ -666,7 +666,7 @@
             "count": 2
           },
           {
-            "value": "beamer",
+            "value": "roasts",
             "count": 1
           }
         ]
@@ -686,7 +686,7 @@
             "count": 2
           },
           {
-            "value": "thirsty",
+            "value": "changed",
             "count": 1
           }
         ]
@@ -702,11 +702,11 @@
             "count": 4
           },
           {
-            "value": "formally",
+            "value": "ploughed",
             "count": 1
           },
           {
-            "value": "november",
+            "value": "celeries",
             "count": 1
           }
         ]
@@ -722,11 +722,11 @@
             "count": 2
           },
           {
-            "value": "aeroplane",
+            "value": "daughters",
             "count": 1
           },
           {
-            "value": "sparklers",
+            "value": "strikings",
             "count": 1
           }
         ]
@@ -742,11 +742,11 @@
             "count": 2
           },
           {
-            "value": "importance",
+            "value": "compulsive",
             "count": 1
           },
           {
-            "value": "complained",
+            "value": "frontlines",
             "count": 1
           }
         ]
@@ -766,19 +766,19 @@
         "count": 6
       },
       {
-        "value": "hot",
-        "count": 6
-      },
-      {
         "value": "cat",
         "count": 6
       },
       {
-        "value": "dog",
-        "count": 5
+        "value": "hot",
+        "count": 6
       },
       {
         "value": "food",
+        "count": 5
+      },
+      {
+        "value": "house",
         "count": 5
       }
     ],
@@ -816,11 +816,11 @@
         "count": 73
       },
       {
-        "word": "deer",
+        "word": "inherited",
         "count": 67
       },
       {
-        "word": "inherited",
+        "word": "deer",
         "count": 67
       },
       {
@@ -834,10 +834,10 @@
     ],
     "rarestFound": [
       "threne",
-      "tedier",
-      "dietine",
       "ethe",
-      "hete"
+      "teend",
+      "thein",
+      "dietine"
     ],
     "differentWordsFound": 161
   }
