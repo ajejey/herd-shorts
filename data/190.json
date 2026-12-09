@@ -1,0 +1,869 @@
+{
+  "day": 190,
+  "lastFinished": 190,
+  "guesstimate": [
+    {
+      "id": 103,
+      "question": "Roughly how wide can a wandering albatross's wings stretch, in feet?",
+      "unit": "feet",
+      "answer": 11,
+      "fact": "It is the largest wingspan of any living bird.",
+      "players": 110,
+      "median": 11,
+      "exact": 4,
+      "close": 26,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        11,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        16,
+        17,
+        17,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        20,
+        20,
+        20,
+        20,
+        25,
+        25,
+        25,
+        28,
+        28,
+        28,
+        30,
+        30,
+        30,
+        30,
+        50,
+        58,
+        65,
+        100,
+        120,
+        200,
+        300,
+        1000,
+        3456,
+        12334
+      ],
+      "sampled": false
+    },
+    {
+      "id": 283,
+      "question": "Roughly how many peanuts does it take to make a 12-ounce jar of peanut butter?",
+      "unit": "peanuts",
+      "answer": 540,
+      "fact": "Under US rules, peanut butter must be at least 90 percent peanuts.",
+      "players": 105,
+      "median": 452,
+      "exact": 1,
+      "close": 11,
+      "closeRule": "within 10%",
+      "guesses": [
+        12,
+        24,
+        27,
+        30,
+        30,
+        35,
+        40,
+        50,
+        60,
+        60,
+        80,
+        80,
+        86,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        112,
+        120,
+        120,
+        122,
+        125,
+        150,
+        150,
+        156,
+        200,
+        200,
+        200,
+        200,
+        230,
+        250,
+        250,
+        250,
+        257,
+        300,
+        300,
+        300,
+        300,
+        300,
+        346,
+        350,
+        386,
+        400,
+        400,
+        440,
+        452,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        539,
+        540,
+        620,
+        634,
+        650,
+        750,
+        786,
+        786,
+        800,
+        845,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1200,
+        1200,
+        1200,
+        1300,
+        1500,
+        1500,
+        1750,
+        2000,
+        2000,
+        2000,
+        2000,
+        2000,
+        2000,
+        3500,
+        5000,
+        5000,
+        5679,
+        6908,
+        8000,
+        10000,
+        10000,
+        12000,
+        20000,
+        40000,
+        50000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 308,
+      "question": "How many flavors is Baskin-Robbins famous for?",
+      "unit": "flavors",
+      "answer": 31,
+      "fact": "The idea was a different flavor for every day of the month.",
+      "players": 105,
+      "median": 31,
+      "exact": 20,
+      "close": 34,
+      "closeRule": "within 10%",
+      "guesses": [
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        10,
+        10,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        15,
+        15,
+        16,
+        18,
+        20,
+        21,
+        22,
+        23,
+        25,
+        25,
+        29,
+        30,
+        30,
+        30,
+        30,
+        30,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        33,
+        36,
+        36,
+        39,
+        40,
+        46,
+        48,
+        50,
+        50,
+        51,
+        52,
+        52,
+        55,
+        56,
+        57,
+        62,
+        64,
+        67,
+        73,
+        82,
+        98,
+        99,
+        100,
+        120,
+        150,
+        156,
+        176,
+        200,
+        200,
+        200,
+        212,
+        328,
+        588,
+        1000,
+        1000,
+        1000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a good gift for a coworker.",
+    "answers": 1264,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Gift card",
+        "count": 329,
+        "pct": 26
+      },
+      {
+        "shown": "Mug",
+        "count": 220,
+        "pct": 17
+      },
+      {
+        "shown": "Chocolate",
+        "count": 152,
+        "pct": 12
+      },
+      {
+        "shown": "candle",
+        "count": 73,
+        "pct": 6
+      },
+      {
+        "shown": "wine",
+        "count": 56,
+        "pct": 4
+      },
+      {
+        "shown": "MONEY",
+        "count": 48,
+        "pct": 4
+      },
+      {
+        "shown": "pen",
+        "count": 45,
+        "pct": 4
+      },
+      {
+        "shown": "FOOD",
+        "count": 27,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "thumbsup",
+      "prompt": "A thumbs-up emoji reply?",
+      "a": "Friendly",
+      "b": "Passive-aggressive",
+      "counts": [
+        237,
+        148
+      ],
+      "players": 385
+    },
+    {
+      "id": "airport",
+      "prompt": "Get to the airport…",
+      "a": "Three hours early",
+      "b": "Just in time",
+      "counts": [
+        301,
+        84
+      ],
+      "players": 385
+    },
+    {
+      "id": "splitbill",
+      "prompt": "Splitting the bill?",
+      "a": "Split it evenly",
+      "b": "Pay for what you had",
+      "counts": [
+        118,
+        267
+      ],
+      "players": 385
+    },
+    {
+      "id": "frontrow",
+      "prompt": "At a concert?",
+      "a": "Front row",
+      "b": "Near the exit",
+      "counts": [
+        233,
+        152
+      ],
+      "players": 385
+    },
+    {
+      "id": "reunion",
+      "prompt": "School reunion?",
+      "a": "Wouldn’t miss it",
+      "b": "Hard pass",
+      "counts": [
+        168,
+        217
+      ],
+      "players": 385
+    },
+    {
+      "id": "coffee",
+      "prompt": "Your coffee order?",
+      "a": "Black, simple",
+      "b": "Sweet and fancy",
+      "counts": [
+        109,
+        276
+      ],
+      "players": 385
+    },
+    {
+      "id": "fan",
+      "prompt": "Sleep with a fan on?",
+      "a": "Can’t sleep without it",
+      "b": "Total silence",
+      "counts": [
+        229,
+        156
+      ],
+      "players": 385
+    }
+  ],
+  "doodle": {
+    "id": "6491026644533248",
+    "answer": "cruise ship",
+    "key": "cruise ship",
+    "lines": 9,
+    "strokes": [
+      [
+        43,
+        47,
+        74,
+        57,
+        119,
+        61,
+        156,
+        60,
+        213,
+        51,
+        215,
+        69,
+        212,
+        75,
+        203,
+        79,
+        147,
+        84,
+        81,
+        80,
+        52,
+        71,
+        42,
+        49
+      ],
+      [
+        67,
+        55,
+        76,
+        5,
+        103,
+        0,
+        167,
+        0,
+        190,
+        6,
+        192,
+        10,
+        198,
+        62
+      ],
+      [
+        69,
+        46,
+        145,
+        49,
+        190,
+        45
+      ],
+      [
+        66,
+        41,
+        83,
+        39,
+        137,
+        40,
+        195,
+        33
+      ],
+      [
+        68,
+        26,
+        124,
+        27,
+        172,
+        23
+      ],
+      [
+        92,
+        13,
+        113,
+        16,
+        213,
+        15
+      ],
+      [
+        0,
+        87,
+        6,
+        77,
+        16,
+        72,
+        38,
+        81,
+        86,
+        78
+      ],
+      [
+        110,
+        91,
+        149,
+        75,
+        186,
+        78,
+        219,
+        71,
+        240,
+        79
+      ],
+      [
+        69,
+        102,
+        92,
+        100,
+        124,
+        107,
+        158,
+        102,
+        186,
+        105,
+        255,
+        94
+      ]
+    ],
+    "players": 175,
+    "finished": 158,
+    "got": 119,
+    "gotByLine": [
+      5,
+      8,
+      12,
+      11,
+      8,
+      4,
+      15,
+      17,
+      39
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 103,
+    "finished": 40,
+    "climbedAll": 10,
+    "rungs": [
+      {
+        "word": "camp",
+        "letters": 4,
+        "reached": 103,
+        "solved": 82,
+        "openers": [
+          {
+            "value": "spot",
+            "count": 4
+          },
+          {
+            "value": "love",
+            "count": 4
+          },
+          {
+            "value": "boat",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "merit",
+        "letters": 5,
+        "reached": 76,
+        "solved": 59,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 6
+          },
+          {
+            "value": "pearl",
+            "count": 3
+          },
+          {
+            "value": "adieu",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "humane",
+        "letters": 6,
+        "reached": 58,
+        "solved": 38,
+        "openers": [
+          {
+            "value": "audios",
+            "count": 4
+          },
+          {
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "adieus",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "holiday",
+        "letters": 7,
+        "reached": 34,
+        "solved": 28,
+        "openers": [
+          {
+            "value": "rainbow",
+            "count": 3
+          },
+          {
+            "value": "festive",
+            "count": 2
+          },
+          {
+            "value": "maximus",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "aardvark",
+        "letters": 8,
+        "reached": 24,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "holidays",
+            "count": 3
+          },
+          {
+            "value": "pearling",
+            "count": 2
+          },
+          {
+            "value": "comrades",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "forthwith",
+        "letters": 9,
+        "reached": 13,
+        "solved": 10,
+        "openers": [
+          {
+            "value": "pearlings",
+            "count": 2
+          },
+          {
+            "value": "champions",
+            "count": 1
+          },
+          {
+            "value": "polarized",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "effortless",
+        "letters": 10,
+        "reached": 10,
+        "solved": 10,
+        "openers": [
+          {
+            "value": "fortifying",
+            "count": 1
+          },
+          {
+            "value": "corpuscule",
+            "count": 1
+          },
+          {
+            "value": "boisterous",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "pity",
+    "players": 138,
+    "found": 24,
+    "gaveUp": 64,
+    "medianGuesses": 29,
+    "fewestGuesses": 4,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 7
+      },
+      {
+        "value": "water",
+        "count": 7
+      },
+      {
+        "value": "dog",
+        "count": 5
+      },
+      {
+        "value": "hot",
+        "count": 5
+      },
+      {
+        "value": "car",
+        "count": 4
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "sad",
+        "count": 44
+      },
+      {
+        "value": "regret",
+        "count": 24
+      },
+      {
+        "value": "sadness",
+        "count": 22
+      },
+      {
+        "value": "sorrow",
+        "count": 22
+      },
+      {
+        "value": "anger",
+        "count": 20
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "orienting",
+    "hidden": 25,
+    "players": 95,
+    "foundBigWord": 64,
+    "mostFound": [
+      {
+        "word": "ring",
+        "count": 79
+      },
+      {
+        "word": "orient",
+        "count": 64
+      },
+      {
+        "word": "orienting",
+        "count": 64
+      },
+      {
+        "word": "ting",
+        "count": 60
+      },
+      {
+        "word": "grin",
+        "count": 53
+      }
+    ],
+    "rarestFound": [
+      "iring",
+      "girn",
+      "gori",
+      "torii",
+      "grein"
+    ],
+    "differentWordsFound": 153
+  }
+}
