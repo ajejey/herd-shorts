@@ -643,11 +643,11 @@
         "solved": 82,
         "openers": [
           {
-            "value": "spot",
+            "value": "love",
             "count": 4
           },
           {
-            "value": "love",
+            "value": "spot",
             "count": 4
           },
           {
@@ -687,11 +687,11 @@
             "count": 4
           },
           {
-            "value": "pearls",
+            "value": "climbs",
             "count": 2
           },
           {
-            "value": "adieus",
+            "value": "pearls",
             "count": 2
           }
         ]
@@ -711,7 +711,7 @@
             "count": 2
           },
           {
-            "value": "maximus",
+            "value": "isolate",
             "count": 1
           }
         ]
@@ -731,7 +731,7 @@
             "count": 2
           },
           {
-            "value": "comrades",
+            "value": "rainbows",
             "count": 1
           }
         ]
@@ -747,11 +747,11 @@
             "count": 2
           },
           {
-            "value": "champions",
+            "value": "reminders",
             "count": 1
           },
           {
-            "value": "polarized",
+            "value": "kangaroos",
             "count": 1
           }
         ]
@@ -763,15 +763,15 @@
         "solved": 10,
         "openers": [
           {
-            "value": "fortifying",
+            "value": "challenged",
             "count": 1
           },
           {
-            "value": "corpuscule",
+            "value": "chimpanzee",
             "count": 1
           },
           {
-            "value": "boisterous",
+            "value": "containers",
             "count": 1
           }
         ]
@@ -858,11 +858,11 @@
       }
     ],
     "rarestFound": [
-      "iring",
-      "girn",
-      "gori",
-      "torii",
-      "grein"
+      "intone",
+      "enring",
+      "genro",
+      "ronte",
+      "torii"
     ],
     "differentWordsFound": 153
   }
