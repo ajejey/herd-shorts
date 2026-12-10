@@ -712,7 +712,7 @@
             "count": 3
           },
           {
-            "value": "love",
+            "value": "read",
             "count": 3
           }
         ]
@@ -748,11 +748,11 @@
             "count": 3
           },
           {
-            "value": "scared",
+            "value": "wizard",
             "count": 1
           },
           {
-            "value": "horses",
+            "value": "flaunt",
             "count": 1
           }
         ]
@@ -768,11 +768,11 @@
             "count": 2
           },
           {
-            "value": "clothes",
+            "value": "claimed",
             "count": 1
           },
           {
-            "value": "dragons",
+            "value": "climber",
             "count": 1
           }
         ]
@@ -784,15 +784,15 @@
         "solved": 23,
         "openers": [
           {
-            "value": "pearling",
+            "value": "ingrains",
             "count": 1
           },
           {
-            "value": "generate",
+            "value": "chompers",
             "count": 1
           },
           {
-            "value": "creating",
+            "value": "rainbows",
             "count": 1
           }
         ]
@@ -808,7 +808,7 @@
             "count": 2
           },
           {
-            "value": "embezzled",
+            "value": "absolving",
             "count": 1
           },
           {
@@ -828,7 +828,7 @@
             "count": 2
           },
           {
-            "value": "monopolies",
+            "value": "experiment",
             "count": 1
           },
           {
@@ -848,23 +848,23 @@
     "fewestGuesses": 1,
     "firstGuesses": [
       {
-        "value": "animal",
-        "count": 5
-      },
-      {
         "value": "hot",
         "count": 5
       },
       {
-        "value": "food",
-        "count": 4
+        "value": "animal",
+        "count": 5
       },
       {
         "value": "fashion",
         "count": 4
       },
       {
-        "value": "party",
+        "value": "dog",
+        "count": 4
+      },
+      {
+        "value": "water",
         "count": 4
       }
     ],
@@ -898,6 +898,10 @@
     "foundBigWord": 62,
     "mostFound": [
       {
+        "word": "date",
+        "count": 72
+      },
+      {
         "word": "rate",
         "count": 72
       },
@@ -906,24 +910,20 @@
         "count": 72
       },
       {
-        "word": "date",
-        "count": 72
-      },
-      {
         "word": "tune",
         "count": 68
       },
       {
-        "word": "rated",
+        "word": "dune",
         "count": 65
       }
     ],
     "rarestFound": [
-      "derat",
-      "drac",
-      "tauten",
-      "carnet",
-      "untread"
+      "eruct",
+      "duan",
+      "eard",
+      "acned",
+      "recta"
     ],
     "differentWordsFound": 243
   }
