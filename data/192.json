@@ -685,7 +685,7 @@
             "count": 5
           },
           {
-            "value": "read",
+            "value": "tear",
             "count": 3
           },
           {
@@ -721,11 +721,11 @@
         "solved": 39,
         "openers": [
           {
-            "value": "audios",
+            "value": "cheese",
             "count": 2
           },
           {
-            "value": "cheese",
+            "value": "audios",
             "count": 2
           },
           {
@@ -745,11 +745,11 @@
             "count": 2
           },
           {
-            "value": "budgets",
+            "value": "amateur",
             "count": 1
           },
           {
-            "value": "majesty",
+            "value": "giraffe",
             "count": 1
           }
         ]
@@ -761,15 +761,15 @@
         "solved": 27,
         "openers": [
           {
-            "value": "comrades",
+            "value": "generate",
             "count": 1
           },
           {
-            "value": "threated",
+            "value": "december",
             "count": 1
           },
           {
-            "value": "flowered",
+            "value": "fathomed",
             "count": 1
           }
         ]
@@ -785,11 +785,11 @@
             "count": 2
           },
           {
-            "value": "revisions",
+            "value": "predatory",
             "count": 1
           },
           {
-            "value": "demanding",
+            "value": "sparklers",
             "count": 1
           }
         ]
@@ -801,15 +801,15 @@
         "solved": 17,
         "openers": [
           {
-            "value": "motivation",
+            "value": "auctioneer",
             "count": 1
           },
           {
-            "value": "absolutive",
+            "value": "christians",
             "count": 1
           },
           {
-            "value": "creational",
+            "value": "chimpanzee",
             "count": 1
           }
         ]
@@ -837,11 +837,11 @@
         "count": 5
       },
       {
-        "value": "rain",
+        "value": "water",
         "count": 4
       },
       {
-        "value": "dog",
+        "value": "rain",
         "count": 4
       }
     ],
@@ -859,11 +859,11 @@
         "count": 21
       },
       {
-        "value": "shark",
+        "value": "elephant",
         "count": 17
       },
       {
-        "value": "elephant",
+        "value": "shark",
         "count": 17
       }
     ]
@@ -896,11 +896,11 @@
       }
     ],
     "rarestFound": [
-      "elts",
-      "yeelin",
+      "linney",
+      "yelts",
       "istle",
-      "lenti",
-      "yeelins"
+      "sente",
+      "netes"
     ],
     "differentWordsFound": 192
   }
