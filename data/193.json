@@ -1,0 +1,905 @@
+{
+  "day": 193,
+  "lastFinished": 193,
+  "guesstimate": [
+    {
+      "id": 276,
+      "question": "How many seats does London's Wembley Stadium have?",
+      "unit": "seats",
+      "answer": 90000,
+      "fact": "Its 436-foot arch can be seen across much of London.",
+      "players": 109,
+      "median": 50000,
+      "exact": 3,
+      "close": 10,
+      "closeRule": "within 10%",
+      "guesses": [
+        80,
+        324,
+        652,
+        1244,
+        2000,
+        3000,
+        3000,
+        3000,
+        3000,
+        4500,
+        5000,
+        5000,
+        5000,
+        5000,
+        7000,
+        7850,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        12000,
+        15000,
+        15000,
+        15000,
+        19000,
+        20000,
+        20000,
+        20000,
+        22000,
+        23456,
+        25000,
+        25000,
+        30000,
+        30000,
+        30000,
+        32000,
+        38000,
+        40000,
+        40000,
+        40000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        54000,
+        55000,
+        60000,
+        60000,
+        60000,
+        63000,
+        67000,
+        70000,
+        70000,
+        72000,
+        75000,
+        75000,
+        75000,
+        76000,
+        78000,
+        80000,
+        80000,
+        80000,
+        80000,
+        80000,
+        80000,
+        84000,
+        85000,
+        85000,
+        85000,
+        86000,
+        90000,
+        90000,
+        90000,
+        95000,
+        95000,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        100000,
+        105000,
+        110000,
+        110000,
+        120000,
+        160000,
+        200000,
+        200000,
+        200000,
+        200000,
+        400000,
+        850000,
+        900000,
+        1000000,
+        5000000,
+        5000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 140,
+      "question": "How many light-years away is Proxima Centauri, the nearest star after the Sun, to one decimal place?",
+      "unit": "light-years",
+      "answer": 4.2,
+      "fact": "It is a small red dwarf, too faint to see without a telescope.",
+      "players": 107,
+      "median": 303.3,
+      "exact": 4,
+      "close": 10,
+      "closeRule": "within 10%",
+      "guesses": [
+        0.1,
+        0.27,
+        0.4,
+        0.9,
+        1.4,
+        1.5,
+        2.4,
+        2.5,
+        2.5,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4.2,
+        4.2,
+        4.2,
+        4.2,
+        4.3,
+        4.3,
+        4.3,
+        5,
+        5,
+        5,
+        5.3,
+        6.1,
+        6.5,
+        7,
+        7,
+        7.2,
+        8,
+        8.7,
+        10,
+        10.3,
+        18,
+        28,
+        30,
+        36.2,
+        37,
+        44.4,
+        45,
+        64,
+        74.6,
+        89,
+        100,
+        100.1,
+        100.2,
+        100.3,
+        120.9,
+        130,
+        150.2,
+        175.5,
+        303.3,
+        350,
+        400,
+        401,
+        456,
+        500,
+        500.6,
+        541,
+        600,
+        667,
+        1000,
+        1500.7,
+        2000,
+        4000,
+        7080.5,
+        10000,
+        30000,
+        57680.9,
+        60000,
+        64785,
+        143872.1,
+        200000,
+        223242,
+        300000,
+        325665.2,
+        400073,
+        600000,
+        620000,
+        800000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1440000,
+        3100000,
+        8000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        20000000,
+        70000000,
+        90000000,
+        369574824,
+        500000000,
+        978595324,
+        1000000000,
+        1000000000,
+        3000000000,
+        10000000000,
+        3000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 337,
+      "question": "How many different words are used in Dr. Seuss's Green Eggs and Ham?",
+      "unit": "words",
+      "answer": 50,
+      "fact": "He wrote it to win a bet with his publisher.",
+      "players": 104,
+      "median": 46,
+      "exact": 9,
+      "close": 18,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        7,
+        8,
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        12,
+        12,
+        12,
+        14,
+        15,
+        15,
+        15,
+        20,
+        25,
+        25,
+        25,
+        25,
+        25,
+        26,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        32,
+        32,
+        35,
+        35,
+        36,
+        40,
+        40,
+        41,
+        43,
+        43,
+        45,
+        45,
+        45,
+        45,
+        47,
+        47,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        53,
+        54,
+        55,
+        60,
+        63,
+        64,
+        73,
+        75,
+        78,
+        79,
+        80,
+        92,
+        99,
+        99,
+        100,
+        100,
+        100,
+        102,
+        106,
+        108,
+        109,
+        120,
+        122,
+        138,
+        150,
+        180,
+        250,
+        300,
+        450,
+        560,
+        600,
+        1400,
+        1900,
+        2000,
+        3000,
+        5000,
+        6000,
+        20000,
+        63000,
+        100000,
+        123345
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people regift.",
+    "answers": 1211,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "clothes",
+        "count": 170,
+        "pct": 14
+      },
+      {
+        "shown": "candle",
+        "count": 167,
+        "pct": 14
+      },
+      {
+        "shown": "books",
+        "count": 121,
+        "pct": 10
+      },
+      {
+        "shown": "gift card",
+        "count": 86,
+        "pct": 7
+      },
+      {
+        "shown": "Socks",
+        "count": 81,
+        "pct": 7
+      },
+      {
+        "shown": "wine",
+        "count": 58,
+        "pct": 5
+      },
+      {
+        "shown": "chocolate",
+        "count": 43,
+        "pct": 4
+      },
+      {
+        "shown": "bags",
+        "count": 31,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "fries",
+      "prompt": "Dip your fries in…",
+      "a": "Ketchup",
+      "b": "Mayo",
+      "counts": [
+        306,
+        86
+      ],
+      "players": 392
+    },
+    {
+      "id": "driver",
+      "prompt": "On a long drive you’d rather…",
+      "a": "Drive",
+      "b": "Be the DJ",
+      "counts": [
+        126,
+        266
+      ],
+      "players": 392
+    },
+    {
+      "id": "darkmode",
+      "prompt": "Dark mode?",
+      "a": "Always",
+      "b": "Light mode",
+      "counts": [
+        274,
+        118
+      ],
+      "players": 392
+    },
+    {
+      "id": "dogcat",
+      "prompt": "Dog person or cat person?",
+      "a": "Dog",
+      "b": "Cat",
+      "counts": [
+        227,
+        165
+      ],
+      "players": 392
+    },
+    {
+      "id": "oldmusic",
+      "prompt": "Your music?",
+      "a": "Old favorites",
+      "b": "Whatever’s new",
+      "counts": [
+        293,
+        99
+      ],
+      "players": 392
+    },
+    {
+      "id": "subscriptions",
+      "prompt": "Your subscriptions?",
+      "a": "Cancel them all",
+      "b": "Keep them all",
+      "counts": [
+        192,
+        200
+      ],
+      "players": 392
+    },
+    {
+      "id": "heating",
+      "prompt": "Turn the heating on…",
+      "a": "The first chilly day",
+      "b": "Sweater first",
+      "counts": [
+        143,
+        249
+      ],
+      "players": 392
+    }
+  ],
+  "doodle": {
+    "id": "4508818253807616",
+    "answer": "face",
+    "key": "face",
+    "lines": 9,
+    "strokes": [
+      [
+        117,
+        3,
+        111,
+        0,
+        92,
+        0,
+        74,
+        3,
+        45,
+        20,
+        26,
+        41,
+        11,
+        61,
+        3,
+        86,
+        0,
+        113,
+        1,
+        156,
+        4,
+        170,
+        19,
+        204,
+        32,
+        221,
+        48,
+        234,
+        64,
+        244,
+        90,
+        252,
+        141,
+        255,
+        158,
+        249,
+        168,
+        242,
+        195,
+        216,
+        210,
+        197,
+        218,
+        178,
+        223,
+        157,
+        223,
+        110,
+        215,
+        85,
+        202,
+        61,
+        185,
+        43,
+        146,
+        13,
+        123,
+        6,
+        103,
+        6
+      ],
+      [
+        45,
+        75,
+        64,
+        63,
+        94,
+        66
+      ],
+      [
+        125,
+        76,
+        133,
+        71,
+        156,
+        70,
+        161,
+        71,
+        168,
+        82
+      ],
+      [
+        44,
+        95,
+        52,
+        102,
+        68,
+        108,
+        71,
+        107,
+        82,
+        95
+      ],
+      [
+        121,
+        98,
+        124,
+        103,
+        137,
+        110,
+        151,
+        110,
+        160,
+        103
+      ],
+      [
+        132,
+        89,
+        132,
+        89
+      ],
+      [
+        69,
+        94,
+        69,
+        94
+      ],
+      [
+        107,
+        123,
+        100,
+        125,
+        98,
+        147,
+        100,
+        153,
+        108,
+        159,
+        114,
+        157,
+        115,
+        134
+      ],
+      [
+        68,
+        193,
+        83,
+        207,
+        97,
+        213,
+        117,
+        214,
+        128,
+        213,
+        137,
+        206,
+        146,
+        187
+      ]
+    ],
+    "players": 154,
+    "finished": 150,
+    "got": 148,
+    "gotByLine": [
+      26,
+      93,
+      22,
+      4,
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 103,
+    "finished": 45,
+    "climbedAll": 17,
+    "rungs": [
+      {
+        "word": "open",
+        "letters": 4,
+        "reached": 103,
+        "solved": 81,
+        "openers": [
+          {
+            "value": "word",
+            "count": 4
+          },
+          {
+            "value": "four",
+            "count": 3
+          },
+          {
+            "value": "read",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "enemy",
+        "letters": 5,
+        "reached": 76,
+        "solved": 50,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "stare",
+            "count": 4
+          },
+          {
+            "value": "adieu",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "word": "debate",
+        "letters": 6,
+        "reached": 49,
+        "solved": 41,
+        "openers": [
+          {
+            "value": "thanks",
+            "count": 2
+          },
+          {
+            "value": "audios",
+            "count": 2
+          },
+          {
+            "value": "estray",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "benefit",
+        "letters": 7,
+        "reached": 37,
+        "solved": 30,
+        "openers": [
+          {
+            "value": "commons",
+            "count": 1
+          },
+          {
+            "value": "friends",
+            "count": 1
+          },
+          {
+            "value": "traders",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "variance",
+        "letters": 8,
+        "reached": 29,
+        "solved": 23,
+        "openers": [
+          {
+            "value": "mountain",
+            "count": 3
+          },
+          {
+            "value": "beatings",
+            "count": 1
+          },
+          {
+            "value": "elephant",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "hepatitis",
+        "letters": 9,
+        "reached": 23,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "suspended",
+            "count": 1
+          },
+          {
+            "value": "vivacious",
+            "count": 1
+          },
+          {
+            "value": "porcelain",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "mercantile",
+        "letters": 10,
+        "reached": 18,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "bleachings",
+            "count": 1
+          },
+          {
+            "value": "porcelains",
+            "count": 1
+          },
+          {
+            "value": "characters",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "baguette",
+    "players": 112,
+    "found": 49,
+    "gaveUp": 37,
+    "medianGuesses": 30,
+    "fewestGuesses": 3,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 6
+      },
+      {
+        "value": "water",
+        "count": 5
+      },
+      {
+        "value": "hot",
+        "count": 4
+      },
+      {
+        "value": "apple",
+        "count": 3
+      },
+      {
+        "value": "christmas",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "bread",
+        "count": 60
+      },
+      {
+        "value": "sourdough",
+        "count": 27
+      },
+      {
+        "value": "croissant",
+        "count": 15
+      },
+      {
+        "value": "loaf",
+        "count": 14
+      },
+      {
+        "value": "brioche",
+        "count": 5
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "strongest",
+    "hidden": 44,
+    "players": 89,
+    "foundBigWord": 69,
+    "mostFound": [
+      {
+        "word": "strong",
+        "count": 78
+      },
+      {
+        "word": "rest",
+        "count": 72
+      },
+      {
+        "word": "test",
+        "count": 69
+      },
+      {
+        "word": "strongest",
+        "count": 69
+      },
+      {
+        "word": "nest",
+        "count": 61
+      }
+    ],
+    "rarestFound": [
+      "estros",
+      "sorns",
+      "sego",
+      "stentor",
+      "stots"
+    ],
+    "differentWordsFound": 240
+  }
+}
