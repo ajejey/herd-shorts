@@ -699,7 +699,7 @@
         "solved": 50,
         "openers": [
           {
-            "value": "audio",
+            "value": "adieu",
             "count": 4
           },
           {
@@ -707,7 +707,7 @@
             "count": 4
           },
           {
-            "value": "adieu",
+            "value": "audio",
             "count": 4
           }
         ]
@@ -727,7 +727,7 @@
             "count": 2
           },
           {
-            "value": "estray",
+            "value": "crispy",
             "count": 1
           }
         ]
@@ -739,15 +739,15 @@
         "solved": 30,
         "openers": [
           {
-            "value": "commons",
+            "value": "debater",
             "count": 1
           },
           {
-            "value": "friends",
+            "value": "cupcake",
             "count": 1
           },
           {
-            "value": "traders",
+            "value": "creates",
             "count": 1
           }
         ]
@@ -763,11 +763,11 @@
             "count": 3
           },
           {
-            "value": "beatings",
+            "value": "dictator",
             "count": 1
           },
           {
-            "value": "elephant",
+            "value": "complain",
             "count": 1
           }
         ]
@@ -779,15 +779,15 @@
         "solved": 18,
         "openers": [
           {
-            "value": "suspended",
+            "value": "plaything",
             "count": 1
           },
           {
-            "value": "vivacious",
+            "value": "imageries",
             "count": 1
           },
           {
-            "value": "porcelain",
+            "value": "resentful",
             "count": 1
           }
         ]
@@ -799,15 +799,15 @@
         "solved": 17,
         "openers": [
           {
-            "value": "bleachings",
-            "count": 1
-          },
-          {
-            "value": "porcelains",
-            "count": 1
-          },
-          {
             "value": "characters",
+            "count": 1
+          },
+          {
+            "value": "illustrate",
+            "count": 1
+          },
+          {
+            "value": "attenuated",
             "count": 1
           }
         ]
@@ -835,11 +835,11 @@
         "count": 4
       },
       {
-        "value": "apple",
+        "value": "dog",
         "count": 3
       },
       {
-        "value": "christmas",
+        "value": "apple",
         "count": 3
       }
     ],
@@ -881,11 +881,11 @@
         "count": 72
       },
       {
-        "word": "test",
+        "word": "strongest",
         "count": 69
       },
       {
-        "word": "strongest",
+        "word": "test",
         "count": 69
       },
       {
@@ -894,11 +894,11 @@
       }
     ],
     "rarestFound": [
-      "estros",
+      "stots",
+      "gosse",
+      "songster",
       "sorns",
-      "sego",
-      "stentor",
-      "stots"
+      "oses"
     ],
     "differentWordsFound": 240
   }
