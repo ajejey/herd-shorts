@@ -528,15 +528,15 @@
         "solved": 33,
         "openers": [
           {
-            "value": "stop",
-            "count": 3
-          },
-          {
             "value": "hand",
             "count": 3
           },
           {
-            "value": "boat",
+            "value": "stop",
+            "count": 3
+          },
+          {
+            "value": "farm",
             "count": 2
           }
         ]
@@ -548,15 +548,15 @@
         "solved": 24,
         "openers": [
           {
-            "value": "adieu",
-            "count": 3
-          },
-          {
             "value": "audio",
             "count": 3
           },
           {
-            "value": "steam",
+            "value": "adieu",
+            "count": 3
+          },
+          {
+            "value": "place",
             "count": 1
           }
         ]
@@ -572,11 +572,11 @@
             "count": 2
           },
           {
-            "value": "dreams",
+            "value": "friend",
             "count": 1
           },
           {
-            "value": "scared",
+            "value": "trades",
             "count": 1
           }
         ]
@@ -588,15 +588,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "giraffe",
-            "count": 1
-          },
-          {
             "value": "misread",
             "count": 1
           },
           {
-            "value": "ditched",
+            "value": "giraffe",
+            "count": 1
+          },
+          {
+            "value": "bushmen",
             "count": 1
           }
         ]
@@ -608,15 +608,15 @@
         "solved": 11,
         "openers": [
           {
-            "value": "managers",
+            "value": "jealousy",
             "count": 1
           },
           {
-            "value": "grounded",
+            "value": "stronger",
             "count": 1
           },
           {
-            "value": "thirteen",
+            "value": "bondings",
             "count": 1
           }
         ]
@@ -628,15 +628,15 @@
         "solved": 9,
         "openers": [
           {
-            "value": "knowledge",
+            "value": "fortnight",
             "count": 1
           },
           {
-            "value": "questions",
+            "value": "daughters",
             "count": 1
           },
           {
-            "value": "discovery",
+            "value": "cyberwars",
             "count": 1
           }
         ]
@@ -648,15 +648,15 @@
         "solved": 8,
         "openers": [
           {
+            "value": "watermarks",
+            "count": 1
+          },
+          {
             "value": "perfection",
             "count": 1
           },
           {
-            "value": "fortnights",
-            "count": 1
-          },
-          {
-            "value": "illustrate",
+            "value": "absolutely",
             "count": 1
           }
         ]
@@ -672,6 +672,10 @@
     "fewestGuesses": 1,
     "firstGuesses": [
       {
+        "value": "school",
+        "count": 3
+      },
+      {
         "value": "ocean",
         "count": 3
       },
@@ -680,15 +684,11 @@
         "count": 3
       },
       {
-        "value": "school",
-        "count": 3
-      },
-      {
-        "value": "party",
+        "value": "hot",
         "count": 2
       },
       {
-        "value": "cold",
+        "value": "vision",
         "count": 2
       }
     ],
@@ -698,19 +698,19 @@
         "count": 28
       },
       {
-        "value": "juice",
-        "count": 15
-      },
-      {
         "value": "shower",
         "count": 15
       },
       {
-        "value": "orange",
-        "count": 8
+        "value": "juice",
+        "count": 15
       },
       {
         "value": "spray",
+        "count": 8
+      },
+      {
+        "value": "orange",
         "count": 8
       }
     ]
@@ -738,16 +738,16 @@
         "count": 46
       },
       {
-        "word": "hole",
+        "word": "lash",
         "count": 45
       }
     ],
     "rarestFound": [
-      "obied",
-      "olea",
-      "lahs",
-      "halid",
-      "deils"
+      "delo",
+      "bedash",
+      "haole",
+      "dali",
+      "diable"
     ],
     "differentWordsFound": 322
   }
