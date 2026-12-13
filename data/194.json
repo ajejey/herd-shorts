@@ -1,0 +1,754 @@
+{
+  "day": 194,
+  "lastFinished": 194,
+  "guesstimate": [
+    {
+      "id": 321,
+      "question": "Roughly how many words are in all seven Harry Potter books combined?",
+      "unit": "words",
+      "answer": 1084170,
+      "fact": "Order of the Phoenix is the longest, at over 250,000 words.",
+      "players": 64,
+      "median": 550250,
+      "exact": 0,
+      "close": 6,
+      "closeRule": "within 10%",
+      "guesses": [
+        24,
+        221,
+        240,
+        1800,
+        2000,
+        3500,
+        10070,
+        10523,
+        20000,
+        26789,
+        28000,
+        34000,
+        42000,
+        47000,
+        50000,
+        50000,
+        70000,
+        78000,
+        125000,
+        200000,
+        200548,
+        240000,
+        250000,
+        300000,
+        350000,
+        500000,
+        500000,
+        500000,
+        500000,
+        500000,
+        500433,
+        500500,
+        600000,
+        670000,
+        700000,
+        700000,
+        800000,
+        850000,
+        900000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1450000,
+        1500000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        3000000,
+        4000000,
+        5000000,
+        5000000,
+        5000000,
+        13000000,
+        13675000,
+        20000000,
+        50000000,
+        855544524,
+        1000000000,
+        1003650000,
+        100000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 16,
+      "question": "Roughly how many rivets hold the Sydney Harbour Bridge together?",
+      "unit": "rivets",
+      "answer": 6000000,
+      "fact": "Locals nicknamed the steel arch \"the Coathanger\".",
+      "players": 61,
+      "median": 10000,
+      "exact": 2,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        6,
+        30,
+        50,
+        52,
+        60,
+        82,
+        100,
+        120,
+        121,
+        160,
+        250,
+        300,
+        500,
+        650,
+        667,
+        700,
+        1000,
+        1000,
+        1000,
+        1000,
+        2000,
+        3000,
+        3245,
+        3500,
+        5000,
+        5000,
+        5006,
+        6000,
+        6700,
+        10000,
+        10000,
+        10000,
+        25000,
+        25000,
+        40000,
+        60000,
+        70000,
+        100000,
+        200000,
+        200000,
+        210000,
+        237000,
+        500000,
+        500000,
+        600000,
+        628000,
+        1000000,
+        1000000,
+        1000000,
+        1250000,
+        2000000,
+        5000000,
+        6000000,
+        6000000,
+        6495237,
+        7000000,
+        10000000,
+        10000000,
+        10000000,
+        20000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 185,
+      "question": "How tall is Ben Nevis, the highest mountain in the UK, in feet?",
+      "unit": "feet",
+      "answer": 4413,
+      "fact": "Its summit is hidden in cloud on most days of the year.",
+      "players": 60,
+      "median": 10000,
+      "exact": 0,
+      "close": 0,
+      "closeRule": "within 10%",
+      "guesses": [
+        56,
+        120,
+        120,
+        126,
+        320,
+        500,
+        569,
+        800,
+        850,
+        930,
+        1500,
+        1600,
+        3000,
+        3000,
+        3500,
+        3568,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5200,
+        6000,
+        7000,
+        7500,
+        8000,
+        8000,
+        9000,
+        10000,
+        10000,
+        10000,
+        11000,
+        12000,
+        13100,
+        13120,
+        14000,
+        15000,
+        18000,
+        20000,
+        20000,
+        23000,
+        23000,
+        25000,
+        39482,
+        40000,
+        40000,
+        40000,
+        60000,
+        70000,
+        70000,
+        80000,
+        200000,
+        350000,
+        500000,
+        778888,
+        987665,
+        1000000,
+        15515118848,
+        963046093450724
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a reason the holidays are stressful.",
+    "answers": 1137,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "family",
+        "count": 226,
+        "pct": 20
+      },
+      {
+        "shown": "money",
+        "count": 173,
+        "pct": 15
+      },
+      {
+        "shown": "gifts",
+        "count": 113,
+        "pct": 10
+      },
+      {
+        "shown": "planning",
+        "count": 60,
+        "pct": 5
+      },
+      {
+        "shown": "Traveling",
+        "count": 43,
+        "pct": 4
+      },
+      {
+        "shown": "shopping",
+        "count": 34,
+        "pct": 3
+      },
+      {
+        "shown": "kids",
+        "count": 29,
+        "pct": 3
+      },
+      {
+        "shown": "cooking",
+        "count": 23,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "music",
+      "prompt": "While you clean?",
+      "a": "Music blasting",
+      "b": "Quiet",
+      "counts": [
+        227,
+        66
+      ],
+      "players": 293
+    },
+    {
+      "id": "binge",
+      "prompt": "A new season drops?",
+      "a": "Binge it tonight",
+      "b": "One a week",
+      "counts": [
+        186,
+        107
+      ],
+      "players": 293
+    },
+    {
+      "id": "stay",
+      "prompt": "Where to stay?",
+      "a": "A hotel",
+      "b": "A rental with a kitchen",
+      "counts": [
+        188,
+        105
+      ],
+      "players": 293
+    },
+    {
+      "id": "paper",
+      "prompt": "Books?",
+      "a": "Paper",
+      "b": "E-reader",
+      "counts": [
+        233,
+        60
+      ],
+      "players": 293
+    },
+    {
+      "id": "inbox",
+      "prompt": "Your inbox?",
+      "a": "Inbox zero",
+      "b": "4,000 unread",
+      "counts": [
+        154,
+        139
+      ],
+      "players": 293
+    },
+    {
+      "id": "goodbye",
+      "prompt": "Leaving a party?",
+      "a": "Say bye to everyone",
+      "b": "Slip out quietly",
+      "counts": [
+        126,
+        167
+      ],
+      "players": 293
+    },
+    {
+      "id": "mint",
+      "prompt": "Mint chocolate chip?",
+      "a": "Love it",
+      "b": "Tastes like toothpaste",
+      "counts": [
+        151,
+        142
+      ],
+      "players": 293
+    }
+  ],
+  "doodle": {
+    "id": "5682333292167168",
+    "answer": "bathtub",
+    "key": "bathtub",
+    "lines": 7,
+    "strokes": [
+      [
+        86,
+        2,
+        46,
+        1,
+        19,
+        13,
+        2,
+        31,
+        0,
+        44,
+        15,
+        60,
+        49,
+        77,
+        83,
+        85,
+        133,
+        91,
+        170,
+        90,
+        204,
+        79,
+        243,
+        57,
+        254,
+        44,
+        253,
+        35,
+        233,
+        21,
+        216,
+        16,
+        155,
+        7,
+        80,
+        2
+      ],
+      [
+        117,
+        16,
+        85,
+        16,
+        64,
+        22,
+        42,
+        33,
+        48,
+        45,
+        84,
+        61,
+        119,
+        68,
+        159,
+        67,
+        194,
+        55,
+        203,
+        50,
+        204,
+        46,
+        194,
+        36,
+        180,
+        32,
+        142,
+        30,
+        96,
+        33,
+        92,
+        30
+      ],
+      [
+        110,
+        29,
+        80,
+        20,
+        113,
+        28
+      ],
+      [
+        4,
+        54,
+        33,
+        105,
+        54,
+        120,
+        81,
+        129,
+        131,
+        131,
+        190,
+        115,
+        209,
+        105,
+        223,
+        87,
+        234,
+        45
+      ],
+      [
+        25,
+        90,
+        8,
+        100,
+        4,
+        107,
+        7,
+        114,
+        20,
+        112,
+        38,
+        100
+      ],
+      [
+        53,
+        117,
+        41,
+        138,
+        46,
+        145,
+        52,
+        145,
+        58,
+        140,
+        72,
+        123
+      ],
+      [
+        178,
+        127,
+        190,
+        134,
+        206,
+        133
+      ]
+    ],
+    "players": 86,
+    "finished": 79,
+    "got": 54,
+    "gotByLine": [
+      1,
+      0,
+      0,
+      4,
+      5,
+      13,
+      31
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 62,
+    "finished": 37,
+    "climbedAll": 8,
+    "rungs": [
+      {
+        "word": "hook",
+        "letters": 4,
+        "reached": 62,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "stop",
+            "count": 3
+          },
+          {
+            "value": "hand",
+            "count": 3
+          },
+          {
+            "value": "boat",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "young",
+        "letters": 5,
+        "reached": 32,
+        "solved": 24,
+        "openers": [
+          {
+            "value": "adieu",
+            "count": 3
+          },
+          {
+            "value": "audio",
+            "count": 3
+          },
+          {
+            "value": "steam",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "wisdom",
+        "letters": 6,
+        "reached": 24,
+        "solved": 19,
+        "openers": [
+          {
+            "value": "strong",
+            "count": 2
+          },
+          {
+            "value": "dreams",
+            "count": 1
+          },
+          {
+            "value": "scared",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "seventh",
+        "letters": 7,
+        "reached": 19,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "giraffe",
+            "count": 1
+          },
+          {
+            "value": "misread",
+            "count": 1
+          },
+          {
+            "value": "ditched",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "feedback",
+        "letters": 8,
+        "reached": 16,
+        "solved": 11,
+        "openers": [
+          {
+            "value": "managers",
+            "count": 1
+          },
+          {
+            "value": "grounded",
+            "count": 1
+          },
+          {
+            "value": "thirteen",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "landscape",
+        "letters": 9,
+        "reached": 11,
+        "solved": 9,
+        "openers": [
+          {
+            "value": "knowledge",
+            "count": 1
+          },
+          {
+            "value": "questions",
+            "count": 1
+          },
+          {
+            "value": "discovery",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "negligible",
+        "letters": 10,
+        "reached": 9,
+        "solved": 8,
+        "openers": [
+          {
+            "value": "perfection",
+            "count": 1
+          },
+          {
+            "value": "fortnights",
+            "count": 1
+          },
+          {
+            "value": "illustrate",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "splash",
+    "players": 82,
+    "found": 18,
+    "gaveUp": 45,
+    "medianGuesses": 35,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "ocean",
+        "count": 3
+      },
+      {
+        "value": "person",
+        "count": 3
+      },
+      {
+        "value": "school",
+        "count": 3
+      },
+      {
+        "value": "party",
+        "count": 2
+      },
+      {
+        "value": "cold",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "water",
+        "count": 28
+      },
+      {
+        "value": "juice",
+        "count": 15
+      },
+      {
+        "value": "shower",
+        "count": 15
+      },
+      {
+        "value": "orange",
+        "count": 8
+      },
+      {
+        "value": "spray",
+        "count": 8
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "abolished",
+    "hidden": 73,
+    "players": 69,
+    "foundBigWord": 51,
+    "mostFound": [
+      {
+        "word": "shed",
+        "count": 64
+      },
+      {
+        "word": "abolished",
+        "count": 51
+      },
+      {
+        "word": "bold",
+        "count": 51
+      },
+      {
+        "word": "boil",
+        "count": 46
+      },
+      {
+        "word": "hole",
+        "count": 45
+      }
+    ],
+    "rarestFound": [
+      "obied",
+      "olea",
+      "lahs",
+      "halid",
+      "deils"
+    ],
+    "differentWordsFound": 322
+  }
+}
