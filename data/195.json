@@ -1,0 +1,766 @@
+{
+  "day": 195,
+  "lastFinished": 195,
+  "guesstimate": [
+    {
+      "id": 256,
+      "question": "How many yards long is a cricket pitch?",
+      "unit": "yards",
+      "answer": 22,
+      "fact": "That is one chain, an old surveyor's measure.",
+      "players": 64,
+      "median": 51,
+      "exact": 2,
+      "close": 7,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        12,
+        12,
+        15,
+        15,
+        18,
+        18,
+        20,
+        20,
+        21,
+        21,
+        22,
+        22,
+        24,
+        25,
+        25,
+        25,
+        25,
+        30,
+        34,
+        34,
+        40,
+        50,
+        52,
+        60,
+        60,
+        66,
+        75,
+        85,
+        90,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        110,
+        120,
+        120,
+        120,
+        140,
+        150,
+        150,
+        158,
+        200,
+        200,
+        200,
+        250,
+        300,
+        300,
+        453,
+        560,
+        902
+      ],
+      "sampled": false
+    },
+    {
+      "id": 230,
+      "question": "Roughly how many miles long was the ancient Silk Road trade route?",
+      "unit": "miles",
+      "answer": 4000,
+      "fact": "It was really a network of routes, and few traders traveled all of it.",
+      "players": 62,
+      "median": 1841,
+      "exact": 3,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        6,
+        15,
+        16,
+        20,
+        20,
+        21,
+        26,
+        30,
+        50,
+        75,
+        83,
+        114,
+        150,
+        200,
+        300,
+        500,
+        512,
+        600,
+        700,
+        745,
+        800,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1200,
+        1682,
+        2000,
+        2000,
+        2000,
+        2000,
+        2300,
+        2456,
+        2500,
+        2500,
+        3000,
+        3000,
+        3021,
+        3500,
+        3500,
+        4000,
+        4000,
+        4000,
+        4500,
+        5000,
+        5000,
+        5000,
+        5000,
+        6000,
+        6000,
+        6000,
+        7000,
+        7200,
+        8000,
+        10000,
+        15000,
+        20000,
+        200000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 383,
+      "question": "In what year did the world's first cash machine (ATM) open, in London?",
+      "unit": "year",
+      "answer": 1967,
+      "fact": "Its first user was the comedy actor Reg Varney.",
+      "players": 61,
+      "median": 1971,
+      "exact": 1,
+      "close": 4,
+      "closeRule": "within 2 years",
+      "guesses": [
+        1780,
+        1820,
+        1860,
+        1862,
+        1876,
+        1920,
+        1920,
+        1925,
+        1925,
+        1926,
+        1929,
+        1930,
+        1935,
+        1940,
+        1948,
+        1950,
+        1950,
+        1953,
+        1958,
+        1959,
+        1962,
+        1963,
+        1964,
+        1965,
+        1965,
+        1967,
+        1969,
+        1970,
+        1970,
+        1970,
+        1971,
+        1971,
+        1972,
+        1972,
+        1972,
+        1973,
+        1974,
+        1975,
+        1975,
+        1975,
+        1975,
+        1976,
+        1976,
+        1978,
+        1978,
+        1978,
+        1980,
+        1980,
+        1981,
+        1981,
+        1982,
+        1984,
+        1984,
+        1985,
+        1985,
+        1987,
+        1989,
+        1989,
+        1990,
+        1992,
+        1995
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "What's the worst song to get stuck in your head?",
+    "answers": 3819,
+    "survey": false,
+    "tiles": [
+      {
+        "shown": "Baby shark",
+        "count": 547,
+        "pct": 14
+      },
+      {
+        "shown": "dance monkey",
+        "count": 444,
+        "pct": 12
+      },
+      {
+        "shown": "baby",
+        "count": 244,
+        "pct": 6
+      },
+      {
+        "shown": "Happy Birthday",
+        "count": 192,
+        "pct": 5
+      },
+      {
+        "shown": "never gonna give you up",
+        "count": 150,
+        "pct": 4
+      },
+      {
+        "shown": "friday",
+        "count": 80,
+        "pct": 2
+      },
+      {
+        "shown": "Shake it off",
+        "count": 78,
+        "pct": 2
+      },
+      {
+        "shown": "Taylor Swift",
+        "count": 69,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "ownboss",
+      "prompt": "Dream career?",
+      "a": "Be my own boss",
+      "b": "A steady paycheck",
+      "counts": [
+        141,
+        128
+      ],
+      "players": 269
+    },
+    {
+      "id": "power",
+      "prompt": "Pick a superpower.",
+      "a": "Fly",
+      "b": "Be invisible",
+      "counts": [
+        136,
+        133
+      ],
+      "players": 269
+    },
+    {
+      "id": "pancakes",
+      "prompt": "Pancakes or waffles?",
+      "a": "Pancakes",
+      "b": "Waffles",
+      "counts": [
+        128,
+        141
+      ],
+      "players": 269
+    },
+    {
+      "id": "grid",
+      "prompt": "Dream trip?",
+      "a": "A buzzing city",
+      "b": "Off the grid",
+      "counts": [
+        105,
+        164
+      ],
+      "players": 269
+    },
+    {
+      "id": "bath",
+      "prompt": "Bath or shower?",
+      "a": "Bath",
+      "b": "Shower",
+      "counts": [
+        63,
+        206
+      ],
+      "players": 269
+    },
+    {
+      "id": "phonesdinner",
+      "prompt": "Phones at the dinner table?",
+      "a": "Put away",
+      "b": "On the table",
+      "counts": [
+        172,
+        97
+      ],
+      "players": 269
+    },
+    {
+      "id": "silent",
+      "prompt": "Phone on silent?",
+      "a": "Always",
+      "b": "Ringer on",
+      "counts": [
+        176,
+        93
+      ],
+      "players": 269
+    }
+  ],
+  "doodle": {
+    "id": "4965831601553408",
+    "answer": "hamburger",
+    "key": "hamburger",
+    "lines": 9,
+    "strokes": [
+      [
+        11,
+        63,
+        25,
+        36,
+        46,
+        21,
+        73,
+        11,
+        123,
+        1,
+        173,
+        1,
+        203,
+        9,
+        219,
+        17,
+        246,
+        42,
+        252,
+        59,
+        248,
+        66,
+        214,
+        81,
+        184,
+        85,
+        125,
+        89,
+        70,
+        89,
+        37,
+        83,
+        13,
+        66
+      ],
+      [
+        75,
+        50,
+        75,
+        50
+      ],
+      [
+        129,
+        30,
+        126,
+        31,
+        125,
+        28
+      ],
+      [
+        82,
+        46,
+        83,
+        51
+      ],
+      [
+        187,
+        39,
+        184,
+        42
+      ],
+      [
+        15,
+        66,
+        7,
+        90,
+        7,
+        103,
+        10,
+        106,
+        98,
+        112,
+        194,
+        112,
+        232,
+        108,
+        243,
+        101,
+        255,
+        79,
+        255,
+        71,
+        252,
+        67
+      ],
+      [
+        13,
+        68,
+        12,
+        83,
+        19,
+        84,
+        218,
+        94,
+        243,
+        92,
+        248,
+        75
+      ],
+      [
+        24,
+        111,
+        8,
+        113,
+        0,
+        124,
+        27,
+        129,
+        48,
+        122,
+        82,
+        133,
+        128,
+        129,
+        154,
+        134,
+        187,
+        133,
+        223,
+        139,
+        239,
+        135,
+        242,
+        127,
+        234,
+        117,
+        205,
+        108
+      ],
+      [
+        24,
+        131,
+        25,
+        147,
+        40,
+        151,
+        218,
+        149,
+        222,
+        148,
+        219,
+        135
+      ]
+    ],
+    "players": 99,
+    "finished": 93,
+    "got": 91,
+    "gotByLine": [
+      9,
+      0,
+      2,
+      0,
+      5,
+      39,
+      21,
+      10,
+      5
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 74,
+    "finished": 36,
+    "climbedAll": 14,
+    "rungs": [
+      {
+        "word": "arch",
+        "letters": 4,
+        "reached": 74,
+        "solved": 58,
+        "openers": [
+          {
+            "value": "love",
+            "count": 3
+          },
+          {
+            "value": "play",
+            "count": 3
+          },
+          {
+            "value": "spot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "stamp",
+        "letters": 5,
+        "reached": 56,
+        "solved": 50,
+        "openers": [
+          {
+            "value": "house",
+            "count": 3
+          },
+          {
+            "value": "stare",
+            "count": 3
+          },
+          {
+            "value": "world",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "virtue",
+        "letters": 6,
+        "reached": 47,
+        "solved": 35,
+        "openers": [
+          {
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "treads",
+            "count": 1
+          },
+          {
+            "value": "thorns",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "capable",
+        "letters": 7,
+        "reached": 34,
+        "solved": 27,
+        "openers": [
+          {
+            "value": "picture",
+            "count": 2
+          },
+          {
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "latches",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "bulletin",
+        "letters": 8,
+        "reached": 26,
+        "solved": 19,
+        "openers": [
+          {
+            "value": "pictures",
+            "count": 2
+          },
+          {
+            "value": "language",
+            "count": 1
+          },
+          {
+            "value": "disagree",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "sophomore",
+        "letters": 9,
+        "reached": 18,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "subscribe",
+            "count": 1
+          },
+          {
+            "value": "staircase",
+            "count": 1
+          },
+          {
+            "value": "nightgown",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "incendiary",
+        "letters": 10,
+        "reached": 15,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "elevations",
+            "count": 1
+          },
+          {
+            "value": "technology",
+            "count": 1
+          },
+          {
+            "value": "lieutenant",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "seaweed",
+    "players": 77,
+    "found": 42,
+    "gaveUp": 15,
+    "medianGuesses": 27,
+    "fewestGuesses": 7,
+    "firstGuesses": [
+      {
+        "value": "music",
+        "count": 3
+      },
+      {
+        "value": "human",
+        "count": 3
+      },
+      {
+        "value": "water",
+        "count": 3
+      },
+      {
+        "value": "animal",
+        "count": 2
+      },
+      {
+        "value": "locket",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "tofu",
+        "count": 6
+      },
+      {
+        "value": "cucumber",
+        "count": 5
+      },
+      {
+        "value": "algae",
+        "count": 3
+      },
+      {
+        "value": "kelp",
+        "count": 3
+      },
+      {
+        "value": "avocado",
+        "count": 1
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "violently",
+    "hidden": 27,
+    "players": 64,
+    "foundBigWord": 53,
+    "mostFound": [
+      {
+        "word": "violently",
+        "count": 53
+      },
+      {
+        "word": "violet",
+        "count": 48
+      },
+      {
+        "word": "vile",
+        "count": 43
+      },
+      {
+        "word": "lent",
+        "count": 43
+      },
+      {
+        "word": "love",
+        "count": 42
+      }
+    ],
+    "rarestFound": [
+      "yont",
+      "lionly",
+      "tein",
+      "onely",
+      "loti"
+    ],
+    "differentWordsFound": 116
+  }
+}
