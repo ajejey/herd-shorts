@@ -544,11 +544,11 @@
             "count": 3
           },
           {
-            "value": "play",
+            "value": "spot",
             "count": 3
           },
           {
-            "value": "spot",
+            "value": "play",
             "count": 3
           }
         ]
@@ -568,7 +568,7 @@
             "count": 3
           },
           {
-            "value": "world",
+            "value": "water",
             "count": 2
           }
         ]
@@ -584,11 +584,11 @@
             "count": 2
           },
           {
-            "value": "treads",
+            "value": "refuse",
             "count": 1
           },
           {
-            "value": "thorns",
+            "value": "looped",
             "count": 1
           }
         ]
@@ -600,15 +600,15 @@
         "solved": 27,
         "openers": [
           {
-            "value": "picture",
-            "count": 2
-          },
-          {
             "value": "isolate",
             "count": 2
           },
           {
-            "value": "latches",
+            "value": "picture",
+            "count": 2
+          },
+          {
+            "value": "flowers",
             "count": 1
           }
         ]
@@ -624,11 +624,11 @@
             "count": 2
           },
           {
-            "value": "language",
+            "value": "deadbolt",
             "count": 1
           },
           {
-            "value": "disagree",
+            "value": "bulletin",
             "count": 1
           }
         ]
@@ -640,15 +640,15 @@
         "solved": 15,
         "openers": [
           {
-            "value": "subscribe",
+            "value": "butterfly",
             "count": 1
           },
           {
-            "value": "staircase",
+            "value": "conjuring",
             "count": 1
           },
           {
-            "value": "nightgown",
+            "value": "umbrellas",
             "count": 1
           }
         ]
@@ -660,15 +660,15 @@
         "solved": 14,
         "openers": [
           {
-            "value": "elevations",
+            "value": "incendiary",
             "count": 1
           },
           {
-            "value": "technology",
+            "value": "stammering",
             "count": 1
           },
           {
-            "value": "lieutenant",
+            "value": "categories",
             "count": 1
           }
         ]
@@ -684,11 +684,11 @@
     "fewestGuesses": 7,
     "firstGuesses": [
       {
-        "value": "music",
+        "value": "human",
         "count": 3
       },
       {
-        "value": "human",
+        "value": "music",
         "count": 3
       },
       {
@@ -696,11 +696,11 @@
         "count": 3
       },
       {
-        "value": "animal",
+        "value": "hot",
         "count": 2
       },
       {
-        "value": "locket",
+        "value": "ice",
         "count": 2
       }
     ],
@@ -742,11 +742,11 @@
         "count": 48
       },
       {
-        "word": "vile",
+        "word": "lent",
         "count": 43
       },
       {
-        "word": "lent",
+        "word": "vile",
         "count": 43
       },
       {
@@ -755,11 +755,11 @@
       }
     ],
     "rarestFound": [
-      "yont",
-      "lionly",
-      "tein",
+      "ventil",
+      "loti",
       "onely",
-      "loti"
+      "nevi",
+      "tein"
     ],
     "differentWordsFound": 116
   }
