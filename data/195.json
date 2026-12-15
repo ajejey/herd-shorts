@@ -584,11 +584,11 @@
             "count": 2
           },
           {
-            "value": "refuse",
+            "value": "looped",
             "count": 1
           },
           {
-            "value": "looped",
+            "value": "locked",
             "count": 1
           }
         ]
@@ -600,15 +600,15 @@
         "solved": 27,
         "openers": [
           {
-            "value": "isolate",
-            "count": 2
-          },
-          {
             "value": "picture",
             "count": 2
           },
           {
-            "value": "flowers",
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "masters",
             "count": 1
           }
         ]
@@ -628,7 +628,7 @@
             "count": 1
           },
           {
-            "value": "bulletin",
+            "value": "language",
             "count": 1
           }
         ]
@@ -640,15 +640,15 @@
         "solved": 15,
         "openers": [
           {
-            "value": "butterfly",
-            "count": 1
-          },
-          {
             "value": "conjuring",
             "count": 1
           },
           {
-            "value": "umbrellas",
+            "value": "facetious",
+            "count": 1
+          },
+          {
+            "value": "butterfly",
             "count": 1
           }
         ]
@@ -668,7 +668,7 @@
             "count": 1
           },
           {
-            "value": "categories",
+            "value": "connection",
             "count": 1
           }
         ]
@@ -684,11 +684,11 @@
     "fewestGuesses": 7,
     "firstGuesses": [
       {
-        "value": "human",
+        "value": "music",
         "count": 3
       },
       {
-        "value": "music",
+        "value": "human",
         "count": 3
       },
       {
@@ -696,11 +696,11 @@
         "count": 3
       },
       {
-        "value": "hot",
+        "value": "animal",
         "count": 2
       },
       {
-        "value": "ice",
+        "value": "locket",
         "count": 2
       }
     ],
@@ -742,11 +742,11 @@
         "count": 48
       },
       {
-        "word": "lent",
+        "word": "vile",
         "count": 43
       },
       {
-        "word": "vile",
+        "word": "lent",
         "count": 43
       },
       {
@@ -755,10 +755,10 @@
       }
     ],
     "rarestFound": [
-      "ventil",
-      "loti",
-      "onely",
+      "yont",
       "nevi",
+      "loti",
+      "lionly",
       "tein"
     ],
     "differentWordsFound": 116
