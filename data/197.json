@@ -1,0 +1,891 @@
+{
+  "day": 197,
+  "lastFinished": 197,
+  "guesstimate": [
+    {
+      "id": 147,
+      "question": "Roughly how far away is the edge of the observable universe, in light-years?",
+      "unit": "light-years",
+      "answer": 46500000000,
+      "fact": "It is farther than 13.8 billion because space itself has been expanding.",
+      "players": 98,
+      "median": 2217732.5,
+      "exact": 2,
+      "close": 5,
+      "closeRule": "within 10%",
+      "guesses": [
+        6,
+        7,
+        7,
+        10,
+        10,
+        20,
+        25,
+        25,
+        42,
+        50,
+        90,
+        100,
+        100,
+        100,
+        200,
+        256,
+        260,
+        300,
+        300,
+        300,
+        300,
+        300,
+        500,
+        500,
+        500,
+        1000,
+        1000,
+        2758,
+        3892,
+        4000,
+        9999,
+        10000,
+        10000,
+        23450,
+        30000,
+        67000,
+        80000,
+        100000,
+        100000,
+        200000,
+        200000,
+        600000,
+        688368,
+        832874,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        2000000,
+        2435465,
+        6700000,
+        9000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        67000000,
+        80000000,
+        82818181,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        200000000,
+        250000000,
+        600000000,
+        999999999,
+        1000000000,
+        1000000000,
+        1000000000,
+        1200000000,
+        1525000000,
+        3000000000,
+        4000000000,
+        4000000000,
+        5000000000,
+        5215665632,
+        7000000000,
+        7500000000,
+        10000000000,
+        10000000000,
+        12000000000,
+        14000000000,
+        46000000000,
+        46500000000,
+        46500000000,
+        50000000000,
+        50000000000,
+        1000000000000,
+        1000000000000,
+        1000000000000,
+        2222222222222,
+        50000000000000,
+        100000000000000,
+        180000000000000,
+        1000000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 225,
+      "question": "In what year were the first Nobel Prizes awarded?",
+      "unit": "year",
+      "answer": 1901,
+      "fact": "Alfred Nobel, the inventor of dynamite, funded them in his will.",
+      "players": 94,
+      "median": 1909,
+      "exact": 5,
+      "close": 10,
+      "closeRule": "within 2 years",
+      "guesses": [
+        1685,
+        1739,
+        1750,
+        1800,
+        1807,
+        1820,
+        1822,
+        1827,
+        1837,
+        1839,
+        1840,
+        1845,
+        1845,
+        1850,
+        1850,
+        1850,
+        1850,
+        1850,
+        1852,
+        1856,
+        1857,
+        1858,
+        1867,
+        1872,
+        1875,
+        1875,
+        1875,
+        1876,
+        1881,
+        1890,
+        1890,
+        1890,
+        1891,
+        1900,
+        1900,
+        1901,
+        1901,
+        1901,
+        1901,
+        1901,
+        1902,
+        1903,
+        1903,
+        1907,
+        1907,
+        1909,
+        1909,
+        1909,
+        1910,
+        1910,
+        1912,
+        1912,
+        1913,
+        1916,
+        1918,
+        1920,
+        1920,
+        1920,
+        1920,
+        1920,
+        1921,
+        1921,
+        1921,
+        1922,
+        1924,
+        1925,
+        1930,
+        1930,
+        1930,
+        1934,
+        1934,
+        1934,
+        1934,
+        1935,
+        1938,
+        1940,
+        1943,
+        1945,
+        1945,
+        1946,
+        1950,
+        1950,
+        1950,
+        1956,
+        1956,
+        1956,
+        1960,
+        1967,
+        1967,
+        1968,
+        1974,
+        1984,
+        1988,
+        10000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 67,
+      "question": "Roughly how many rod cells, which see in dim light, are in one human retina?",
+      "unit": "rod cells",
+      "answer": 120000000,
+      "fact": "The color-seeing cone cells are far fewer, about 6 million per eye.",
+      "players": 87,
+      "median": 500,
+      "exact": 0,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        7,
+        7,
+        12,
+        12,
+        12,
+        12,
+        15,
+        18,
+        25,
+        30,
+        37,
+        40,
+        45,
+        50,
+        50,
+        52,
+        56,
+        57,
+        66,
+        70,
+        100,
+        100,
+        100,
+        100,
+        112,
+        200,
+        200,
+        200,
+        206,
+        222,
+        250,
+        250,
+        342,
+        350,
+        500,
+        500,
+        500,
+        500,
+        700,
+        1000,
+        1000,
+        1000,
+        1000,
+        1200,
+        2000,
+        2000,
+        3500,
+        4000,
+        5000,
+        6000,
+        10000,
+        10000,
+        20000,
+        20000,
+        20000,
+        45000,
+        50000,
+        100000,
+        100000,
+        222000,
+        500000,
+        800000,
+        1000000,
+        1000000,
+        1000000,
+        3000000,
+        5000000,
+        10000000,
+        10000000,
+        12000000,
+        30000000,
+        50000000,
+        50000000,
+        70000000,
+        100000000,
+        125000000,
+        185000000,
+        500000000,
+        10000000000,
+        300000000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people say when they open a gift they don't like.",
+    "answers": 1057,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Thank you",
+        "count": 405,
+        "pct": 38
+      },
+      {
+        "shown": "wow",
+        "count": 127,
+        "pct": 12
+      },
+      {
+        "shown": "oh",
+        "count": 123,
+        "pct": 12
+      },
+      {
+        "shown": "its nice",
+        "count": 67,
+        "pct": 6
+      },
+      {
+        "shown": "i love it",
+        "count": 62,
+        "pct": 6
+      },
+      {
+        "shown": "Oh wow",
+        "count": 34,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "breakfast",
+      "prompt": "Breakfast?",
+      "a": "Most important meal",
+      "b": "I skip it",
+      "counts": [
+        159,
+        234
+      ],
+      "players": 393
+    },
+    {
+      "id": "late",
+      "prompt": "Showing up to a party?",
+      "a": "Right on time",
+      "b": "Fashionably late",
+      "counts": [
+        218,
+        175
+      ],
+      "players": 393
+    },
+    {
+      "id": "samespot",
+      "prompt": "Same vacation spot every year?",
+      "a": "Yes, it’s our place",
+      "b": "Somewhere new",
+      "counts": [
+        108,
+        285
+      ],
+      "players": 393
+    },
+    {
+      "id": "notifs",
+      "prompt": "Phone notifications?",
+      "a": "All on",
+      "b": "Almost all off",
+      "counts": [
+        110,
+        283
+      ],
+      "players": 393
+    },
+    {
+      "id": "socks",
+      "prompt": "Socks in bed?",
+      "a": "Yes, cozy",
+      "b": "Never",
+      "counts": [
+        138,
+        255
+      ],
+      "players": 393
+    },
+    {
+      "id": "reality",
+      "prompt": "Reality TV?",
+      "a": "Guilty pleasure",
+      "b": "Can’t stand it",
+      "counts": [
+        161,
+        232
+      ],
+      "players": 393
+    },
+    {
+      "id": "cameras",
+      "prompt": "Cameras on in meetings?",
+      "a": "On",
+      "b": "Off",
+      "counts": [
+        111,
+        282
+      ],
+      "players": 393
+    }
+  ],
+  "doodle": {
+    "id": "5736992207798272",
+    "answer": "rabbit",
+    "key": "rabbit",
+    "lines": 14,
+    "strokes": [
+      [
+        9,
+        0,
+        0,
+        21,
+        0,
+        47,
+        7,
+        87,
+        16,
+        118,
+        27,
+        145,
+        29,
+        137
+      ],
+      [
+        13,
+        0,
+        31,
+        8,
+        47,
+        21,
+        59,
+        38,
+        68,
+        59,
+        73,
+        84,
+        73,
+        141,
+        62,
+        147,
+        58,
+        145,
+        55,
+        136
+      ],
+      [
+        16,
+        32,
+        27,
+        74,
+        38,
+        102,
+        43,
+        109,
+        42,
+        103
+      ],
+      [
+        24,
+        24,
+        33,
+        37,
+        40,
+        53,
+        54,
+        111,
+        51,
+        113
+      ],
+      [
+        97,
+        136,
+        105,
+        107,
+        130,
+        60,
+        157,
+        20,
+        167,
+        10,
+        176,
+        47,
+        175,
+        65,
+        170,
+        90,
+        147,
+        131,
+        141,
+        135,
+        133,
+        132
+      ],
+      [
+        151,
+        51,
+        136,
+        100
+      ],
+      [
+        153,
+        49,
+        154,
+        62,
+        142,
+        102,
+        124,
+        120,
+        102,
+        132
+      ],
+      [
+        72,
+        138,
+        88,
+        132,
+        90,
+        138
+      ],
+      [
+        18,
+        149,
+        5,
+        178,
+        6,
+        191,
+        16,
+        214,
+        47,
+        248,
+        61,
+        254,
+        75,
+        254,
+        139,
+        218,
+        154,
+        203,
+        170,
+        160,
+        172,
+        140,
+        165,
+        130,
+        150,
+        128
+      ],
+      [
+        63,
+        167,
+        61,
+        171
+      ],
+      [
+        98,
+        171,
+        101,
+        171,
+        99,
+        169
+      ],
+      [
+        72,
+        193,
+        79,
+        191,
+        82,
+        198,
+        78,
+        201,
+        72,
+        194
+      ],
+      [
+        78,
+        202,
+        78,
+        212,
+        72,
+        216,
+        62,
+        213,
+        61,
+        202
+      ],
+      [
+        77,
+        212,
+        83,
+        218,
+        92,
+        219,
+        104,
+        211,
+        114,
+        194
+      ]
+    ],
+    "players": 160,
+    "finished": 157,
+    "got": 157,
+    "gotByLine": [
+      3,
+      54,
+      14,
+      8,
+      58,
+      6,
+      2,
+      4,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 101,
+    "finished": 67,
+    "climbedAll": 13,
+    "rungs": [
+      {
+        "word": "jury",
+        "letters": 4,
+        "reached": 101,
+        "solved": 41,
+        "openers": [
+          {
+            "value": "word",
+            "count": 5
+          },
+          {
+            "value": "love",
+            "count": 5
+          },
+          {
+            "value": "star",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "word": "legal",
+        "letters": 5,
+        "reached": 40,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "adieu",
+            "count": 3
+          },
+          {
+            "value": "audio",
+            "count": 3
+          },
+          {
+            "value": "stare",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "finish",
+        "letters": 6,
+        "reached": 32,
+        "solved": 28,
+        "openers": [
+          {
+            "value": "spunky",
+            "count": 1
+          },
+          {
+            "value": "traces",
+            "count": 1
+          },
+          {
+            "value": "quicky",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "barrier",
+        "letters": 7,
+        "reached": 27,
+        "solved": 23,
+        "openers": [
+          {
+            "value": "springy",
+            "count": 1
+          },
+          {
+            "value": "barrier",
+            "count": 1
+          },
+          {
+            "value": "treason",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "reassure",
+        "letters": 8,
+        "reached": 23,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "cleaners",
+            "count": 2
+          },
+          {
+            "value": "caprices",
+            "count": 1
+          },
+          {
+            "value": "treasure",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "discredit",
+        "letters": 9,
+        "reached": 20,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "precision",
+            "count": 1
+          },
+          {
+            "value": "pearlings",
+            "count": 1
+          },
+          {
+            "value": "relations",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "hullabaloo",
+        "letters": 10,
+        "reached": 15,
+        "solved": 13,
+        "openers": [
+          {
+            "value": "pentagonal",
+            "count": 1
+          },
+          {
+            "value": "resonances",
+            "count": 1
+          },
+          {
+            "value": "illustrate",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "volcano",
+    "players": 121,
+    "found": 85,
+    "gaveUp": 15,
+    "medianGuesses": 23,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "animal",
+        "count": 7
+      },
+      {
+        "value": "dog",
+        "count": 4
+      },
+      {
+        "value": "hot",
+        "count": 4
+      },
+      {
+        "value": "goat",
+        "count": 3
+      },
+      {
+        "value": "school",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "lava",
+        "count": 13
+      },
+      {
+        "value": "eruption",
+        "count": 3
+      },
+      {
+        "value": "crater",
+        "count": 1
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "awareness",
+    "hidden": 31,
+    "players": 93,
+    "foundBigWord": 76,
+    "mostFound": [
+      {
+        "word": "aware",
+        "count": 78
+      },
+      {
+        "word": "awareness",
+        "count": 76
+      },
+      {
+        "word": "ware",
+        "count": 65
+      },
+      {
+        "word": "wear",
+        "count": 61
+      },
+      {
+        "word": "near",
+        "count": 57
+      }
+    ],
+    "rarestFound": [
+      "ranas",
+      "sena",
+      "sene",
+      "ensews",
+      "ensew"
+    ],
+    "differentWordsFound": 164
+  }
+}
