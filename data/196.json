@@ -657,11 +657,11 @@
             "count": 6
           },
           {
-            "value": "stare",
+            "value": "adieu",
             "count": 4
           },
           {
-            "value": "adieu",
+            "value": "stare",
             "count": 4
           }
         ]
@@ -673,15 +673,15 @@
         "solved": 47,
         "openers": [
           {
+            "value": "rights",
+            "count": 2
+          },
+          {
             "value": "toasty",
             "count": 2
           },
           {
             "value": "should",
-            "count": 2
-          },
-          {
-            "value": "rights",
             "count": 2
           }
         ]
@@ -693,15 +693,15 @@
         "solved": 33,
         "openers": [
           {
-            "value": "hardest",
-            "count": 2
-          },
-          {
             "value": "numbers",
             "count": 2
           },
           {
-            "value": "killers",
+            "value": "hardest",
+            "count": 2
+          },
+          {
+            "value": "lesbian",
             "count": 1
           }
         ]
@@ -721,7 +721,7 @@
             "count": 2
           },
           {
-            "value": "surgeons",
+            "value": "blinking",
             "count": 1
           }
         ]
@@ -733,15 +733,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "beautiful",
-            "count": 2
-          },
-          {
             "value": "pearlings",
             "count": 2
           },
           {
-            "value": "treasures",
+            "value": "beautiful",
+            "count": 2
+          },
+          {
+            "value": "elephants",
             "count": 1
           }
         ]
@@ -757,7 +757,7 @@
             "count": 2
           },
           {
-            "value": "incredible",
+            "value": "illustrate",
             "count": 1
           },
           {
@@ -793,7 +793,7 @@
         "count": 3
       },
       {
-        "value": "cat",
+        "value": "home",
         "count": 2
       }
     ],
@@ -815,7 +815,7 @@
         "count": 7
       },
       {
-        "value": "werewolf",
+        "value": "coyote",
         "count": 6
       }
     ]
@@ -848,11 +848,11 @@
       }
     ],
     "rarestFound": [
-      "tinnie",
-      "gert",
-      "genii",
-      "tirage",
-      "geta"
+      "targe",
+      "inaner",
+      "engrain",
+      "geta",
+      "integrin"
     ],
     "differentWordsFound": 187
   }
