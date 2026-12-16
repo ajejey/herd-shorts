@@ -1,0 +1,859 @@
+{
+  "day": 196,
+  "lastFinished": 196,
+  "guesstimate": [
+    {
+      "id": 39,
+      "question": "Roughly how many gallons of fresh water does it take to move one ship through the Panama Canal?",
+      "unit": "gallons",
+      "answer": 50000000,
+      "fact": "The water flows through the locks by gravity from a lake; no pumps are needed.",
+      "players": 80,
+      "median": 176000,
+      "exact": 3,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        35,
+        50,
+        80,
+        85,
+        300,
+        500,
+        500,
+        1000,
+        1000,
+        2000,
+        2000,
+        2000,
+        3000,
+        3000,
+        3000,
+        5000,
+        6000,
+        8877,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        20000,
+        25000,
+        40000,
+        45000,
+        50000,
+        50000,
+        50000,
+        50000,
+        66528,
+        75000,
+        80000,
+        100000,
+        123432,
+        152000,
+        200000,
+        200000,
+        250000,
+        265000,
+        450000,
+        500000,
+        500000,
+        575000,
+        670000,
+        750000,
+        800000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1097486,
+        2000000,
+        2000000,
+        2500000,
+        3000000,
+        3000000,
+        4000000,
+        5000000,
+        6000000,
+        6000000,
+        6000000,
+        6850000,
+        7000000,
+        10000000,
+        10000000,
+        10000000,
+        30000000,
+        30000000,
+        36000000,
+        50000000,
+        50000000,
+        50000000,
+        100000000,
+        1000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 133,
+      "question": "How many Space Shuttle missions flew between 1981 and 2011?",
+      "unit": "missions",
+      "answer": 135,
+      "fact": "Discovery flew the most of any orbiter, 39 missions.",
+      "players": 77,
+      "median": 24,
+      "exact": 1,
+      "close": 4,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        2,
+        2,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        8,
+        8,
+        8,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        11,
+        11,
+        12,
+        12,
+        13,
+        15,
+        15,
+        15,
+        15,
+        17,
+        20,
+        20,
+        20,
+        23,
+        23,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        26,
+        27,
+        32,
+        36,
+        38,
+        39,
+        40,
+        42,
+        43,
+        45,
+        45,
+        47,
+        50,
+        56,
+        57,
+        62,
+        64,
+        65,
+        70,
+        74,
+        75,
+        95,
+        100,
+        100,
+        120,
+        120,
+        128,
+        134,
+        135,
+        138,
+        237,
+        550,
+        1000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 215,
+      "question": "In what year did the Penny Black, the first adhesive postage stamp, go on sale?",
+      "unit": "year",
+      "answer": 1840,
+      "fact": "It showed a portrait of a young Queen Victoria.",
+      "players": 75,
+      "median": 1894,
+      "exact": 2,
+      "close": 2,
+      "closeRule": "within 2 years",
+      "guesses": [
+        1,
+        1409,
+        1623,
+        1759,
+        1780,
+        1803,
+        1804,
+        1805,
+        1822,
+        1840,
+        1840,
+        1845,
+        1849,
+        1850,
+        1850,
+        1850,
+        1852,
+        1856,
+        1861,
+        1865,
+        1865,
+        1867,
+        1868,
+        1870,
+        1875,
+        1875,
+        1880,
+        1880,
+        1881,
+        1885,
+        1886,
+        1890,
+        1890,
+        1890,
+        1890,
+        1890,
+        1892,
+        1894,
+        1895,
+        1896,
+        1896,
+        1898,
+        1898,
+        1901,
+        1901,
+        1905,
+        1908,
+        1920,
+        1921,
+        1921,
+        1922,
+        1923,
+        1923,
+        1923,
+        1925,
+        1927,
+        1930,
+        1932,
+        1937,
+        1942,
+        1945,
+        1945,
+        1947,
+        1950,
+        1950,
+        1952,
+        1957,
+        1963,
+        1968,
+        1973,
+        1973,
+        1977,
+        1979,
+        1994,
+        2000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a holiday tradition families have.",
+    "answers": 753,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "christmas",
+        "count": 97,
+        "pct": 13
+      },
+      {
+        "shown": "dinners",
+        "count": 88,
+        "pct": 12
+      },
+      {
+        "shown": "presents",
+        "count": 77,
+        "pct": 10
+      },
+      {
+        "shown": "Gift exchange",
+        "count": 26,
+        "pct": 3
+      },
+      {
+        "shown": "Eating",
+        "count": 24,
+        "pct": 3
+      },
+      {
+        "shown": "christmas tree",
+        "count": 22,
+        "pct": 3
+      },
+      {
+        "shown": "Games",
+        "count": 20,
+        "pct": 3
+      },
+      {
+        "shown": "thanksgiving",
+        "count": 20,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "coaster",
+      "prompt": "Roller coasters?",
+      "a": "Front seat",
+      "b": "I’ll hold the bags",
+      "counts": [
+        241,
+        131
+      ],
+      "players": 372
+    },
+    {
+      "id": "keep",
+      "prompt": "Old stuff in the closet?",
+      "a": "Keep it, just in case",
+      "b": "Toss it",
+      "counts": [
+        267,
+        105
+      ],
+      "players": 372
+    },
+    {
+      "id": "raisins",
+      "prompt": "Raisins in cookies?",
+      "a": "Yes, delicious",
+      "b": "A betrayal",
+      "counts": [
+        115,
+        257
+      ],
+      "players": 372
+    },
+    {
+      "id": "title",
+      "prompt": "Pick one.",
+      "a": "A bigger title",
+      "b": "A bigger paycheck",
+      "counts": [
+        23,
+        349
+      ],
+      "players": 372
+    },
+    {
+      "id": "cart",
+      "prompt": "Return the shopping cart?",
+      "a": "Every time",
+      "b": "If it’s on the way",
+      "counts": [
+        331,
+        41
+      ],
+      "players": 372
+    },
+    {
+      "id": "receipts",
+      "prompt": "Read receipts?",
+      "a": "On",
+      "b": "Off",
+      "counts": [
+        164,
+        208
+      ],
+      "players": 372
+    },
+    {
+      "id": "roadmusic",
+      "prompt": "On a road trip?",
+      "a": "Music up loud",
+      "b": "Podcasts",
+      "counts": [
+        310,
+        62
+      ],
+      "players": 372
+    }
+  ],
+  "doodle": {
+    "id": "5860678319472640",
+    "answer": "helicopter",
+    "key": "helicopter",
+    "lines": 13,
+    "strokes": [
+      [
+        52,
+        74,
+        36,
+        75,
+        17,
+        86,
+        4,
+        108,
+        2,
+        129,
+        7,
+        136,
+        21,
+        143,
+        82,
+        147,
+        220,
+        136,
+        244,
+        130,
+        252,
+        118,
+        255,
+        86,
+        249,
+        37,
+        247,
+        36,
+        244,
+        38,
+        223,
+        70,
+        211,
+        76,
+        142,
+        79,
+        48,
+        74
+      ],
+      [
+        90,
+        75,
+        96,
+        43
+      ],
+      [
+        98,
+        27,
+        92,
+        27,
+        88,
+        30,
+        85,
+        42,
+        101,
+        46,
+        120,
+        43,
+        131,
+        33,
+        131,
+        29,
+        122,
+        24,
+        106,
+        23,
+        89,
+        31
+      ],
+      [
+        27,
+        141,
+        25,
+        164,
+        29,
+        166,
+        221,
+        166,
+        227,
+        164,
+        236,
+        127,
+        234,
+        125
+      ],
+      [
+        88,
+        31,
+        44,
+        1,
+        70,
+        1,
+        79,
+        3,
+        93,
+        14,
+        107,
+        32
+      ],
+      [
+        107,
+        21,
+        156,
+        2,
+        178,
+        1,
+        179,
+        10,
+        172,
+        15,
+        117,
+        29
+      ],
+      [
+        113,
+        39,
+        140,
+        70,
+        151,
+        78,
+        161,
+        78,
+        158,
+        64,
+        141,
+        42,
+        129,
+        30,
+        124,
+        30
+      ],
+      [
+        103,
+        42,
+        41,
+        64,
+        79,
+        52,
+        125,
+        32
+      ],
+      [
+        72,
+        80,
+        66,
+        105,
+        4,
+        108,
+        1,
+        105
+      ],
+      [
+        67,
+        87,
+        71,
+        76
+      ],
+      [
+        105,
+        78,
+        104,
+        107,
+        98,
+        144,
+        98,
+        91,
+        102,
+        76,
+        62,
+        79
+      ],
+      [
+        83,
+        106,
+        92,
+        102
+      ],
+      [
+        251,
+        46,
+        224,
+        43,
+        214,
+        56,
+        208,
+        70
+      ]
+    ],
+    "players": 159,
+    "finished": 151,
+    "got": 148,
+    "gotByLine": [
+      19,
+      23,
+      29,
+      9,
+      28,
+      30,
+      4,
+      1,
+      3,
+      0,
+      1,
+      0,
+      1
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 90,
+    "finished": 39,
+    "climbedAll": 11,
+    "rungs": [
+      {
+        "word": "note",
+        "letters": 4,
+        "reached": 90,
+        "solved": 73,
+        "openers": [
+          {
+            "value": "play",
+            "count": 4
+          },
+          {
+            "value": "star",
+            "count": 3
+          },
+          {
+            "value": "four",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "toast",
+        "letters": 5,
+        "reached": 69,
+        "solved": 62,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 6
+          },
+          {
+            "value": "stare",
+            "count": 4
+          },
+          {
+            "value": "adieu",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "word": "harder",
+        "letters": 6,
+        "reached": 58,
+        "solved": 47,
+        "openers": [
+          {
+            "value": "toasty",
+            "count": 2
+          },
+          {
+            "value": "should",
+            "count": 2
+          },
+          {
+            "value": "rights",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "linkage",
+        "letters": 7,
+        "reached": 46,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "hardest",
+            "count": 2
+          },
+          {
+            "value": "numbers",
+            "count": 2
+          },
+          {
+            "value": "killers",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "entirety",
+        "letters": 8,
+        "reached": 33,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "pearling",
+            "count": 2
+          },
+          {
+            "value": "elephant",
+            "count": 2
+          },
+          {
+            "value": "surgeons",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "seventeen",
+        "letters": 9,
+        "reached": 19,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "beautiful",
+            "count": 2
+          },
+          {
+            "value": "pearlings",
+            "count": 2
+          },
+          {
+            "value": "treasures",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "intestinal",
+        "letters": 10,
+        "reached": 14,
+        "solved": 11,
+        "openers": [
+          {
+            "value": "background",
+            "count": 2
+          },
+          {
+            "value": "incredible",
+            "count": 1
+          },
+          {
+            "value": "enlightens",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "wolf",
+    "players": 109,
+    "found": 46,
+    "gaveUp": 31,
+    "medianGuesses": 18.5,
+    "fewestGuesses": 3,
+    "firstGuesses": [
+      {
+        "value": "dog",
+        "count": 6
+      },
+      {
+        "value": "food",
+        "count": 6
+      },
+      {
+        "value": "animal",
+        "count": 5
+      },
+      {
+        "value": "apple",
+        "count": 3
+      },
+      {
+        "value": "cat",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "bear",
+        "count": 17
+      },
+      {
+        "value": "lion",
+        "count": 14
+      },
+      {
+        "value": "fox",
+        "count": 9
+      },
+      {
+        "value": "hunt",
+        "count": 7
+      },
+      {
+        "value": "werewolf",
+        "count": 6
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "retaining",
+    "hidden": 42,
+    "players": 86,
+    "foundBigWord": 66,
+    "mostFound": [
+      {
+        "word": "retaining",
+        "count": 66
+      },
+      {
+        "word": "retain",
+        "count": 64
+      },
+      {
+        "word": "ring",
+        "count": 60
+      },
+      {
+        "word": "rain",
+        "count": 55
+      },
+      {
+        "word": "train",
+        "count": 54
+      }
+    ],
+    "rarestFound": [
+      "tinnie",
+      "gert",
+      "genii",
+      "tirage",
+      "geta"
+    ],
+    "differentWordsFound": 187
+  }
+}
