@@ -1,0 +1,958 @@
+{
+  "day": 198,
+  "lastFinished": 198,
+  "guesstimate": [
+    {
+      "id": 385,
+      "question": "How many yards are in a furlong?",
+      "unit": "yards",
+      "answer": 220,
+      "fact": "The word comes from \"furrow long\", the length of a plowed field.",
+      "players": 106,
+      "median": 60,
+      "exact": 8,
+      "close": 13,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        6,
+        8,
+        8,
+        8,
+        9,
+        10,
+        10,
+        12,
+        12,
+        12,
+        13,
+        14,
+        14,
+        14,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        16,
+        18,
+        20,
+        20,
+        20,
+        20,
+        22,
+        22,
+        22,
+        24,
+        24,
+        25,
+        30,
+        30,
+        35,
+        40,
+        40,
+        45,
+        50,
+        50,
+        50,
+        54,
+        60,
+        60,
+        60,
+        70,
+        90,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        122,
+        125,
+        137,
+        150,
+        156,
+        190,
+        200,
+        200,
+        200,
+        200,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        234,
+        285,
+        300,
+        300,
+        300,
+        400,
+        432,
+        480,
+        500,
+        660,
+        880,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1500,
+        1500,
+        2000,
+        4663,
+        5000,
+        5000,
+        89769,
+        100000,
+        101000010000100
+      ],
+      "sampled": false
+    },
+    {
+      "id": 107,
+      "question": "How many legs did the record-breaking millipede found in Australia in 2021 have?",
+      "unit": "legs",
+      "answer": 1306,
+      "fact": "It was found blind and pale, about 200 feet underground in a drill hole.",
+      "players": 102,
+      "median": 430,
+      "exact": 0,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        8,
+        16,
+        26,
+        28,
+        40,
+        40,
+        40,
+        55,
+        73,
+        80,
+        82,
+        100,
+        100,
+        100,
+        100,
+        101,
+        101,
+        106,
+        112,
+        113,
+        120,
+        120,
+        120,
+        137,
+        150,
+        150,
+        150,
+        150,
+        167,
+        189,
+        189,
+        200,
+        200,
+        209,
+        220,
+        220,
+        221,
+        222,
+        224,
+        231,
+        250,
+        270,
+        300,
+        300,
+        300,
+        320,
+        366,
+        386,
+        400,
+        400,
+        460,
+        500,
+        500,
+        500,
+        515,
+        789,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1004,
+        1101,
+        1175,
+        1200,
+        1200,
+        1485,
+        1620,
+        2000,
+        2000,
+        2300,
+        2680,
+        2828,
+        3000,
+        3600,
+        5302,
+        6849,
+        7000,
+        10000,
+        10000,
+        10000,
+        10156,
+        13222,
+        20000,
+        20000,
+        30000,
+        100000,
+        100000,
+        1000000,
+        1000000,
+        1500000,
+        2000000,
+        2000000,
+        100000000,
+        1000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 83,
+      "question": "Roughly how fast can a cheetah sprint, in mph?",
+      "unit": "mph",
+      "answer": 70,
+      "fact": "It can only keep up its top speed for short bursts of a few hundred yards.",
+      "players": 101,
+      "median": 72,
+      "exact": 5,
+      "close": 26,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        23,
+        30,
+        35,
+        35,
+        40,
+        40,
+        40,
+        44,
+        45,
+        45,
+        48,
+        49,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        54,
+        55,
+        55,
+        55,
+        55,
+        56,
+        57,
+        60,
+        60,
+        60,
+        60,
+        60,
+        61,
+        64,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        65,
+        67,
+        69,
+        70,
+        70,
+        70,
+        70,
+        70,
+        71,
+        72,
+        72,
+        72,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        76,
+        78,
+        79,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        80,
+        82,
+        83,
+        85,
+        85,
+        85,
+        85,
+        86,
+        87,
+        88,
+        88,
+        88,
+        90,
+        97,
+        100,
+        100,
+        120,
+        120,
+        127,
+        130,
+        130,
+        140,
+        140,
+        180,
+        200,
+        210,
+        300,
+        300,
+        359,
+        400,
+        568,
+        788
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people do on New Year's Day.",
+    "answers": 996,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "drink",
+        "count": 197,
+        "pct": 20
+      },
+      {
+        "shown": "kiss",
+        "count": 166,
+        "pct": 17
+      },
+      {
+        "shown": "Sleep",
+        "count": 92,
+        "pct": 9
+      },
+      {
+        "shown": "party",
+        "count": 83,
+        "pct": 8
+      },
+      {
+        "shown": "Celebrate",
+        "count": 82,
+        "pct": 8
+      },
+      {
+        "shown": "fireworks",
+        "count": 63,
+        "pct": 6
+      },
+      {
+        "shown": "Resolution",
+        "count": 51,
+        "pct": 5
+      },
+      {
+        "shown": "eat",
+        "count": 24,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "videocalls",
+      "prompt": "Group video calls?",
+      "a": "Fun",
+      "b": "Exhausting",
+      "counts": [
+        189,
+        214
+      ],
+      "players": 403
+    },
+    {
+      "id": "cereal",
+      "prompt": "Cereal or milk first?",
+      "a": "Cereal first",
+      "b": "Milk first",
+      "counts": [
+        349,
+        54
+      ],
+      "players": 403
+    },
+    {
+      "id": "escalator",
+      "prompt": "On an escalator?",
+      "a": "Walk up it",
+      "b": "Stand and ride",
+      "counts": [
+        148,
+        255
+      ],
+      "players": 403
+    },
+    {
+      "id": "surprise",
+      "prompt": "A surprise party for you?",
+      "a": "Love it",
+      "b": "Please don’t",
+      "counts": [
+        227,
+        176
+      ],
+      "players": 403
+    },
+    {
+      "id": "meetings",
+      "prompt": "Most meetings should be…",
+      "a": "Emails",
+      "b": "Meetings",
+      "counts": [
+        241,
+        162
+      ],
+      "players": 403
+    },
+    {
+      "id": "remakes",
+      "prompt": "Remakes and sequels?",
+      "a": "Bring them on",
+      "b": "Make something new",
+      "counts": [
+        142,
+        261
+      ],
+      "players": 403
+    },
+    {
+      "id": "plants",
+      "prompt": "Houseplants?",
+      "a": "A jungle",
+      "b": "Fake ones, honestly",
+      "counts": [
+        201,
+        202
+      ],
+      "players": 403
+    }
+  ],
+  "doodle": {
+    "id": "5711272429486080",
+    "answer": "palm tree",
+    "key": "palm tree",
+    "lines": 13,
+    "strokes": [
+      [
+        64,
+        220,
+        95,
+        211,
+        118,
+        210,
+        123,
+        215,
+        121,
+        236,
+        117,
+        246,
+        112,
+        251,
+        64,
+        255,
+        62,
+        227
+      ],
+      [
+        78,
+        210,
+        73,
+        166,
+        103,
+        161,
+        108,
+        161,
+        110,
+        165,
+        118,
+        198,
+        118,
+        204,
+        113,
+        210
+      ],
+      [
+        80,
+        153,
+        70,
+        120,
+        98,
+        99,
+        103,
+        109,
+        106,
+        150,
+        111,
+        161
+      ],
+      [
+        82,
+        116,
+        69,
+        67,
+        78,
+        66,
+        97,
+        70,
+        102,
+        77,
+        106,
+        96
+      ],
+      [
+        82,
+        69,
+        71,
+        51,
+        64,
+        45,
+        50,
+        42,
+        45,
+        45,
+        27,
+        76,
+        12,
+        119,
+        5,
+        124,
+        0,
+        113,
+        0,
+        89,
+        3,
+        66,
+        11,
+        45,
+        22,
+        35,
+        39,
+        27,
+        75,
+        35,
+        71,
+        29,
+        55,
+        17,
+        18,
+        2,
+        83,
+        4,
+        92,
+        18,
+        98,
+        41,
+        155,
+        11,
+        174,
+        14,
+        187,
+        34,
+        188,
+        44,
+        171,
+        51,
+        119,
+        63,
+        150,
+        95,
+        98,
+        54
+      ],
+      [
+        66,
+        71,
+        60,
+        70,
+        55,
+        80,
+        55,
+        92,
+        62,
+        93,
+        69,
+        89,
+        73,
+        75,
+        72,
+        70,
+        64,
+        71
+      ],
+      [
+        67,
+        80,
+        67,
+        80
+      ],
+      [
+        76,
+        93,
+        76,
+        93
+      ],
+      [
+        108,
+        70,
+        108,
+        86,
+        116,
+        98,
+        120,
+        99,
+        128,
+        88,
+        127,
+        80,
+        123,
+        71,
+        113,
+        71
+      ],
+      [
+        113,
+        77,
+        113,
+        77
+      ],
+      [
+        123,
+        91,
+        121,
+        90
+      ],
+      [
+        125,
+        99,
+        128,
+        99
+      ],
+      [
+        88,
+        43,
+        93,
+        31,
+        122,
+        10,
+        143,
+        2,
+        168,
+        2,
+        170,
+        6,
+        100,
+        47
+      ]
+    ],
+    "players": 158,
+    "finished": 152,
+    "got": 151,
+    "gotByLine": [
+      0,
+      3,
+      7,
+      8,
+      124,
+      6,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 100,
+    "finished": 51,
+    "climbedAll": 23,
+    "rungs": [
+      {
+        "word": "undo",
+        "letters": 4,
+        "reached": 100,
+        "solved": 74,
+        "openers": [
+          {
+            "value": "star",
+            "count": 6
+          },
+          {
+            "value": "love",
+            "count": 6
+          },
+          {
+            "value": "make",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "truly",
+        "letters": 5,
+        "reached": 71,
+        "solved": 63,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 10
+          },
+          {
+            "value": "stare",
+            "count": 4
+          },
+          {
+            "value": "trade",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "suffix",
+        "letters": 6,
+        "reached": 62,
+        "solved": 39,
+        "openers": [
+          {
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "trades",
+            "count": 2
+          },
+          {
+            "value": "crunch",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "thought",
+        "letters": 7,
+        "reached": 38,
+        "solved": 35,
+        "openers": [
+          {
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "studies",
+            "count": 1
+          },
+          {
+            "value": "straits",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "overcame",
+        "letters": 8,
+        "reached": 35,
+        "solved": 29,
+        "openers": [
+          {
+            "value": "mountain",
+            "count": 2
+          },
+          {
+            "value": "elephant",
+            "count": 2
+          },
+          {
+            "value": "thoughts",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "quadruple",
+        "letters": 9,
+        "reached": 29,
+        "solved": 25,
+        "openers": [
+          {
+            "value": "elephants",
+            "count": 2
+          },
+          {
+            "value": "pleasures",
+            "count": 1
+          },
+          {
+            "value": "aftercare",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "rebellious",
+        "letters": 10,
+        "reached": 25,
+        "solved": 23,
+        "openers": [
+          {
+            "value": "quadrupled",
+            "count": 2
+          },
+          {
+            "value": "compulsive",
+            "count": 1
+          },
+          {
+            "value": "polygamous",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "adventure",
+    "players": 134,
+    "found": 61,
+    "gaveUp": 44,
+    "medianGuesses": 26,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 5
+      },
+      {
+        "value": "cow",
+        "count": 5
+      },
+      {
+        "value": "dog",
+        "count": 4
+      },
+      {
+        "value": "cat",
+        "count": 4
+      },
+      {
+        "value": "book",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "trip",
+        "count": 32
+      },
+      {
+        "value": "journey",
+        "count": 16
+      },
+      {
+        "value": "fun",
+        "count": 14
+      },
+      {
+        "value": "ride",
+        "count": 8
+      },
+      {
+        "value": "exciting",
+        "count": 7
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "distorted",
+    "hidden": 47,
+    "players": 97,
+    "foundBigWord": 63,
+    "mostFound": [
+      {
+        "word": "distorted",
+        "count": 63
+      },
+      {
+        "word": "store",
+        "count": 62
+      },
+      {
+        "word": "dirt",
+        "count": 59
+      },
+      {
+        "word": "stored",
+        "count": 54
+      },
+      {
+        "word": "dots",
+        "count": 54
+      }
+    ],
+    "rarestFound": [
+      "dorised",
+      "didoes",
+      "osier",
+      "torsi",
+      "eddo"
+    ],
+    "differentWordsFound": 274
+  }
+}
