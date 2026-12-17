@@ -740,7 +740,7 @@
             "count": 6
           },
           {
-            "value": "make",
+            "value": "four",
             "count": 3
           }
         ]
@@ -760,7 +760,7 @@
             "count": 4
           },
           {
-            "value": "trade",
+            "value": "earth",
             "count": 2
           }
         ]
@@ -772,15 +772,15 @@
         "solved": 39,
         "openers": [
           {
-            "value": "pearls",
-            "count": 2
-          },
-          {
             "value": "trades",
             "count": 2
           },
           {
-            "value": "crunch",
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "stared",
             "count": 1
           }
         ]
@@ -800,7 +800,7 @@
             "count": 1
           },
           {
-            "value": "straits",
+            "value": "festive",
             "count": 1
           }
         ]
@@ -812,15 +812,15 @@
         "solved": 29,
         "openers": [
           {
-            "value": "mountain",
-            "count": 2
-          },
-          {
             "value": "elephant",
             "count": 2
           },
           {
             "value": "thoughts",
+            "count": 2
+          },
+          {
+            "value": "mountain",
             "count": 2
           }
         ]
@@ -836,11 +836,11 @@
             "count": 2
           },
           {
-            "value": "pleasures",
+            "value": "portrayal",
             "count": 1
           },
           {
-            "value": "aftercare",
+            "value": "departing",
             "count": 1
           }
         ]
@@ -856,11 +856,11 @@
             "count": 2
           },
           {
-            "value": "compulsive",
+            "value": "architects",
             "count": 1
           },
           {
-            "value": "polygamous",
+            "value": "understand",
             "count": 1
           }
         ]
@@ -876,11 +876,11 @@
     "fewestGuesses": 1,
     "firstGuesses": [
       {
-        "value": "food",
+        "value": "cow",
         "count": 5
       },
       {
-        "value": "cow",
+        "value": "food",
         "count": 5
       },
       {
@@ -892,7 +892,7 @@
         "count": 4
       },
       {
-        "value": "book",
+        "value": "apple",
         "count": 3
       }
     ],
@@ -938,20 +938,20 @@
         "count": 59
       },
       {
-        "word": "stored",
+        "word": "dots",
         "count": 54
       },
       {
-        "word": "dots",
+        "word": "stored",
         "count": 54
       }
     ],
     "rarestFound": [
-      "dorised",
-      "didoes",
+      "roesti",
       "osier",
-      "torsi",
-      "eddo"
+      "tiroes",
+      "terts",
+      "eidos"
     ],
     "differentWordsFound": 274
   }
