@@ -539,15 +539,15 @@
         "solved": 71,
         "openers": [
           {
+            "value": "alas",
+            "count": 3
+          },
+          {
             "value": "four",
             "count": 3
           },
           {
-            "value": "star",
-            "count": 3
-          },
-          {
-            "value": "seat",
+            "value": "help",
             "count": 3
           }
         ]
@@ -559,11 +559,11 @@
         "solved": 29,
         "openers": [
           {
-            "value": "adieu",
+            "value": "audio",
             "count": 6
           },
           {
-            "value": "audio",
+            "value": "adieu",
             "count": 6
           },
           {
@@ -587,7 +587,7 @@
             "count": 2
           },
           {
-            "value": "freely",
+            "value": "finite",
             "count": 1
           }
         ]
@@ -603,11 +603,11 @@
             "count": 2
           },
           {
-            "value": "traipse",
+            "value": "trouser",
             "count": 1
           },
           {
-            "value": "dormant",
+            "value": "pillows",
             "count": 1
           }
         ]
@@ -623,11 +623,11 @@
             "count": 2
           },
           {
-            "value": "chronics",
+            "value": "limiting",
             "count": 1
           },
           {
-            "value": "pictures",
+            "value": "elephant",
             "count": 1
           }
         ]
@@ -643,11 +643,11 @@
             "count": 2
           },
           {
-            "value": "president",
+            "value": "gravitate",
             "count": 1
           },
           {
-            "value": "discovery",
+            "value": "knowledge",
             "count": 1
           }
         ]
@@ -659,15 +659,15 @@
         "solved": 8,
         "openers": [
           {
-            "value": "miraculous",
+            "value": "isolations",
             "count": 1
           },
           {
-            "value": "gratifying",
+            "value": "managerial",
             "count": 1
           },
           {
-            "value": "compulsive",
+            "value": "continents",
             "count": 1
           }
         ]
@@ -754,11 +754,11 @@
       }
     ],
     "rarestFound": [
-      "ahing",
-      "irade",
-      "erning",
+      "ering",
       "riad",
-      "dari"
+      "rangi",
+      "ahing",
+      "hangi"
     ],
     "differentWordsFound": 215
   }
