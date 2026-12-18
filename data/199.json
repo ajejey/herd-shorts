@@ -1,0 +1,765 @@
+{
+  "day": 199,
+  "lastFinished": 199,
+  "guesstimate": [
+    {
+      "id": 285,
+      "question": "Roughly how many varieties of apple are grown around the world?",
+      "unit": "varieties",
+      "answer": 7500,
+      "fact": "Apples belong to the rose family.",
+      "players": 85,
+      "median": 150,
+      "exact": 1,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        3,
+        3,
+        5,
+        7,
+        8,
+        10,
+        11,
+        15,
+        15,
+        20,
+        26,
+        27,
+        30,
+        31,
+        36,
+        38,
+        40,
+        45,
+        45,
+        50,
+        50,
+        50,
+        50,
+        52,
+        54,
+        55,
+        57,
+        63,
+        67,
+        75,
+        78,
+        82,
+        87,
+        87,
+        100,
+        100,
+        120,
+        125,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        154,
+        165,
+        172,
+        185,
+        200,
+        200,
+        220,
+        250,
+        250,
+        300,
+        340,
+        340,
+        400,
+        400,
+        400,
+        400,
+        500,
+        500,
+        500,
+        570,
+        657,
+        1000,
+        1000,
+        1112.3,
+        1132,
+        1200,
+        1214,
+        1400,
+        2023,
+        5000,
+        6000,
+        7000,
+        7500,
+        8000,
+        10000,
+        12008,
+        1000000,
+        5000000,
+        20000000000,
+        9000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 158,
+      "question": "In what year did William Herschel discover Uranus?",
+      "unit": "year",
+      "answer": 1781,
+      "fact": "He first wanted to name it after King George III.",
+      "players": 80,
+      "median": 1870.5,
+      "exact": 1,
+      "close": 3,
+      "closeRule": "within 2 years",
+      "guesses": [
+        146,
+        789,
+        1427,
+        1455,
+        1464,
+        1563,
+        1650,
+        1700,
+        1744,
+        1750,
+        1750,
+        1750,
+        1780,
+        1780,
+        1781,
+        1785,
+        1800,
+        1800,
+        1800,
+        1801,
+        1809,
+        1813,
+        1817,
+        1821,
+        1823,
+        1825,
+        1826,
+        1832,
+        1836,
+        1840,
+        1840,
+        1845,
+        1845,
+        1850,
+        1850,
+        1850,
+        1850,
+        1860,
+        1863,
+        1870,
+        1871,
+        1875,
+        1875,
+        1876,
+        1879,
+        1880,
+        1883,
+        1886,
+        1890,
+        1890,
+        1895,
+        1899,
+        1900,
+        1902,
+        1908,
+        1912,
+        1916,
+        1920,
+        1920,
+        1921,
+        1922,
+        1937,
+        1938,
+        1940,
+        1941,
+        1942,
+        1943,
+        1948,
+        1950,
+        1950,
+        1953,
+        1960,
+        1965,
+        1967,
+        1968,
+        1970,
+        1976,
+        1981,
+        2011,
+        5558
+      ],
+      "sampled": false
+    },
+    {
+      "id": 281,
+      "question": "How many British pounds did each 2024 Wimbledon singles champion win?",
+      "unit": "pounds",
+      "answer": 2700000,
+      "fact": "The first champion, in 1877, won a silver cup worth 25 guineas.",
+      "players": 77,
+      "median": 150000,
+      "exact": 0,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        8,
+        24,
+        100,
+        234,
+        250,
+        300,
+        400,
+        500,
+        555,
+        2000,
+        2000,
+        3000,
+        3000,
+        3669,
+        4680,
+        5000,
+        5000,
+        6500,
+        10000,
+        10000,
+        10000,
+        20000,
+        24000,
+        25000,
+        25000,
+        30000,
+        40000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        50000,
+        90000,
+        100000,
+        100000,
+        120000,
+        120000,
+        150000,
+        250000,
+        250000,
+        250000,
+        400000,
+        500000,
+        500000,
+        500000,
+        500000,
+        625000,
+        700000,
+        750000,
+        800000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1200000,
+        1500000,
+        2000000,
+        2000000,
+        2500000,
+        2500000,
+        2600000,
+        3000000,
+        3000000,
+        4000000,
+        5000000,
+        5000000,
+        7000000,
+        7500000,
+        100000000,
+        300000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "What wakes people up in the night most?",
+    "answers": 3819,
+    "survey": false,
+    "tiles": [
+      {
+        "shown": "nightmare",
+        "count": 889,
+        "pct": 23
+      },
+      {
+        "shown": "Noise",
+        "count": 448,
+        "pct": 12
+      },
+      {
+        "shown": "pee",
+        "count": 394,
+        "pct": 10
+      },
+      {
+        "shown": "bathroom",
+        "count": 184,
+        "pct": 5
+      },
+      {
+        "shown": "Snoring",
+        "count": 151,
+        "pct": 4
+      },
+      {
+        "shown": "alarm",
+        "count": 91,
+        "pct": 2
+      },
+      {
+        "shown": "Babies",
+        "count": 85,
+        "pct": 2
+      },
+      {
+        "shown": "Thunder",
+        "count": 81,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "recline",
+      "prompt": "Recline your plane seat?",
+      "a": "Yes, I paid for it",
+      "b": "Never",
+      "counts": [
+        188,
+        185
+      ],
+      "players": 373
+    },
+    {
+      "id": "office",
+      "prompt": "You work best…",
+      "a": "In the office",
+      "b": "At home",
+      "counts": [
+        174,
+        199
+      ],
+      "players": 373
+    },
+    {
+      "id": "shoes",
+      "prompt": "Shoes in the house?",
+      "a": "Off at the door",
+      "b": "Keep them on",
+      "counts": [
+        295,
+        78
+      ],
+      "players": 373
+    },
+    {
+      "id": "grocery",
+      "prompt": "Grocery shopping?",
+      "a": "With a list",
+      "b": "Wander the aisles",
+      "counts": [
+        237,
+        136
+      ],
+      "players": 373
+    },
+    {
+      "id": "lottery",
+      "prompt": "Win the lottery. Tell people?",
+      "a": "Tell everyone",
+      "b": "Tell no one",
+      "counts": [
+        48,
+        325
+      ],
+      "players": 373
+    },
+    {
+      "id": "punctuation",
+      "prompt": "Texting style?",
+      "a": "Full sentences.",
+      "b": "lowercase no periods",
+      "counts": [
+        176,
+        197
+      ],
+      "players": 373
+    },
+    {
+      "id": "diagonal",
+      "prompt": "Cut your sandwich…",
+      "a": "Diagonally",
+      "b": "Straight down",
+      "counts": [
+        226,
+        147
+      ],
+      "players": 373
+    }
+  ],
+  "doodle": {
+    "id": "6342888390656000",
+    "answer": "baseball bat",
+    "key": "baseball bat",
+    "lines": 5,
+    "strokes": [
+      [
+        8,
+        236,
+        2,
+        239,
+        5,
+        247,
+        30,
+        255,
+        37,
+        254,
+        44,
+        242,
+        41,
+        237,
+        35,
+        238,
+        33,
+        235,
+        37,
+        170,
+        63,
+        69,
+        52,
+        21,
+        38,
+        6,
+        20,
+        0,
+        6,
+        12,
+        0,
+        25,
+        5,
+        89,
+        15,
+        134,
+        17,
+        196,
+        11,
+        214,
+        11,
+        235
+      ],
+      [
+        20,
+        152,
+        40,
+        155
+      ],
+      [
+        14,
+        174,
+        25,
+        173,
+        34,
+        178,
+        36,
+        176,
+        36,
+        179
+      ],
+      [
+        41,
+        102,
+        30,
+        74,
+        33,
+        62,
+        41,
+        57,
+        50,
+        57,
+        55,
+        61,
+        59,
+        77,
+        59,
+        92,
+        52,
+        99,
+        45,
+        95
+      ],
+      [
+        36,
+        56,
+        41,
+        77,
+        34,
+        95
+      ]
+    ],
+    "players": 139,
+    "finished": 134,
+    "got": 133,
+    "gotByLine": [
+      93,
+      27,
+      6,
+      2,
+      5
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 112,
+    "finished": 74,
+    "climbedAll": 8,
+    "rungs": [
+      {
+        "word": "alas",
+        "letters": 4,
+        "reached": 112,
+        "solved": 71,
+        "openers": [
+          {
+            "value": "four",
+            "count": 3
+          },
+          {
+            "value": "star",
+            "count": 3
+          },
+          {
+            "value": "seat",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "fiver",
+        "letters": 5,
+        "reached": 69,
+        "solved": 29,
+        "openers": [
+          {
+            "value": "adieu",
+            "count": 6
+          },
+          {
+            "value": "audio",
+            "count": 6
+          },
+          {
+            "value": "stare",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "word": "finite",
+        "letters": 6,
+        "reached": 28,
+        "solved": 22,
+        "openers": [
+          {
+            "value": "pearls",
+            "count": 3
+          },
+          {
+            "value": "trains",
+            "count": 2
+          },
+          {
+            "value": "freely",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "impulse",
+        "letters": 7,
+        "reached": 22,
+        "solved": 13,
+        "openers": [
+          {
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "traipse",
+            "count": 1
+          },
+          {
+            "value": "dormant",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "pressure",
+        "letters": 8,
+        "reached": 13,
+        "solved": 13,
+        "openers": [
+          {
+            "value": "pearling",
+            "count": 2
+          },
+          {
+            "value": "chronics",
+            "count": 1
+          },
+          {
+            "value": "pictures",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "matrimony",
+        "letters": 9,
+        "reached": 13,
+        "solved": 9,
+        "openers": [
+          {
+            "value": "pearlings",
+            "count": 2
+          },
+          {
+            "value": "president",
+            "count": 1
+          },
+          {
+            "value": "discovery",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "microscope",
+        "letters": 10,
+        "reached": 8,
+        "solved": 8,
+        "openers": [
+          {
+            "value": "miraculous",
+            "count": 1
+          },
+          {
+            "value": "gratifying",
+            "count": 1
+          },
+          {
+            "value": "compulsive",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "marble",
+    "players": 127,
+    "found": 60,
+    "gaveUp": 35,
+    "medianGuesses": 30.5,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 6
+      },
+      {
+        "value": "animal",
+        "count": 6
+      },
+      {
+        "value": "water",
+        "count": 6
+      },
+      {
+        "value": "house",
+        "count": 5
+      },
+      {
+        "value": "dog",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "stone",
+        "count": 26
+      },
+      {
+        "value": "tile",
+        "count": 14
+      },
+      {
+        "value": "granite",
+        "count": 10
+      },
+      {
+        "value": "tiles",
+        "count": 7
+      },
+      {
+        "value": "limestone",
+        "count": 5
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "hardening",
+    "hidden": 62,
+    "players": 104,
+    "foundBigWord": 76,
+    "mostFound": [
+      {
+        "word": "hard",
+        "count": 95
+      },
+      {
+        "word": "ring",
+        "count": 77
+      },
+      {
+        "word": "hardening",
+        "count": 76
+      },
+      {
+        "word": "rain",
+        "count": 71
+      },
+      {
+        "word": "harden",
+        "count": 70
+      }
+    ],
+    "rarestFound": [
+      "ahing",
+      "irade",
+      "erning",
+      "riad",
+      "dari"
+    ],
+    "differentWordsFound": 215
+  }
+}
