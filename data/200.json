@@ -709,15 +709,15 @@
         "solved": 61,
         "openers": [
           {
-            "value": "word",
-            "count": 3
-          },
-          {
             "value": "love",
             "count": 3
           },
           {
-            "value": "ball",
+            "value": "word",
+            "count": 3
+          },
+          {
+            "value": "tree",
             "count": 2
           }
         ]
@@ -733,7 +733,7 @@
             "count": 5
           },
           {
-            "value": "ocean",
+            "value": "audio",
             "count": 3
           },
           {
@@ -753,11 +753,11 @@
             "count": 3
           },
           {
-            "value": "stared",
+            "value": "bright",
             "count": 2
           },
           {
-            "value": "bright",
+            "value": "please",
             "count": 2
           }
         ]
@@ -773,11 +773,11 @@
             "count": 2
           },
           {
-            "value": "chateau",
+            "value": "plunged",
             "count": 1
           },
           {
-            "value": "resides",
+            "value": "changed",
             "count": 1
           }
         ]
@@ -797,7 +797,7 @@
             "count": 2
           },
           {
-            "value": "sparkled",
+            "value": "founders",
             "count": 1
           }
         ]
@@ -813,11 +813,11 @@
             "count": 2
           },
           {
-            "value": "jacketing",
+            "value": "wednesday",
             "count": 1
           },
           {
-            "value": "knowledge",
+            "value": "important",
             "count": 1
           }
         ]
@@ -829,15 +829,15 @@
         "solved": 11,
         "openers": [
           {
-            "value": "technology",
+            "value": "everything",
             "count": 1
           },
           {
-            "value": "managerial",
+            "value": "earthquake",
             "count": 1
           },
           {
-            "value": "adventures",
+            "value": "pentagonal",
             "count": 1
           }
         ]
@@ -857,19 +857,19 @@
         "count": 7
       },
       {
-        "value": "hot",
-        "count": 6
-      },
-      {
         "value": "food",
         "count": 6
       },
       {
-        "value": "animal",
-        "count": 4
+        "value": "hot",
+        "count": 6
       },
       {
         "value": "ocean",
+        "count": 4
+      },
+      {
+        "value": "animal",
         "count": 4
       }
     ],
@@ -924,11 +924,11 @@
       }
     ],
     "rarestFound": [
+      "ratel",
+      "taroc",
+      "lorel",
       "artel",
-      "rato",
-      "olea",
-      "collaret",
-      "terce"
+      "recollet"
     ],
     "differentWordsFound": 187
   }
