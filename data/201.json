@@ -504,7 +504,7 @@
             "count": 3
           },
           {
-            "value": "love",
+            "value": "pink",
             "count": 2
           }
         ]
@@ -556,11 +556,11 @@
         "solved": 23,
         "openers": [
           {
-            "value": "lengths",
+            "value": "giraffe",
             "count": 2
           },
           {
-            "value": "giraffe",
+            "value": "lengths",
             "count": 2
           },
           {
@@ -604,7 +604,7 @@
             "count": 2
           },
           {
-            "value": "mangroves",
+            "value": "christmas",
             "count": 1
           }
         ]
@@ -616,15 +616,15 @@
         "solved": 11,
         "openers": [
           {
-            "value": "lighthouse",
-            "count": 1
-          },
-          {
-            "value": "technology",
+            "value": "illustrate",
             "count": 1
           },
           {
             "value": "managerial",
+            "count": 1
+          },
+          {
+            "value": "technology",
             "count": 1
           }
         ]
@@ -648,11 +648,11 @@
         "count": 4
       },
       {
-        "value": "tree",
+        "value": "water",
         "count": 3
       },
       {
-        "value": "water",
+        "value": "tree",
         "count": 3
       },
       {
@@ -711,11 +711,11 @@
       }
     ],
     "rarestFound": [
-      "limy",
-      "yelm",
-      "amblers",
-      "aery",
-      "mela"
+      "beray",
+      "liras",
+      "marles",
+      "leirs",
+      "lambier"
     ],
     "differentWordsFound": 399
   }
