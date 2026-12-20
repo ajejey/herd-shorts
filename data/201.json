@@ -1,0 +1,722 @@
+{
+  "day": 201,
+  "lastFinished": 201,
+  "guesstimate": [
+    {
+      "id": 258,
+      "question": "What is the most points you can score with three darts?",
+      "unit": "points",
+      "answer": 180,
+      "fact": "It takes three darts in the treble 20, a strip less than half an inch wide.",
+      "players": 64,
+      "median": 180,
+      "exact": 23,
+      "close": 23,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        6,
+        12,
+        18,
+        20,
+        21,
+        25,
+        30,
+        45,
+        50,
+        50,
+        60,
+        90,
+        99,
+        100,
+        100,
+        101,
+        120,
+        120,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        155,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        180,
+        200,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        325,
+        350,
+        360,
+        520,
+        540
+      ],
+      "sampled": false
+    },
+    {
+      "id": 82,
+      "question": "Roughly how much does a blue whale's heart weigh, in pounds?",
+      "unit": "pounds",
+      "answer": 400,
+      "fact": "On a deep dive it can slow to just two beats a minute.",
+      "players": 63,
+      "median": 230,
+      "exact": 4,
+      "close": 5,
+      "closeRule": "within 10%",
+      "guesses": [
+        6,
+        8,
+        15,
+        20,
+        20,
+        25,
+        27,
+        27,
+        35,
+        46,
+        50,
+        50,
+        55,
+        60,
+        62,
+        68,
+        70,
+        70,
+        89,
+        100,
+        150,
+        150,
+        150,
+        150,
+        176,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        230,
+        250,
+        250,
+        280,
+        300,
+        300,
+        300,
+        397,
+        400,
+        400,
+        400,
+        400,
+        500,
+        500,
+        500,
+        600,
+        680,
+        1000,
+        1000,
+        1200,
+        1700,
+        2000,
+        2000,
+        2000,
+        2000,
+        3000,
+        4000,
+        10000,
+        10000,
+        10002,
+        100000,
+        6461846151
+      ],
+      "sampled": false
+    },
+    {
+      "id": 72,
+      "question": "Roughly how many grams of iron are in an adult human body?",
+      "unit": "grams",
+      "answer": 4,
+      "fact": "That is roughly enough iron to make one small nail.",
+      "players": 62,
+      "median": 78,
+      "exact": 1,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        7,
+        8,
+        10,
+        10,
+        10,
+        10,
+        11,
+        20,
+        20,
+        21,
+        24,
+        25,
+        29,
+        30,
+        40,
+        50,
+        50,
+        55,
+        56,
+        60,
+        60,
+        65,
+        78,
+        78,
+        100,
+        100,
+        100,
+        120,
+        125,
+        137,
+        150,
+        150,
+        153,
+        165,
+        180,
+        200,
+        200,
+        200,
+        230,
+        250,
+        400,
+        582,
+        600,
+        670,
+        700,
+        1400,
+        1738,
+        3000,
+        4000,
+        5000,
+        5000,
+        10000,
+        15000,
+        30000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "What's the worst car color?",
+    "answers": 4340,
+    "survey": false,
+    "tiles": [
+      {
+        "shown": "yellow",
+        "count": 1253,
+        "pct": 29
+      },
+      {
+        "shown": "GREEN",
+        "count": 589,
+        "pct": 14
+      },
+      {
+        "shown": "brown",
+        "count": 462,
+        "pct": 11
+      },
+      {
+        "shown": "orange",
+        "count": 424,
+        "pct": 10
+      },
+      {
+        "shown": "pink",
+        "count": 414,
+        "pct": 10
+      },
+      {
+        "shown": "red",
+        "count": 356,
+        "pct": 8
+      },
+      {
+        "shown": "White",
+        "count": 213,
+        "pct": 5
+      },
+      {
+        "shown": "purple",
+        "count": 87,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "tp",
+      "prompt": "Toilet paper roll?",
+      "a": "Over",
+      "b": "Under",
+      "counts": [
+        230,
+        54
+      ],
+      "players": 284
+    },
+    {
+      "id": "hotdog",
+      "prompt": "Is a hot dog a sandwich?",
+      "a": "Yes, obviously",
+      "b": "Absolutely not",
+      "counts": [
+        92,
+        192
+      ],
+      "players": 284
+    },
+    {
+      "id": "fiction",
+      "prompt": "Reading?",
+      "a": "Fiction",
+      "b": "Nonfiction",
+      "counts": [
+        214,
+        70
+      ],
+      "players": 284
+    },
+    {
+      "id": "posting",
+      "prompt": "Social media?",
+      "a": "I post a lot",
+      "b": "I just scroll",
+      "counts": [
+        24,
+        260
+      ],
+      "players": 284
+    },
+    {
+      "id": "carryon",
+      "prompt": "Packing for a trip?",
+      "a": "Carry-on only",
+      "b": "Bring everything",
+      "counts": [
+        165,
+        119
+      ],
+      "players": 284
+    },
+    {
+      "id": "host",
+      "prompt": "Host or guest?",
+      "a": "Host",
+      "b": "Guest",
+      "counts": [
+        82,
+        202
+      ],
+      "players": 284
+    },
+    {
+      "id": "early",
+      "prompt": "Meetings at 8am?",
+      "a": "Get it over with",
+      "b": "Absolutely not",
+      "counts": [
+        145,
+        139
+      ],
+      "players": 284
+    }
+  ],
+  "doodle": {
+    "id": "5836844019220480",
+    "answer": "eye",
+    "key": "eye",
+    "lines": 5,
+    "strokes": [
+      [
+        0,
+        56,
+        10,
+        41,
+        32,
+        25,
+        58,
+        14,
+        107,
+        2,
+        170,
+        0,
+        206,
+        12,
+        229,
+        24,
+        246,
+        40,
+        255,
+        57
+      ],
+      [
+        1,
+        61,
+        38,
+        92,
+        79,
+        108,
+        101,
+        113,
+        162,
+        113,
+        205,
+        91,
+        234,
+        66,
+        249,
+        59
+      ],
+      [
+        93,
+        11,
+        76,
+        27,
+        73,
+        62,
+        75,
+        71,
+        86,
+        86,
+        95,
+        90
+      ],
+      [
+        166,
+        18,
+        170,
+        18,
+        176,
+        32,
+        181,
+        61,
+        170,
+        87,
+        156,
+        104,
+        149,
+        109,
+        149,
+        106
+      ],
+      [
+        110,
+        31,
+        104,
+        40,
+        102,
+        67,
+        105,
+        79,
+        113,
+        91,
+        117,
+        94,
+        134,
+        94,
+        156,
+        83,
+        161,
+        76,
+        160,
+        60,
+        140,
+        28,
+        133,
+        24,
+        126,
+        25,
+        117,
+        38
+      ]
+    ],
+    "players": 82,
+    "finished": 80,
+    "got": 79,
+    "gotByLine": [
+      1,
+      42,
+      26,
+      7,
+      3
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 57,
+    "finished": 26,
+    "climbedAll": 11,
+    "rungs": [
+      {
+        "word": "riot",
+        "letters": 4,
+        "reached": 57,
+        "solved": 52,
+        "openers": [
+          {
+            "value": "read",
+            "count": 3
+          },
+          {
+            "value": "four",
+            "count": 3
+          },
+          {
+            "value": "love",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "awake",
+        "letters": 5,
+        "reached": 48,
+        "solved": 36,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 6
+          },
+          {
+            "value": "pearl",
+            "count": 3
+          },
+          {
+            "value": "riots",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "length",
+        "letters": 6,
+        "reached": 32,
+        "solved": 26,
+        "openers": [
+          {
+            "value": "audios",
+            "count": 3
+          },
+          {
+            "value": "miners",
+            "count": 1
+          },
+          {
+            "value": "plague",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "arrival",
+        "letters": 7,
+        "reached": 26,
+        "solved": 23,
+        "openers": [
+          {
+            "value": "lengths",
+            "count": 2
+          },
+          {
+            "value": "giraffe",
+            "count": 2
+          },
+          {
+            "value": "extract",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "doctrine",
+        "letters": 8,
+        "reached": 23,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "portable",
+            "count": 2
+          },
+          {
+            "value": "property",
+            "count": 1
+          },
+          {
+            "value": "sprinter",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "safeguard",
+        "letters": 9,
+        "reached": 21,
+        "solved": 12,
+        "openers": [
+          {
+            "value": "doctrines",
+            "count": 3
+          },
+          {
+            "value": "daughters",
+            "count": 2
+          },
+          {
+            "value": "mangroves",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "comparable",
+        "letters": 10,
+        "reached": 12,
+        "solved": 11,
+        "openers": [
+          {
+            "value": "lighthouse",
+            "count": 1
+          },
+          {
+            "value": "technology",
+            "count": 1
+          },
+          {
+            "value": "managerial",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "island",
+    "players": 71,
+    "found": 37,
+    "gaveUp": 22,
+    "medianGuesses": 25,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "house",
+        "count": 4
+      },
+      {
+        "value": "hot",
+        "count": 4
+      },
+      {
+        "value": "tree",
+        "count": 3
+      },
+      {
+        "value": "water",
+        "count": 3
+      },
+      {
+        "value": "happy",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "ocean",
+        "count": 34
+      },
+      {
+        "value": "beach",
+        "count": 29
+      },
+      {
+        "value": "shore",
+        "count": 16
+      },
+      {
+        "value": "coast",
+        "count": 9
+      },
+      {
+        "value": "bay",
+        "count": 8
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "miserably",
+    "hidden": 57,
+    "players": 60,
+    "foundBigWord": 48,
+    "mostFound": [
+      {
+        "word": "miserably",
+        "count": 48
+      },
+      {
+        "word": "able",
+        "count": 44
+      },
+      {
+        "word": "rise",
+        "count": 41
+      },
+      {
+        "word": "mail",
+        "count": 41
+      },
+      {
+        "word": "bail",
+        "count": 39
+      }
+    ],
+    "rarestFound": [
+      "limy",
+      "yelm",
+      "amblers",
+      "aery",
+      "mela"
+    ],
+    "differentWordsFound": 399
+  }
+}
