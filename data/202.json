@@ -531,15 +531,15 @@
         "solved": 35,
         "openers": [
           {
-            "value": "four",
-            "count": 2
-          },
-          {
             "value": "rate",
             "count": 2
           },
           {
-            "value": "love",
+            "value": "four",
+            "count": 2
+          },
+          {
+            "value": "race",
             "count": 1
           }
         ]
@@ -559,7 +559,7 @@
             "count": 2
           },
           {
-            "value": "pours",
+            "value": "strap",
             "count": 1
           }
         ]
@@ -575,11 +575,11 @@
             "count": 2
           },
           {
-            "value": "strive",
+            "value": "drinks",
             "count": 1
           },
           {
-            "value": "groups",
+            "value": "dancey",
             "count": 1
           }
         ]
@@ -591,15 +591,15 @@
         "solved": 12,
         "openers": [
           {
-            "value": "roasted",
+            "value": "dreamer",
             "count": 1
           },
           {
-            "value": "peasant",
+            "value": "starter",
             "count": 1
           },
           {
-            "value": "pleased",
+            "value": "journey",
             "count": 1
           }
         ]
@@ -611,15 +611,15 @@
         "solved": 7,
         "openers": [
           {
-            "value": "landmine",
+            "value": "pleasant",
             "count": 1
           },
           {
-            "value": "comrades",
+            "value": "catapult",
             "count": 1
           },
           {
-            "value": "children",
+            "value": "rounding",
             "count": 1
           }
         ]
@@ -631,15 +631,15 @@
         "solved": 7,
         "openers": [
           {
-            "value": "magnitude",
+            "value": "insomniac",
             "count": 1
           },
           {
-            "value": "spaceship",
+            "value": "spaghetti",
             "count": 1
           },
           {
-            "value": "daughters",
+            "value": "suffocate",
             "count": 1
           }
         ]
@@ -651,15 +651,15 @@
         "solved": 6,
         "openers": [
           {
-            "value": "trampoline",
+            "value": "apartments",
+            "count": 1
+          },
+          {
+            "value": "rainforest",
             "count": 1
           },
           {
             "value": "lighthouse",
-            "count": 1
-          },
-          {
-            "value": "apartments",
             "count": 1
           }
         ]
@@ -675,11 +675,11 @@
     "fewestGuesses": 18,
     "firstGuesses": [
       {
-        "value": "place",
+        "value": "animal",
         "count": 3
       },
       {
-        "value": "animal",
+        "value": "place",
         "count": 3
       },
       {
@@ -746,11 +746,11 @@
       }
     ],
     "rarestFound": [
-      "lenti",
-      "flir",
-      "lering",
-      "linier",
-      "feting"
+      "feni",
+      "leiring",
+      "filtre",
+      "feting",
+      "lintie"
     ],
     "differentWordsFound": 170
   }
