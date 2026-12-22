@@ -1,0 +1,758 @@
+{
+  "day": 203,
+  "lastFinished": 203,
+  "guesstimate": [
+    {
+      "id": 101,
+      "question": "Roughly how many teeth does a great white shark have at any one time?",
+      "unit": "teeth",
+      "answer": 300,
+      "fact": "They sit in several rows, and lost teeth are replaced throughout its life.",
+      "players": 86,
+      "median": 150,
+      "exact": 6,
+      "close": 7,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        30,
+        32,
+        32,
+        32,
+        34,
+        35,
+        35,
+        42,
+        44,
+        48,
+        50,
+        56,
+        56,
+        60,
+        62,
+        62,
+        64,
+        68,
+        68,
+        75,
+        80,
+        80,
+        83,
+        88,
+        90,
+        96,
+        96,
+        97,
+        100,
+        100,
+        100,
+        100,
+        111,
+        115,
+        120,
+        120,
+        120,
+        125,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        155,
+        156,
+        160,
+        172,
+        182,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        212,
+        234,
+        240,
+        240,
+        247,
+        250,
+        250,
+        250,
+        260,
+        275,
+        300,
+        300,
+        300,
+        300,
+        300,
+        300,
+        350,
+        400,
+        500,
+        600,
+        700,
+        950,
+        1000,
+        2000,
+        3000,
+        12000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 151,
+      "question": "Roughly how many pounds of thrust did a Saturn V moon rocket produce at liftoff?",
+      "unit": "pounds",
+      "answer": 7500000,
+      "fact": "At 363 feet, it stood taller than the Statue of Liberty.",
+      "players": 84,
+      "median": 93278,
+      "exact": 0,
+      "close": 0,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        70,
+        230,
+        350,
+        400,
+        500,
+        500,
+        700,
+        750,
+        1000,
+        1000,
+        1000,
+        1300,
+        2000,
+        2578,
+        3000,
+        3000,
+        4500,
+        5000,
+        5000,
+        5800,
+        6589,
+        7000,
+        10000,
+        10000,
+        12000,
+        12500,
+        20000,
+        20000,
+        20000,
+        25000,
+        28283,
+        30000,
+        40000,
+        50000,
+        50000,
+        50000,
+        56000,
+        56335,
+        60000,
+        67676,
+        86556,
+        100000,
+        125000,
+        150000,
+        200000,
+        250000,
+        300000,
+        500000,
+        500000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1500000,
+        1500000,
+        1500000,
+        2000000,
+        2000000,
+        2400000,
+        2500000,
+        3000000,
+        3859470,
+        4000000,
+        6000000,
+        6000000,
+        6700000,
+        10000000,
+        10000000,
+        12000000,
+        17000000,
+        20000000,
+        30000000,
+        50000000,
+        54859445,
+        58000000,
+        60000000,
+        100000000,
+        100000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 79,
+      "question": "Per a 2007 study, roughly how many words does a person speak per day?",
+      "unit": "words",
+      "answer": 16000,
+      "fact": "It found women and men talk about the same amount, despite the stereotype.",
+      "players": 84,
+      "median": 10000,
+      "exact": 1,
+      "close": 5,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        300,
+        300,
+        300,
+        380,
+        480,
+        500,
+        530,
+        650,
+        900,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1300,
+        1500,
+        1500,
+        1500,
+        1700,
+        1800,
+        2080,
+        2200,
+        2364,
+        2500,
+        3000,
+        3000,
+        3200,
+        4020,
+        4500,
+        5000,
+        5000,
+        5358,
+        5400,
+        5500,
+        7500,
+        7800,
+        9500,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10750,
+        15000,
+        15000,
+        15000,
+        15000,
+        16000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        23000,
+        24000,
+        24000,
+        50000,
+        50000,
+        50000,
+        50000,
+        55000,
+        60000,
+        89568,
+        100000,
+        100000,
+        670000,
+        750000,
+        874753,
+        876544
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a Christmas movie people watch every year.",
+    "answers": 589,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "home alone",
+        "count": 312,
+        "pct": 53
+      },
+      {
+        "shown": "Elf",
+        "count": 115,
+        "pct": 20
+      },
+      {
+        "shown": "The Grinch",
+        "count": 50,
+        "pct": 8
+      },
+      {
+        "shown": "a christmas story",
+        "count": 11,
+        "pct": 2
+      },
+      {
+        "shown": "its a wonderful life",
+        "count": 10,
+        "pct": 2
+      },
+      {
+        "shown": "love actually",
+        "count": 10,
+        "pct": 2
+      },
+      {
+        "shown": "die hard",
+        "count": 9,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "iced",
+      "prompt": "Iced coffee in winter?",
+      "a": "Iced, always",
+      "b": "Hot, obviously",
+      "counts": [
+        129,
+        196
+      ],
+      "players": 325
+    },
+    {
+      "id": "snooze",
+      "prompt": "Snooze button?",
+      "a": "Up at the first alarm",
+      "b": "Snooze five times",
+      "counts": [
+        145,
+        180
+      ],
+      "players": 325
+    },
+    {
+      "id": "worklunch",
+      "prompt": "Lunch at work?",
+      "a": "With the team",
+      "b": "Alone, in peace",
+      "counts": [
+        101,
+        224
+      ],
+      "players": 325
+    },
+    {
+      "id": "upgrade",
+      "prompt": "New phone?",
+      "a": "Every year",
+      "b": "When it breaks",
+      "counts": [
+        23,
+        302
+      ],
+      "players": 325
+    },
+    {
+      "id": "askway",
+      "prompt": "Lost in a new city?",
+      "a": "Check the map",
+      "b": "Ask a local",
+      "counts": [
+        241,
+        84
+      ],
+      "players": 325
+    },
+    {
+      "id": "gifts",
+      "prompt": "Gifts for you?",
+      "a": "Surprise me",
+      "b": "Send a wish list",
+      "counts": [
+        202,
+        123
+      ],
+      "players": 325
+    },
+    {
+      "id": "karaoke",
+      "prompt": "Karaoke?",
+      "a": "Hand me the mic",
+      "b": "I’ll watch",
+      "counts": [
+        119,
+        206
+      ],
+      "players": 325
+    }
+  ],
+  "doodle": {
+    "id": "5908170448830464",
+    "answer": "bow tie",
+    "key": "bowtie",
+    "lines": 7,
+    "strokes": [
+      [
+        1,
+        0,
+        0,
+        37,
+        7,
+        101
+      ],
+      [
+        20,
+        4,
+        52,
+        20,
+        102,
+        61
+      ],
+      [
+        1,
+        111,
+        26,
+        105,
+        83,
+        82
+      ],
+      [
+        132,
+        51,
+        125,
+        51,
+        117,
+        56,
+        109,
+        72,
+        108,
+        84,
+        116,
+        86,
+        135,
+        85,
+        142,
+        81,
+        148,
+        70,
+        147,
+        54,
+        130,
+        44,
+        114,
+        44,
+        104,
+        48
+      ],
+      [
+        147,
+        54,
+        162,
+        49,
+        235,
+        12
+      ],
+      [
+        165,
+        74,
+        194,
+        90,
+        250,
+        113
+      ],
+      [
+        252,
+        10,
+        252,
+        90,
+        255,
+        114
+      ]
+    ],
+    "players": 113,
+    "finished": 109,
+    "got": 108,
+    "gotByLine": [
+      0,
+      1,
+      3,
+      46,
+      34,
+      16,
+      8
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 66,
+    "finished": 32,
+    "climbedAll": 18,
+    "rungs": [
+      {
+        "word": "idle",
+        "letters": 4,
+        "reached": 66,
+        "solved": 50,
+        "openers": [
+          {
+            "value": "idea",
+            "count": 2
+          },
+          {
+            "value": "word",
+            "count": 2
+          },
+          {
+            "value": "stop",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "royal",
+        "letters": 5,
+        "reached": 44,
+        "solved": 37,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 3
+          },
+          {
+            "value": "stare",
+            "count": 3
+          },
+          {
+            "value": "ghost",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "volume",
+        "letters": 6,
+        "reached": 36,
+        "solved": 26,
+        "openers": [
+          {
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "streak",
+            "count": 2
+          },
+          {
+            "value": "spring",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "partner",
+        "letters": 7,
+        "reached": 26,
+        "solved": 25,
+        "openers": [
+          {
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "volumes",
+            "count": 2
+          },
+          {
+            "value": "breaker",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "concrete",
+        "letters": 8,
+        "reached": 24,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "mountain",
+            "count": 2
+          },
+          {
+            "value": "virtuous",
+            "count": 1
+          },
+          {
+            "value": "thoughts",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "starlight",
+        "letters": 9,
+        "reached": 21,
+        "solved": 19,
+        "openers": [
+          {
+            "value": "completed",
+            "count": 1
+          },
+          {
+            "value": "restricts",
+            "count": 1
+          },
+          {
+            "value": "obedience",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "bookkeeper",
+        "letters": 10,
+        "reached": 19,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "starlights",
+            "count": 4
+          },
+          {
+            "value": "foundation",
+            "count": 2
+          },
+          {
+            "value": "demolition",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "corkscrew",
+    "players": 79,
+    "found": 17,
+    "gaveUp": 40,
+    "medianGuesses": 48,
+    "fewestGuesses": 19,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 7
+      },
+      {
+        "value": "animal",
+        "count": 6
+      },
+      {
+        "value": "dog",
+        "count": 4
+      },
+      {
+        "value": "car",
+        "count": 3
+      },
+      {
+        "value": "happy",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "knife",
+        "count": 18
+      },
+      {
+        "value": "bottle",
+        "count": 14
+      },
+      {
+        "value": "opener",
+        "count": 8
+      },
+      {
+        "value": "decanter",
+        "count": 5
+      },
+      {
+        "value": "tongs",
+        "count": 4
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "magnitude",
+    "hidden": 53,
+    "players": 67,
+    "foundBigWord": 59,
+    "mostFound": [
+      {
+        "word": "magnitude",
+        "count": 59
+      },
+      {
+        "word": "game",
+        "count": 54
+      },
+      {
+        "word": "magnet",
+        "count": 54
+      },
+      {
+        "word": "mate",
+        "count": 53
+      },
+      {
+        "word": "tame",
+        "count": 48
+      }
+    ],
+    "rarestFound": [
+      "tangie",
+      "demit",
+      "umangite",
+      "ament",
+      "gunite"
+    ],
+    "differentWordsFound": 258
+  }
+}
