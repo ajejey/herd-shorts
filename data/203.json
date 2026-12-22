@@ -532,15 +532,15 @@
         "solved": 50,
         "openers": [
           {
+            "value": "heat",
+            "count": 2
+          },
+          {
             "value": "idea",
             "count": 2
           },
           {
-            "value": "word",
-            "count": 2
-          },
-          {
-            "value": "stop",
+            "value": "star",
             "count": 2
           }
         ]
@@ -560,7 +560,7 @@
             "count": 3
           },
           {
-            "value": "ghost",
+            "value": "pearl",
             "count": 2
           }
         ]
@@ -572,15 +572,15 @@
         "solved": 26,
         "openers": [
           {
-            "value": "pearls",
-            "count": 2
-          },
-          {
             "value": "streak",
             "count": 2
           },
           {
-            "value": "spring",
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "traced",
             "count": 1
           }
         ]
@@ -592,15 +592,15 @@
         "solved": 25,
         "openers": [
           {
-            "value": "isolate",
-            "count": 2
-          },
-          {
             "value": "volumes",
             "count": 2
           },
           {
-            "value": "breaker",
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "playing",
             "count": 1
           }
         ]
@@ -616,11 +616,11 @@
             "count": 2
           },
           {
-            "value": "virtuous",
+            "value": "elephant",
             "count": 1
           },
           {
-            "value": "thoughts",
+            "value": "partners",
             "count": 1
           }
         ]
@@ -632,15 +632,15 @@
         "solved": 19,
         "openers": [
           {
-            "value": "completed",
+            "value": "elephants",
             "count": 1
           },
           {
-            "value": "restricts",
+            "value": "avalanche",
             "count": 1
           },
           {
-            "value": "obedience",
+            "value": "blackbird",
             "count": 1
           }
         ]
@@ -660,7 +660,7 @@
             "count": 2
           },
           {
-            "value": "demolition",
+            "value": "beheadings",
             "count": 1
           }
         ]
@@ -692,7 +692,7 @@
         "count": 3
       },
       {
-        "value": "happy",
+        "value": "cat",
         "count": 2
       }
     ],
@@ -747,11 +747,11 @@
       }
     ],
     "rarestFound": [
-      "tangie",
-      "demit",
-      "umangite",
-      "ament",
-      "gunite"
+      "maut",
+      "unitage",
+      "geat",
+      "genua",
+      "auding"
     ],
     "differentWordsFound": 258
   }
