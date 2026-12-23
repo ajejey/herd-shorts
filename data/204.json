@@ -594,7 +594,7 @@
             "count": 3
           },
           {
-            "value": "heat",
+            "value": "fart",
             "count": 2
           }
         ]
@@ -626,15 +626,15 @@
         "solved": 31,
         "openers": [
           {
+            "value": "sprout",
+            "count": 2
+          },
+          {
             "value": "pearls",
             "count": 2
           },
           {
             "value": "shaker",
-            "count": 2
-          },
-          {
-            "value": "sprout",
             "count": 2
           }
         ]
@@ -654,7 +654,7 @@
             "count": 2
           },
           {
-            "value": "roasted",
+            "value": "colours",
             "count": 1
           }
         ]
@@ -674,7 +674,7 @@
             "count": 2
           },
           {
-            "value": "lamppost",
+            "value": "equation",
             "count": 1
           }
         ]
@@ -694,7 +694,7 @@
             "count": 2
           },
           {
-            "value": "exhausted",
+            "value": "authority",
             "count": 1
           }
         ]
@@ -706,15 +706,15 @@
         "solved": 15,
         "openers": [
           {
-            "value": "potassiums",
-            "count": 2
-          },
-          {
             "value": "isolations",
             "count": 2
           },
           {
-            "value": "forgivable",
+            "value": "potassiums",
+            "count": 2
+          },
+          {
+            "value": "underwrite",
             "count": 1
           }
         ]
@@ -734,11 +734,11 @@
         "count": 5
       },
       {
-        "value": "food",
+        "value": "house",
         "count": 3
       },
       {
-        "value": "house",
+        "value": "food",
         "count": 3
       },
       {
@@ -746,7 +746,7 @@
         "count": 2
       },
       {
-        "value": "desk",
+        "value": "cheese",
         "count": 2
       }
     ],
@@ -801,11 +801,11 @@
       }
     ],
     "rarestFound": [
-      "seiner",
-      "siree",
-      "sedent",
-      "energid",
-      "tegs"
+      "netes",
+      "reest",
+      "trie",
+      "rident",
+      "nids"
     ],
     "differentWordsFound": 489
   }
