@@ -1,0 +1,811 @@
+{
+  "day": 205,
+  "lastFinished": 205,
+  "guesstimate": [
+    {
+      "id": 361,
+      "question": "In what year was the first iPhone released?",
+      "unit": "year",
+      "answer": 2007,
+      "fact": "It launched without an App Store; that arrived a year later.",
+      "players": 83,
+      "median": 2003,
+      "exact": 11,
+      "close": 29,
+      "closeRule": "within 2 years",
+      "guesses": [
+        195,
+        1975,
+        1980,
+        1981,
+        1984,
+        1989,
+        1989,
+        1990,
+        1992,
+        1993,
+        1995,
+        1996,
+        1996,
+        1997,
+        1998,
+        1998,
+        1998,
+        1999,
+        1999,
+        1999,
+        2000,
+        2000,
+        2000,
+        2001,
+        2001,
+        2001,
+        2001,
+        2001,
+        2001,
+        2001,
+        2001,
+        2002,
+        2002,
+        2002,
+        2003,
+        2003,
+        2003,
+        2003,
+        2003,
+        2003,
+        2003,
+        2003,
+        2004,
+        2004,
+        2004,
+        2004,
+        2004,
+        2005,
+        2005,
+        2005,
+        2006,
+        2006,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2007,
+        2008,
+        2008,
+        2008,
+        2008,
+        2008,
+        2009,
+        2009,
+        2009,
+        2009,
+        2009,
+        2009,
+        2009,
+        2009,
+        2010,
+        2010,
+        2011,
+        2011,
+        2011,
+        2012,
+        2014
+      ],
+      "sampled": false
+    },
+    {
+      "id": 200,
+      "question": "Roughly how many years ago did the dinosaurs (apart from birds) die out?",
+      "unit": "years",
+      "answer": 66000000,
+      "fact": "Birds are their living descendants.",
+      "players": 82,
+      "median": 46000000,
+      "exact": 3,
+      "close": 15,
+      "closeRule": "within 10%",
+      "guesses": [
+        66,
+        2000,
+        2000,
+        2000,
+        2026,
+        6000,
+        66666,
+        90000,
+        100000,
+        110000,
+        300000,
+        500000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1500000,
+        1500000,
+        1800000,
+        2000000,
+        2000000,
+        2000000,
+        2000000,
+        2500000,
+        3000000,
+        4000000,
+        4000000,
+        5000000,
+        5000000,
+        6000000,
+        6000000,
+        8000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        20000000,
+        20000000,
+        40000000,
+        42000000,
+        50000000,
+        50000000,
+        60000000,
+        60000000,
+        60000000,
+        60000000,
+        60000000,
+        60000000,
+        60000000,
+        60000000,
+        60000000,
+        65000000,
+        65000000,
+        66000000,
+        66000000,
+        66000000,
+        70000000,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        135000000,
+        165000000,
+        200000000,
+        200000000,
+        250000000,
+        250000000,
+        300000000,
+        365000000,
+        500000000,
+        1000000000,
+        1273646161,
+        2000000000,
+        2800000000,
+        3000000000,
+        3400000000,
+        6000000000,
+        9000000000,
+        40000000000,
+        100000000000,
+        200000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 208,
+      "question": "In what year did Alexander Graham Bell receive his telephone patent?",
+      "unit": "year",
+      "answer": 1876,
+      "fact": "His first words on it asked his assistant, Mr. Watson, to come to him.",
+      "players": 79,
+      "median": 1889,
+      "exact": 4,
+      "close": 6,
+      "closeRule": "within 2 years",
+      "guesses": [
+        1724,
+        1803,
+        1809,
+        1812,
+        1819,
+        1820,
+        1820,
+        1825,
+        1830,
+        1845,
+        1847,
+        1850,
+        1852,
+        1855,
+        1856,
+        1856,
+        1859,
+        1859,
+        1860,
+        1861,
+        1873,
+        1873,
+        1876,
+        1876,
+        1876,
+        1876,
+        1877,
+        1878,
+        1880,
+        1880,
+        1881,
+        1884,
+        1885,
+        1886,
+        1886,
+        1887,
+        1888,
+        1888,
+        1889,
+        1889,
+        1890,
+        1890,
+        1890,
+        1890,
+        1891,
+        1892,
+        1892,
+        1892,
+        1892,
+        1893,
+        1895,
+        1896,
+        1896,
+        1896,
+        1896,
+        1897,
+        1898,
+        1902,
+        1902,
+        1904,
+        1908,
+        1910,
+        1912,
+        1920,
+        1920,
+        1921,
+        1921,
+        1922,
+        1923,
+        1927,
+        1943,
+        1945,
+        1945,
+        1950,
+        1950,
+        1956,
+        1985,
+        1994,
+        2010
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people do on Christmas Eve.",
+    "answers": 724,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Eat",
+        "count": 108,
+        "pct": 15
+      },
+      {
+        "shown": "Open presents",
+        "count": 71,
+        "pct": 10
+      },
+      {
+        "shown": "Drink",
+        "count": 57,
+        "pct": 8
+      },
+      {
+        "shown": "watch movies",
+        "count": 46,
+        "pct": 6
+      },
+      {
+        "shown": "Church",
+        "count": 45,
+        "pct": 6
+      },
+      {
+        "shown": "dinner",
+        "count": 31,
+        "pct": 4
+      },
+      {
+        "shown": "gift",
+        "count": 28,
+        "pct": 4
+      },
+      {
+        "shown": "Sleep",
+        "count": 24,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "olives",
+      "prompt": "Olives?",
+      "a": "On everything",
+      "b": "Pick them off",
+      "counts": [
+        109,
+        199
+      ],
+      "players": 308
+    },
+    {
+      "id": "petsbed",
+      "prompt": "Pets on the bed?",
+      "a": "Of course",
+      "b": "Never",
+      "counts": [
+        210,
+        98
+      ],
+      "players": 308
+    },
+    {
+      "id": "cruise",
+      "prompt": "A cruise?",
+      "a": "Dream vacation",
+      "b": "Floating nightmare",
+      "counts": [
+        137,
+        171
+      ],
+      "players": 308
+    },
+    {
+      "id": "officeparty",
+      "prompt": "Office holiday party?",
+      "a": "Wouldn’t miss it",
+      "b": "A polite 30 minutes",
+      "counts": [
+        95,
+        213
+      ],
+      "players": 308
+    },
+    {
+      "id": "smalltalk",
+      "prompt": "Small talk?",
+      "a": "I’m great at it",
+      "b": "Skip to the real stuff",
+      "counts": [
+        123,
+        185
+      ],
+      "players": 308
+    },
+    {
+      "id": "aiemails",
+      "prompt": "Let AI write your emails?",
+      "a": "Yes, saves time",
+      "b": "I write my own",
+      "counts": [
+        81,
+        227
+      ],
+      "players": 308
+    },
+    {
+      "id": "vacationmail",
+      "prompt": "Work messages on vacation?",
+      "a": "A quick check",
+      "b": "Fully offline",
+      "counts": [
+        134,
+        174
+      ],
+      "players": 308
+    }
+  ],
+  "doodle": {
+    "id": "6043716571627520",
+    "answer": "broom",
+    "key": "broom",
+    "lines": 15,
+    "strokes": [
+      [
+        49,
+        122,
+        55,
+        4,
+        60,
+        0,
+        67,
+        0,
+        74,
+        23,
+        76,
+        79,
+        73,
+        121,
+        66,
+        126
+      ],
+      [
+        51,
+        129,
+        36,
+        165,
+        33,
+        186
+      ],
+      [
+        82,
+        117,
+        97,
+        145,
+        107,
+        170,
+        94,
+        178,
+        44,
+        181
+      ],
+      [
+        41,
+        179,
+        33,
+        252
+      ],
+      [
+        62,
+        186,
+        51,
+        246
+      ],
+      [
+        66,
+        175,
+        65,
+        211,
+        71,
+        251
+      ],
+      [
+        81,
+        182,
+        88,
+        222,
+        94,
+        238
+      ],
+      [
+        92,
+        179,
+        107,
+        231
+      ],
+      [
+        116,
+        172,
+        127,
+        222
+      ],
+      [
+        63,
+        164,
+        47,
+        174,
+        38,
+        185,
+        10,
+        227
+      ],
+      [
+        59,
+        160,
+        40,
+        172,
+        19,
+        194,
+        5,
+        217
+      ],
+      [
+        32,
+        173,
+        11,
+        207,
+        0,
+        231
+      ],
+      [
+        92,
+        166,
+        116,
+        222
+      ],
+      [
+        106,
+        165,
+        104,
+        199,
+        112,
+        247
+      ],
+      [
+        49,
+        181,
+        63,
+        243
+      ]
+    ],
+    "players": 125,
+    "finished": 113,
+    "got": 90,
+    "gotByLine": [
+      1,
+      4,
+      14,
+      4,
+      10,
+      9,
+      5,
+      4,
+      5,
+      3,
+      8,
+      2,
+      4,
+      2,
+      15
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 88,
+    "finished": 46,
+    "climbedAll": 13,
+    "rungs": [
+      {
+        "word": "part",
+        "letters": 4,
+        "reached": 88,
+        "solved": 68,
+        "openers": [
+          {
+            "value": "love",
+            "count": 3
+          },
+          {
+            "value": "spot",
+            "count": 3
+          },
+          {
+            "value": "food",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "water",
+        "letters": 5,
+        "reached": 65,
+        "solved": 44,
+        "openers": [
+          {
+            "value": "adieu",
+            "count": 5
+          },
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "stare",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "higher",
+        "letters": 6,
+        "reached": 42,
+        "solved": 32,
+        "openers": [
+          {
+            "value": "spring",
+            "count": 2
+          },
+          {
+            "value": "audios",
+            "count": 2
+          },
+          {
+            "value": "hearts",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "transit",
+        "letters": 7,
+        "reached": 32,
+        "solved": 28,
+        "openers": [
+          {
+            "value": "strange",
+            "count": 4
+          },
+          {
+            "value": "treason",
+            "count": 2
+          },
+          {
+            "value": "rainbow",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "moreover",
+        "letters": 8,
+        "reached": 27,
+        "solved": 20,
+        "openers": [
+          {
+            "value": "stranger",
+            "count": 2
+          },
+          {
+            "value": "transits",
+            "count": 2
+          },
+          {
+            "value": "jurassic",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "desirable",
+        "letters": 9,
+        "reached": 20,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "geriatric",
+            "count": 1
+          },
+          {
+            "value": "character",
+            "count": 1
+          },
+          {
+            "value": "christmas",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "manuscript",
+        "letters": 10,
+        "reached": 16,
+        "solved": 13,
+        "openers": [
+          {
+            "value": "multiplier",
+            "count": 1
+          },
+          {
+            "value": "understand",
+            "count": 1
+          },
+          {
+            "value": "desirables",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "broom",
+    "players": 100,
+    "found": 50,
+    "gaveUp": 16,
+    "medianGuesses": 22.5,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "dog",
+        "count": 4
+      },
+      {
+        "value": "animal",
+        "count": 4
+      },
+      {
+        "value": "person",
+        "count": 4
+      },
+      {
+        "value": "pizza",
+        "count": 3
+      },
+      {
+        "value": "broom",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "brush",
+        "count": 8
+      },
+      {
+        "value": "shovel",
+        "count": 6
+      },
+      {
+        "value": "mop",
+        "count": 6
+      },
+      {
+        "value": "sweep",
+        "count": 5
+      },
+      {
+        "value": "witch",
+        "count": 3
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "direction",
+    "hidden": 53,
+    "players": 97,
+    "foundBigWord": 88,
+    "mostFound": [
+      {
+        "word": "direction",
+        "count": 88
+      },
+      {
+        "word": "direct",
+        "count": 81
+      },
+      {
+        "word": "tire",
+        "count": 71
+      },
+      {
+        "word": "dire",
+        "count": 69
+      },
+      {
+        "word": "tired",
+        "count": 61
+      }
+    ],
+    "rarestFound": [
+      "orcein",
+      "cointer",
+      "reindict",
+      "citrine",
+      "tercio"
+    ],
+    "differentWordsFound": 254
+  }
+}
