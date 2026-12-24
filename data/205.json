@@ -593,7 +593,7 @@
             "count": 3
           },
           {
-            "value": "food",
+            "value": "pear",
             "count": 2
           }
         ]
@@ -625,11 +625,11 @@
         "solved": 32,
         "openers": [
           {
-            "value": "spring",
+            "value": "audios",
             "count": 2
           },
           {
-            "value": "audios",
+            "value": "spring",
             "count": 2
           },
           {
@@ -649,11 +649,11 @@
             "count": 4
           },
           {
-            "value": "treason",
+            "value": "rainbow",
             "count": 2
           },
           {
-            "value": "rainbow",
+            "value": "treason",
             "count": 2
           }
         ]
@@ -665,15 +665,15 @@
         "solved": 20,
         "openers": [
           {
-            "value": "stranger",
-            "count": 2
-          },
-          {
             "value": "transits",
             "count": 2
           },
           {
-            "value": "jurassic",
+            "value": "stranger",
+            "count": 2
+          },
+          {
+            "value": "dreaming",
             "count": 1
           }
         ]
@@ -685,15 +685,15 @@
         "solved": 17,
         "openers": [
           {
-            "value": "geriatric",
+            "value": "astronaut",
             "count": 1
           },
           {
-            "value": "character",
+            "value": "reactions",
             "count": 1
           },
           {
-            "value": "christmas",
+            "value": "operation",
             "count": 1
           }
         ]
@@ -705,15 +705,15 @@
         "solved": 13,
         "openers": [
           {
-            "value": "multiplier",
+            "value": "corianders",
             "count": 1
           },
           {
-            "value": "understand",
+            "value": "unreactive",
             "count": 1
           },
           {
-            "value": "desirables",
+            "value": "managerial",
             "count": 1
           }
         ]
@@ -729,6 +729,10 @@
     "fewestGuesses": 1,
     "firstGuesses": [
       {
+        "value": "person",
+        "count": 4
+      },
+      {
         "value": "dog",
         "count": 4
       },
@@ -737,11 +741,7 @@
         "count": 4
       },
       {
-        "value": "person",
-        "count": 4
-      },
-      {
-        "value": "pizza",
+        "value": "water",
         "count": 3
       },
       {
@@ -755,11 +755,11 @@
         "count": 8
       },
       {
-        "value": "shovel",
+        "value": "mop",
         "count": 6
       },
       {
-        "value": "mop",
+        "value": "shovel",
         "count": 6
       },
       {
@@ -800,11 +800,11 @@
       }
     ],
     "rarestFound": [
-      "orcein",
-      "cointer",
-      "reindict",
-      "citrine",
-      "tercio"
+      "crinoid",
+      "cronet",
+      "ident",
+      "ericoid",
+      "etic"
     ],
     "differentWordsFound": 254
   }
