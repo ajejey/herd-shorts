@@ -1,0 +1,745 @@
+{
+  "day": 206,
+  "lastFinished": 206,
+  "guesstimate": [
+    {
+      "id": 247,
+      "question": "How many panels are on a classic black-and-white soccer ball?",
+      "unit": "panels",
+      "answer": 32,
+      "fact": "The design debuted at the 1970 World Cup so the ball would show up on black-and-white TV.",
+      "players": 66,
+      "median": 30,
+      "exact": 10,
+      "close": 16,
+      "closeRule": "within 10%",
+      "guesses": [
+        8,
+        9,
+        10,
+        12,
+        12,
+        12,
+        13,
+        13,
+        15,
+        15,
+        15,
+        15,
+        16,
+        16,
+        16,
+        16,
+        18,
+        18,
+        20,
+        20,
+        20,
+        21,
+        23,
+        23,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25,
+        25,
+        28,
+        30,
+        30,
+        30,
+        30,
+        30,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        35,
+        36,
+        36,
+        36,
+        36,
+        40,
+        44,
+        45,
+        48,
+        50,
+        50,
+        55,
+        58,
+        60,
+        64,
+        65,
+        88,
+        125,
+        130
+      ],
+      "sampled": false
+    },
+    {
+      "id": 324,
+      "question": "What is the most Academy Awards ever won by a single film?",
+      "unit": "Academy Awards",
+      "answer": 11,
+      "fact": "Ben-Hur, Titanic and The Return of the King share the record.",
+      "players": 65,
+      "median": 11,
+      "exact": 9,
+      "close": 20,
+      "closeRule": "within 10%",
+      "guesses": [
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13,
+        13,
+        13,
+        13,
+        14,
+        14,
+        15,
+        16,
+        16,
+        17,
+        17,
+        17,
+        20,
+        20,
+        25,
+        25,
+        26,
+        30,
+        60
+      ],
+      "sampled": false
+    },
+    {
+      "id": 28,
+      "question": "Roughly how many years ago was the first stage of Stonehenge built?",
+      "unit": "years",
+      "answer": 5000,
+      "fact": "Some of its stones were hauled from Wales, about 150 miles away.",
+      "players": 64,
+      "median": 3250,
+      "exact": 8,
+      "close": 10,
+      "closeRule": "within 10%",
+      "guesses": [
+        29,
+        150,
+        200,
+        270,
+        300,
+        350,
+        400,
+        443,
+        500,
+        556,
+        600,
+        700,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1002,
+        1105,
+        1200,
+        2000,
+        2000,
+        2000,
+        2369,
+        3000,
+        3000,
+        3000,
+        3000,
+        3000,
+        3000,
+        3000,
+        3000,
+        3500,
+        3500,
+        4000,
+        4000,
+        4000,
+        4000,
+        4200,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5200,
+        5200,
+        6000,
+        7000,
+        10000,
+        20000,
+        20000,
+        30000,
+        60000,
+        92000,
+        100000,
+        100000,
+        200000,
+        1600000,
+        2310003,
+        20000000,
+        60000000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something that can go wrong with Christmas lights.",
+    "answers": 693,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Don't work",
+        "count": 104,
+        "pct": 15
+      },
+      {
+        "shown": "fire",
+        "count": 102,
+        "pct": 15
+      },
+      {
+        "shown": "Break",
+        "count": 78,
+        "pct": 11
+      },
+      {
+        "shown": "Tangled",
+        "count": 55,
+        "pct": 8
+      },
+      {
+        "shown": "Burnout",
+        "count": 46,
+        "pct": 7
+      },
+      {
+        "shown": "Burn",
+        "count": 23,
+        "pct": 3
+      },
+      {
+        "shown": "Explode",
+        "count": 21,
+        "pct": 3
+      },
+      {
+        "shown": "no power",
+        "count": 17,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "smartspeaker",
+      "prompt": "A smart speaker at home?",
+      "a": "Love it",
+      "b": "No thanks",
+      "counts": [
+        165,
+        123
+      ],
+      "players": 288
+    },
+    {
+      "id": "horror",
+      "prompt": "Horror movies?",
+      "a": "Love them",
+      "b": "No thanks",
+      "counts": [
+        119,
+        169
+      ],
+      "players": 288
+    },
+    {
+      "id": "seatmate",
+      "prompt": "A chatty seatmate?",
+      "a": "Love a chat",
+      "b": "Headphones in",
+      "counts": [
+        112,
+        176
+      ],
+      "players": 288
+    },
+    {
+      "id": "pumpkin",
+      "prompt": "Pumpkin spice season?",
+      "a": "Love it",
+      "b": "Overrated",
+      "counts": [
+        85,
+        203
+      ],
+      "players": 288
+    },
+    {
+      "id": "lendbook",
+      "prompt": "Lend your favorite book?",
+      "a": "Happily",
+      "b": "Buy your own copy",
+      "counts": [
+        176,
+        112
+      ],
+      "players": 288
+    },
+    {
+      "id": "decorations",
+      "prompt": "Holiday decorations go up…",
+      "a": "Right after Halloween",
+      "b": "Not before December",
+      "counts": [
+        88,
+        200
+      ],
+      "players": 288
+    },
+    {
+      "id": "workemoji",
+      "prompt": "Emoji in work chat?",
+      "a": "All the time",
+      "b": "Words only",
+      "counts": [
+        121,
+        167
+      ],
+      "players": 288
+    }
+  ],
+  "doodle": {
+    "id": "6102483657031680",
+    "answer": "stairs",
+    "key": "stairs",
+    "lines": 12,
+    "strokes": [
+      [
+        82,
+        24,
+        66,
+        158,
+        65,
+        191,
+        69,
+        229
+      ],
+      [
+        178,
+        23,
+        150,
+        220
+      ],
+      [
+        71,
+        126,
+        72,
+        131,
+        82,
+        129,
+        139,
+        135
+      ],
+      [
+        69,
+        201,
+        152,
+        188
+      ],
+      [
+        64,
+        163,
+        100,
+        167,
+        168,
+        166
+      ],
+      [
+        136,
+        133,
+        161,
+        136
+      ],
+      [
+        86,
+        108,
+        105,
+        114,
+        176,
+        123
+      ],
+      [
+        76,
+        101,
+        152,
+        100,
+        179,
+        103
+      ],
+      [
+        70,
+        70,
+        170,
+        80
+      ],
+      [
+        75,
+        49,
+        174,
+        53
+      ],
+      [
+        81,
+        38,
+        173,
+        38
+      ],
+      [
+        10,
+        255,
+        2,
+        220,
+        0,
+        195,
+        4,
+        191,
+        29,
+        182,
+        30,
+        122,
+        32,
+        119,
+        51,
+        109,
+        56,
+        68,
+        63,
+        54,
+        66,
+        50,
+        109,
+        44,
+        121,
+        10,
+        130,
+        0,
+        194,
+        1
+      ]
+    ],
+    "players": 104,
+    "finished": 95,
+    "got": 87,
+    "gotByLine": [
+      1,
+      21,
+      17,
+      22,
+      7,
+      3,
+      1,
+      2,
+      0,
+      1,
+      0,
+      12
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 72,
+    "finished": 38,
+    "climbedAll": 14,
+    "rungs": [
+      {
+        "word": "moan",
+        "letters": 4,
+        "reached": 72,
+        "solved": 53,
+        "openers": [
+          {
+            "value": "star",
+            "count": 4
+          },
+          {
+            "value": "spot",
+            "count": 3
+          },
+          {
+            "value": "poop",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "glass",
+        "letters": 5,
+        "reached": 51,
+        "solved": 46,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "moans",
+            "count": 3
+          },
+          {
+            "value": "adieu",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "reject",
+        "letters": 6,
+        "reached": 42,
+        "solved": 31,
+        "openers": [
+          {
+            "value": "moaner",
+            "count": 2
+          },
+          {
+            "value": "dreams",
+            "count": 2
+          },
+          {
+            "value": "slight",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "quieter",
+        "letters": 7,
+        "reached": 31,
+        "solved": 25,
+        "openers": [
+          {
+            "value": "sported",
+            "count": 1
+          },
+          {
+            "value": "roasted",
+            "count": 1
+          },
+          {
+            "value": "aureole",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "symmetry",
+        "letters": 8,
+        "reached": 24,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "dialogue",
+            "count": 1
+          },
+          {
+            "value": "terrible",
+            "count": 1
+          },
+          {
+            "value": "quieting",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "eloquence",
+        "letters": 9,
+        "reached": 17,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "sourdough",
+            "count": 1
+          },
+          {
+            "value": "mountains",
+            "count": 1
+          },
+          {
+            "value": "relations",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "meticulous",
+        "letters": 10,
+        "reached": 15,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "battleship",
+            "count": 1
+          },
+          {
+            "value": "eloquently",
+            "count": 1
+          },
+          {
+            "value": "snowboards",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "surf",
+    "players": 85,
+    "found": 54,
+    "gaveUp": 19,
+    "medianGuesses": 26,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "water",
+        "count": 6
+      },
+      {
+        "value": "christmas",
+        "count": 6
+      },
+      {
+        "value": "food",
+        "count": 5
+      },
+      {
+        "value": "dog",
+        "count": 4
+      },
+      {
+        "value": "ocean",
+        "count": 3
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "ocean",
+        "count": 43
+      },
+      {
+        "value": "beach",
+        "count": 39
+      },
+      {
+        "value": "swim",
+        "count": 16
+      },
+      {
+        "value": "surfboard",
+        "count": 14
+      },
+      {
+        "value": "surfing",
+        "count": 11
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "stumbling",
+    "hidden": 34,
+    "players": 72,
+    "foundBigWord": 61,
+    "mostFound": [
+      {
+        "word": "stumbling",
+        "count": 61
+      },
+      {
+        "word": "sting",
+        "count": 60
+      },
+      {
+        "word": "bling",
+        "count": 58
+      },
+      {
+        "word": "sling",
+        "count": 51
+      },
+      {
+        "word": "must",
+        "count": 49
+      }
+    ],
+    "rarestFound": [
+      "lutings",
+      "munis",
+      "utis",
+      "luit",
+      "iglus"
+    ],
+    "differentWordsFound": 187
+  }
+}
