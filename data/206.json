@@ -527,7 +527,7 @@
             "count": 3
           },
           {
-            "value": "poop",
+            "value": "cash",
             "count": 2
           }
         ]
@@ -559,11 +559,11 @@
         "solved": 31,
         "openers": [
           {
-            "value": "moaner",
+            "value": "dreams",
             "count": 2
           },
           {
-            "value": "dreams",
+            "value": "moaner",
             "count": 2
           },
           {
@@ -579,15 +579,15 @@
         "solved": 25,
         "openers": [
           {
-            "value": "sported",
+            "value": "planter",
             "count": 1
           },
           {
-            "value": "roasted",
+            "value": "reflect",
             "count": 1
           },
           {
-            "value": "aureole",
+            "value": "radical",
             "count": 1
           }
         ]
@@ -599,15 +599,15 @@
         "solved": 17,
         "openers": [
           {
-            "value": "dialogue",
+            "value": "position",
             "count": 1
           },
           {
-            "value": "terrible",
+            "value": "asteroid",
             "count": 1
           },
           {
-            "value": "quieting",
+            "value": "stronger",
             "count": 1
           }
         ]
@@ -619,15 +619,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "sourdough",
+            "value": "vibration",
             "count": 1
           },
           {
-            "value": "mountains",
+            "value": "medicines",
             "count": 1
           },
           {
-            "value": "relations",
+            "value": "sunscreen",
             "count": 1
           }
         ]
@@ -639,15 +639,15 @@
         "solved": 14,
         "openers": [
           {
-            "value": "battleship",
+            "value": "detentions",
+            "count": 1
+          },
+          {
+            "value": "brightness",
             "count": 1
           },
           {
             "value": "eloquently",
-            "count": 1
-          },
-          {
-            "value": "snowboards",
             "count": 1
           }
         ]
@@ -734,11 +734,11 @@
       }
     ],
     "rarestFound": [
-      "lutings",
-      "munis",
-      "utis",
+      "limbus",
       "luit",
-      "iglus"
+      "muil",
+      "mutis",
+      "stulm"
     ],
     "differentWordsFound": 187
   }
