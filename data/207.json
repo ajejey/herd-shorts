@@ -1,0 +1,693 @@
+{
+  "day": 207,
+  "lastFinished": 207,
+  "guesstimate": [
+    {
+      "id": 338,
+      "question": "How many keys are on a standard piano?",
+      "unit": "keys",
+      "answer": 88,
+      "fact": "Most pianos had only 85 keys until the 1880s.",
+      "players": 42,
+      "median": 72,
+      "exact": 7,
+      "close": 10,
+      "closeRule": "within 10%",
+      "guesses": [
+        24,
+        40,
+        52,
+        52,
+        52,
+        55,
+        56,
+        56,
+        56,
+        56,
+        56,
+        60,
+        62,
+        62,
+        63,
+        64,
+        64,
+        64,
+        68,
+        70,
+        72,
+        72,
+        72,
+        76,
+        78,
+        80,
+        84,
+        85,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        100,
+        104,
+        104,
+        108,
+        110,
+        130,
+        160
+      ],
+      "sampled": false
+    },
+    {
+      "id": 1,
+      "question": "How tall is the Eiffel Tower, in feet, including its antennas?",
+      "unit": "feet",
+      "answer": 1083,
+      "fact": "It grows about 6 inches in summer as the iron expands.",
+      "players": 41,
+      "median": 610,
+      "exact": 0,
+      "close": 4,
+      "closeRule": "within 10%",
+      "guesses": [
+        60,
+        70,
+        90,
+        120,
+        134,
+        150,
+        216,
+        248,
+        270,
+        300,
+        342,
+        356,
+        360,
+        450,
+        486,
+        500,
+        500,
+        512,
+        600,
+        600,
+        610,
+        700,
+        750,
+        900,
+        984,
+        1000,
+        1000,
+        1024,
+        1200,
+        1200,
+        1230,
+        1250,
+        1300,
+        1300,
+        1700,
+        2300,
+        5000,
+        15000,
+        15000,
+        67854,
+        800600
+      ],
+      "sampled": false
+    },
+    {
+      "id": 219,
+      "question": "How many dollars did the US pay Russia for Alaska in 1867?",
+      "unit": "dollars",
+      "answer": 7200000,
+      "fact": "That works out to about 2 cents an acre.",
+      "players": 40,
+      "median": 450000,
+      "exact": 0,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        1,
+        30,
+        55,
+        150,
+        200,
+        240,
+        800,
+        800,
+        1000,
+        15000,
+        15000,
+        40000,
+        50000,
+        50000,
+        54029,
+        60050,
+        100000,
+        150000,
+        300000,
+        600000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        2000000,
+        2000000,
+        5000000,
+        7000000,
+        10000000,
+        25000000,
+        25000000,
+        32000000,
+        40000000,
+        60000000,
+        80000000,
+        500000000,
+        500000000,
+        2000000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a reason someone might be awake at midnight on Christmas Eve.",
+    "answers": 627,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "santa",
+        "count": 117,
+        "pct": 19
+      },
+      {
+        "shown": "Excited",
+        "count": 93,
+        "pct": 15
+      },
+      {
+        "shown": "Waiting for santa",
+        "count": 63,
+        "pct": 10
+      },
+      {
+        "shown": "presents",
+        "count": 53,
+        "pct": 8
+      },
+      {
+        "shown": "See santa",
+        "count": 38,
+        "pct": 6
+      },
+      {
+        "shown": "Wrapping presents",
+        "count": 38,
+        "pct": 6
+      },
+      {
+        "shown": "Catch santa",
+        "count": 31,
+        "pct": 5
+      },
+      {
+        "shown": "Open presents",
+        "count": 17,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "cancelled",
+      "prompt": "Plans get cancelled. You feel…",
+      "a": "Relieved",
+      "b": "Disappointed",
+      "counts": [
+        113,
+        101
+      ],
+      "players": 214
+    },
+    {
+      "id": "bonus",
+      "prompt": "A bonus lands. You…",
+      "a": "Save it",
+      "b": "Treat yourself",
+      "counts": [
+        118,
+        96
+      ],
+      "players": 214
+    },
+    {
+      "id": "gamenight",
+      "prompt": "Game night?",
+      "a": "Play to win",
+      "b": "Just for fun",
+      "counts": [
+        120,
+        94
+      ],
+      "players": 214
+    },
+    {
+      "id": "souvenir",
+      "prompt": "Souvenirs?",
+      "a": "Always buy some",
+      "b": "Photos are enough",
+      "counts": [
+        111,
+        103
+      ],
+      "players": 214
+    },
+    {
+      "id": "dishwasher",
+      "prompt": "Loading the dishwasher?",
+      "a": "There’s a right way",
+      "b": "Just throw it in",
+      "counts": [
+        146,
+        68
+      ],
+      "players": 214
+    },
+    {
+      "id": "passwords",
+      "prompt": "Your passwords?",
+      "a": "A password manager",
+      "b": "Same one everywhere",
+      "counts": [
+        97,
+        117
+      ],
+      "players": 214
+    },
+    {
+      "id": "share",
+      "prompt": "Dinner with friends?",
+      "a": "Share every dish",
+      "b": "My plate, my food",
+      "counts": [
+        93,
+        121
+      ],
+      "players": 214
+    }
+  ],
+  "doodle": {
+    "id": "5471054774403072",
+    "answer": "giraffe",
+    "key": "giraffe",
+    "lines": 6,
+    "strokes": [
+      [
+        30,
+        35,
+        5,
+        35,
+        0,
+        38,
+        0,
+        44,
+        6,
+        53,
+        12,
+        56,
+        21,
+        57,
+        35,
+        53
+      ],
+      [
+        37,
+        37,
+        31,
+        32,
+        30,
+        20,
+        42,
+        1,
+        51,
+        1,
+        55,
+        9,
+        54,
+        18,
+        45,
+        34,
+        74,
+        11,
+        85,
+        8,
+        91,
+        12,
+        91,
+        20,
+        84,
+        29,
+        69,
+        40,
+        52,
+        46,
+        62,
+        78,
+        74,
+        135
+      ],
+      [
+        34,
+        56,
+        45,
+        116,
+        59,
+        158
+      ],
+      [
+        79,
+        145,
+        97,
+        136,
+        116,
+        132,
+        145,
+        135,
+        159,
+        146,
+        170,
+        160,
+        174,
+        172,
+        170,
+        177,
+        129,
+        186,
+        87,
+        184,
+        65,
+        177,
+        48,
+        160
+      ],
+      [
+        79,
+        171,
+        67,
+        189,
+        42,
+        239,
+        37,
+        254,
+        40,
+        255,
+        59,
+        252,
+        65,
+        219,
+        85,
+        173,
+        82,
+        208,
+        87,
+        240,
+        89,
+        248,
+        92,
+        249,
+        104,
+        195,
+        103,
+        165,
+        136,
+        248,
+        127,
+        207,
+        127,
+        175,
+        139,
+        194,
+        162,
+        242,
+        154,
+        188,
+        145,
+        169
+      ],
+      [
+        157,
+        148,
+        183,
+        133
+      ]
+    ],
+    "players": 77,
+    "finished": 69,
+    "got": 66,
+    "gotByLine": [
+      2,
+      21,
+      3,
+      9,
+      19,
+      12
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 47,
+    "finished": 23,
+    "climbedAll": 10,
+    "rungs": [
+      {
+        "word": "need",
+        "letters": 4,
+        "reached": 47,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "rise",
+            "count": 2
+          },
+          {
+            "value": "food",
+            "count": 2
+          },
+          {
+            "value": "hand",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "total",
+        "letters": 5,
+        "reached": 28,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 2
+          },
+          {
+            "value": "climb",
+            "count": 1
+          },
+          {
+            "value": "dealt",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "attend",
+        "letters": 6,
+        "reached": 21,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "cherry",
+            "count": 1
+          },
+          {
+            "value": "family",
+            "count": 1
+          },
+          {
+            "value": "trance",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "natural",
+        "letters": 7,
+        "reached": 17,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "traders",
+            "count": 1
+          },
+          {
+            "value": "attends",
+            "count": 1
+          },
+          {
+            "value": "royalty",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "sunlight",
+        "letters": 8,
+        "reached": 16,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "naturals",
+            "count": 2
+          },
+          {
+            "value": "blessing",
+            "count": 1
+          },
+          {
+            "value": "polished",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "ceaseless",
+        "letters": 9,
+        "reached": 14,
+        "solved": 12,
+        "openers": [
+          {
+            "value": "beautiful",
+            "count": 2
+          },
+          {
+            "value": "perforate",
+            "count": 1
+          },
+          {
+            "value": "elephants",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "watermelon",
+        "letters": 10,
+        "reached": 11,
+        "solved": 10,
+        "openers": [
+          {
+            "value": "tightropes",
+            "count": 1
+          },
+          {
+            "value": "brainstorm",
+            "count": 1
+          },
+          {
+            "value": "trampoline",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "painter",
+    "players": 50,
+    "found": 23,
+    "gaveUp": 11,
+    "medianGuesses": 26,
+    "fewestGuesses": 13,
+    "firstGuesses": [
+      {
+        "value": "christmas",
+        "count": 5
+      },
+      {
+        "value": "tree",
+        "count": 2
+      },
+      {
+        "value": "giraffe",
+        "count": 2
+      },
+      {
+        "value": "surf",
+        "count": 2
+      },
+      {
+        "value": "cow",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "artist",
+        "count": 22
+      },
+      {
+        "value": "painting",
+        "count": 8
+      },
+      {
+        "value": "portrait",
+        "count": 2
+      },
+      {
+        "value": "architect",
+        "count": 2
+      },
+      {
+        "value": "printmaker",
+        "count": 1
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "empirical",
+    "hidden": 37,
+    "players": 56,
+    "foundBigWord": 45,
+    "mostFound": [
+      {
+        "word": "empirical",
+        "count": 45
+      },
+      {
+        "word": "pair",
+        "count": 38
+      },
+      {
+        "word": "mice",
+        "count": 38
+      },
+      {
+        "word": "mail",
+        "count": 36
+      },
+      {
+        "word": "lame",
+        "count": 36
+      }
+    ],
+    "rarestFound": [
+      "pela",
+      "capi",
+      "caple",
+      "imperil",
+      "carle"
+    ],
+    "differentWordsFound": 212
+  }
+}
