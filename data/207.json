@@ -467,15 +467,15 @@
         "solved": 33,
         "openers": [
           {
-            "value": "rise",
-            "count": 2
-          },
-          {
-            "value": "food",
+            "value": "fart",
             "count": 2
           },
           {
             "value": "hand",
+            "count": 2
+          },
+          {
+            "value": "food",
             "count": 2
           }
         ]
@@ -491,11 +491,11 @@
             "count": 2
           },
           {
-            "value": "climb",
+            "value": "store",
             "count": 1
           },
           {
-            "value": "dealt",
+            "value": "night",
             "count": 1
           }
         ]
@@ -507,11 +507,11 @@
         "solved": 18,
         "openers": [
           {
-            "value": "cherry",
+            "value": "cruise",
             "count": 1
           },
           {
-            "value": "family",
+            "value": "creamy",
             "count": 1
           },
           {
@@ -527,7 +527,7 @@
         "solved": 16,
         "openers": [
           {
-            "value": "traders",
+            "value": "blowjob",
             "count": 1
           },
           {
@@ -551,11 +551,11 @@
             "count": 2
           },
           {
-            "value": "blessing",
+            "value": "movement",
             "count": 1
           },
           {
-            "value": "polished",
+            "value": "straight",
             "count": 1
           }
         ]
@@ -591,11 +591,11 @@
             "count": 1
           },
           {
-            "value": "brainstorm",
+            "value": "understand",
             "count": 1
           },
           {
-            "value": "trampoline",
+            "value": "brainstorm",
             "count": 1
           }
         ]
@@ -615,11 +615,7 @@
         "count": 5
       },
       {
-        "value": "tree",
-        "count": 2
-      },
-      {
-        "value": "giraffe",
+        "value": "cow",
         "count": 2
       },
       {
@@ -627,7 +623,11 @@
         "count": 2
       },
       {
-        "value": "cow",
+        "value": "tree",
+        "count": 2
+      },
+      {
+        "value": "giraffe",
         "count": 2
       }
     ],
@@ -665,15 +665,15 @@
         "count": 45
       },
       {
-        "word": "pair",
-        "count": 38
-      },
-      {
         "word": "mice",
         "count": 38
       },
       {
-        "word": "mail",
+        "word": "pair",
+        "count": 38
+      },
+      {
+        "word": "rail",
         "count": 36
       },
       {
@@ -682,11 +682,11 @@
       }
     ],
     "rarestFound": [
-      "pela",
-      "capi",
+      "maile",
+      "riel",
       "caple",
-      "imperil",
-      "carle"
+      "pela",
+      "limpa"
     ],
     "differentWordsFound": 212
   }
