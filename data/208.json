@@ -1,0 +1,683 @@
+{
+  "day": 208,
+  "lastFinished": 208,
+  "guesstimate": [
+    {
+      "id": 23,
+      "question": "How many rooms are in the White House?",
+      "unit": "rooms",
+      "answer": 132,
+      "fact": "It also has 35 bathrooms and 28 fireplaces.",
+      "players": 54,
+      "median": 96,
+      "exact": 0,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        16,
+        25,
+        27,
+        28,
+        32,
+        32,
+        32,
+        33,
+        36,
+        45,
+        45,
+        50,
+        52,
+        52,
+        55,
+        57,
+        58,
+        63,
+        64,
+        69,
+        70,
+        72,
+        75,
+        80,
+        86,
+        87,
+        95,
+        97,
+        99,
+        100,
+        105,
+        107,
+        111,
+        112,
+        115,
+        117,
+        120,
+        120,
+        125,
+        150,
+        155,
+        162,
+        165,
+        178,
+        202,
+        248,
+        290,
+        325,
+        340,
+        350,
+        400,
+        477,
+        500,
+        500
+      ],
+      "sampled": false
+    },
+    {
+      "id": 177,
+      "question": "How tall is Denali in Alaska, North America's highest peak, in feet?",
+      "unit": "feet",
+      "answer": 20310,
+      "fact": "Measured from its base, it rises higher than Everest does from its own base.",
+      "players": 53,
+      "median": 10083,
+      "exact": 0,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        124,
+        160,
+        200,
+        210,
+        300,
+        300,
+        325,
+        536,
+        560,
+        600,
+        620,
+        845,
+        1005,
+        1750,
+        1900,
+        3225,
+        3256,
+        3500,
+        3600,
+        4825,
+        5645,
+        5980,
+        6212,
+        7000,
+        8000,
+        10000,
+        10083,
+        10586,
+        11700,
+        12000,
+        12000,
+        12000,
+        14000,
+        14500,
+        15800,
+        16400,
+        17000,
+        17560,
+        19128,
+        20000,
+        21000,
+        24861,
+        25000,
+        26432,
+        28000,
+        28000,
+        32000,
+        42000,
+        100000,
+        159000,
+        300000,
+        436000,
+        900000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 166,
+      "question": "How long is the Mississippi River, in miles?",
+      "unit": "miles",
+      "answer": 2340,
+      "fact": "It flows through or along the borders of 10 US states.",
+      "players": 53,
+      "median": 1865,
+      "exact": 1,
+      "close": 5,
+      "closeRule": "within 10%",
+      "guesses": [
+        20,
+        35,
+        54,
+        168,
+        217,
+        290,
+        325,
+        350,
+        350,
+        432,
+        450,
+        500,
+        500,
+        500,
+        523,
+        540,
+        565,
+        585,
+        756,
+        900,
+        1200,
+        1300,
+        1400,
+        1780,
+        1800,
+        1850,
+        1865,
+        1900,
+        2000,
+        2000,
+        2250,
+        2300,
+        2317,
+        2340,
+        2460,
+        2632,
+        2800,
+        3000,
+        3000,
+        3000,
+        3489,
+        5000,
+        5751,
+        8340,
+        10000,
+        10000,
+        11312,
+        12000,
+        20000,
+        50458,
+        60000,
+        74000,
+        85000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people eat for Christmas breakfast.",
+    "answers": 486,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Pancake",
+        "count": 107,
+        "pct": 22
+      },
+      {
+        "shown": "Egg",
+        "count": 73,
+        "pct": 15
+      },
+      {
+        "shown": "Bacon",
+        "count": 32,
+        "pct": 7
+      },
+      {
+        "shown": "Cinnamon roll",
+        "count": 28,
+        "pct": 6
+      },
+      {
+        "shown": "Cookies",
+        "count": 19,
+        "pct": 4
+      },
+      {
+        "shown": "Cereal",
+        "count": 16,
+        "pct": 3
+      },
+      {
+        "shown": "waffles",
+        "count": 16,
+        "pct": 3
+      },
+      {
+        "shown": "ham",
+        "count": 13,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "takeout",
+      "prompt": "Friday night dinner?",
+      "a": "Cook at home",
+      "b": "Takeout, always",
+      "counts": [
+        97,
+        111
+      ],
+      "players": 208
+    },
+    {
+      "id": "tipscreen",
+      "prompt": "Tip screen at the coffee counter?",
+      "a": "Always tip",
+      "b": "Skip it",
+      "counts": [
+        77,
+        131
+      ],
+      "players": 208
+    },
+    {
+      "id": "thanks",
+      "prompt": "Thank-you notes?",
+      "a": "Handwritten",
+      "b": "A text is fine",
+      "counts": [
+        113,
+        95
+      ],
+      "players": 208
+    },
+    {
+      "id": "dishes",
+      "prompt": "Dishes after dinner?",
+      "a": "Right away",
+      "b": "Tomorrow’s problem",
+      "counts": [
+        128,
+        80
+      ],
+      "players": 208
+    },
+    {
+      "id": "pace",
+      "prompt": "Vacation pace?",
+      "a": "See every sight",
+      "b": "Do nothing at all",
+      "counts": [
+        139,
+        69
+      ],
+      "players": 208
+    },
+    {
+      "id": "nightstand",
+      "prompt": "Phone at bedtime?",
+      "a": "On the nightstand",
+      "b": "In another room",
+      "counts": [
+        181,
+        27
+      ],
+      "players": 208
+    },
+    {
+      "id": "musicals",
+      "prompt": "Musicals?",
+      "a": "Love them",
+      "b": "Please no",
+      "counts": [
+        125,
+        83
+      ],
+      "players": 208
+    }
+  ],
+  "doodle": {
+    "id": "5141725523738624",
+    "answer": "toaster",
+    "key": "toaster",
+    "lines": 7,
+    "strokes": [
+      [
+        14,
+        58,
+        13,
+        96,
+        0,
+        189,
+        5,
+        187,
+        210,
+        184,
+        226,
+        54,
+        184,
+        58,
+        18,
+        58
+      ],
+      [
+        224,
+        49,
+        244,
+        12
+      ],
+      [
+        14,
+        55,
+        56,
+        1,
+        142,
+        0,
+        167,
+        4,
+        246,
+        5
+      ],
+      [
+        253,
+        12,
+        255,
+        78,
+        244,
+        161,
+        214,
+        183
+      ],
+      [
+        77,
+        13,
+        76,
+        20,
+        79,
+        21,
+        109,
+        25,
+        183,
+        29,
+        192,
+        28,
+        191,
+        25
+      ],
+      [
+        81,
+        12,
+        145,
+        14,
+        187,
+        19,
+        192,
+        23
+      ],
+      [
+        71,
+        35,
+        71,
+        46,
+        159,
+        47,
+        179,
+        45,
+        180,
+        41,
+        176,
+        39,
+        163,
+        37,
+        74,
+        33
+      ]
+    ],
+    "players": 70,
+    "finished": 66,
+    "got": 54,
+    "gotByLine": [
+      1,
+      0,
+      0,
+      0,
+      4,
+      2,
+      47
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 49,
+    "finished": 26,
+    "climbedAll": 10,
+    "rungs": [
+      {
+        "word": "fuss",
+        "letters": 4,
+        "reached": 49,
+        "solved": 34,
+        "openers": [
+          {
+            "value": "love",
+            "count": 2
+          },
+          {
+            "value": "duel",
+            "count": 1
+          },
+          {
+            "value": "hand",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "guilt",
+        "letters": 5,
+        "reached": 34,
+        "solved": 26,
+        "openers": [
+          {
+            "value": "adieu",
+            "count": 3
+          },
+          {
+            "value": "rates",
+            "count": 2
+          },
+          {
+            "value": "audio",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "tackle",
+        "letters": 6,
+        "reached": 26,
+        "solved": 21,
+        "openers": [
+          {
+            "value": "audios",
+            "count": 2
+          },
+          {
+            "value": "string",
+            "count": 1
+          },
+          {
+            "value": "smoked",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "incline",
+        "letters": 7,
+        "reached": 20,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "planter",
+            "count": 2
+          },
+          {
+            "value": "chiller",
+            "count": 1
+          },
+          {
+            "value": "reality",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "imminent",
+        "letters": 8,
+        "reached": 16,
+        "solved": 12,
+        "openers": [
+          {
+            "value": "homeless",
+            "count": 1
+          },
+          {
+            "value": "declines",
+            "count": 1
+          },
+          {
+            "value": "pleasant",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "pollinate",
+        "letters": 9,
+        "reached": 12,
+        "solved": 12,
+        "openers": [
+          {
+            "value": "desperate",
+            "count": 2
+          },
+          {
+            "value": "brightest",
+            "count": 1
+          },
+          {
+            "value": "institute",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "elementary",
+        "letters": 10,
+        "reached": 12,
+        "solved": 10,
+        "openers": [
+          {
+            "value": "pollinates",
+            "count": 2
+          },
+          {
+            "value": "blacksmith",
+            "count": 1
+          },
+          {
+            "value": "multiverse",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "carriage",
+    "players": 47,
+    "found": 28,
+    "gaveUp": 12,
+    "medianGuesses": 49,
+    "fewestGuesses": 17,
+    "firstGuesses": [
+      {
+        "value": "christmas",
+        "count": 2
+      },
+      {
+        "value": "hotel",
+        "count": 2
+      },
+      {
+        "value": "house",
+        "count": 2
+      },
+      {
+        "value": "cat",
+        "count": 2
+      },
+      {
+        "value": "love",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "horse",
+        "count": 15
+      },
+      {
+        "value": "train",
+        "count": 13
+      },
+      {
+        "value": "rail",
+        "count": 7
+      },
+      {
+        "value": "wagon",
+        "count": 6
+      },
+      {
+        "value": "barn",
+        "count": 6
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "permitted",
+    "hidden": 36,
+    "players": 54,
+    "foundBigWord": 45,
+    "mostFound": [
+      {
+        "word": "permit",
+        "count": 47
+      },
+      {
+        "word": "permitted",
+        "count": 45
+      },
+      {
+        "word": "perm",
+        "count": 44
+      },
+      {
+        "word": "term",
+        "count": 44
+      },
+      {
+        "word": "timed",
+        "count": 41
+      }
+    ],
+    "rarestFound": [
+      "petre",
+      "meri",
+      "reemit",
+      "ript",
+      "eide"
+    ],
+    "differentWordsFound": 167
+  }
+}
