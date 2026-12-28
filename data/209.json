@@ -1,0 +1,708 @@
+{
+  "day": 209,
+  "lastFinished": 209,
+  "guesstimate": [
+    {
+      "id": 344,
+      "question": "How many Peanuts comic strips did Charles Schulz draw?",
+      "unit": "strips",
+      "answer": 17897,
+      "fact": "He drew every one himself over almost 50 years.",
+      "players": 48,
+      "median": 1227,
+      "exact": 0,
+      "close": 0,
+      "closeRule": "within 10%",
+      "guesses": [
+        6,
+        8,
+        82,
+        100,
+        124,
+        128,
+        146,
+        330,
+        400,
+        400,
+        500,
+        500,
+        504,
+        650,
+        905,
+        960,
+        1000,
+        1000,
+        1000,
+        1000,
+        1145,
+        1200,
+        1200,
+        1201,
+        1253,
+        2000,
+        2350,
+        2800,
+        3000,
+        3000,
+        3200,
+        3500,
+        3553,
+        3821,
+        4400,
+        5000,
+        5000,
+        5000,
+        5000,
+        5246,
+        6000,
+        7500,
+        9800,
+        12000,
+        27000,
+        45000,
+        100000,
+        387000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 233,
+      "question": "In 1962, the Mona Lisa was given an insurance valuation of how many dollars?",
+      "unit": "dollars",
+      "answer": 100000000,
+      "fact": "It is still the highest insurance valuation on record for any painting.",
+      "players": 48,
+      "median": 13500000,
+      "exact": 1,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        12,
+        50,
+        96,
+        7867,
+        10000,
+        160000,
+        280942,
+        500000,
+        600000,
+        1000000,
+        1000000,
+        1000000,
+        1500000,
+        1500000,
+        1999999,
+        3000000,
+        3000000,
+        4000000,
+        4000000,
+        5000000,
+        5000000,
+        5000000,
+        8000000,
+        12000000,
+        15000000,
+        20000000,
+        20000000,
+        20000000,
+        20000008,
+        25000000,
+        30000000,
+        50000000,
+        50000000,
+        50000000,
+        80000000,
+        83000000,
+        100000000,
+        100000001,
+        180000000,
+        200000000,
+        250000000,
+        290000000,
+        350000000,
+        400000000,
+        452000000,
+        500000000,
+        500000000,
+        1000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 55,
+      "question": "Roughly how many hairs are on a typical human head?",
+      "unit": "hairs",
+      "answer": 100000,
+      "fact": "Blondes tend to have the most hairs, redheads the fewest.",
+      "players": 46,
+      "median": 162839.5,
+      "exact": 3,
+      "close": 6,
+      "closeRule": "within 10%",
+      "guesses": [
+        500,
+        6000,
+        10000,
+        10000,
+        10000,
+        12000,
+        17500,
+        20000,
+        20000,
+        20000,
+        20280,
+        23500,
+        25000,
+        35000,
+        50000,
+        50000,
+        90000,
+        90000,
+        100000,
+        100000,
+        100000,
+        100001,
+        125679,
+        200000,
+        200000,
+        300000,
+        350000,
+        500000,
+        500000,
+        500000,
+        500000,
+        750000,
+        900000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        2000000,
+        3008000,
+        5000000,
+        10000000,
+        100000000,
+        2000000000,
+        1053600000000,
+        3000000000000,
+        1000000000000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "What's the first thing people notice about someone?",
+    "answers": 4340,
+    "survey": false,
+    "tiles": [
+      {
+        "shown": "eyes",
+        "count": 1552,
+        "pct": 36
+      },
+      {
+        "shown": "face",
+        "count": 760,
+        "pct": 18
+      },
+      {
+        "shown": "hair",
+        "count": 422,
+        "pct": 10
+      },
+      {
+        "shown": "smile",
+        "count": 377,
+        "pct": 9
+      },
+      {
+        "shown": "looks",
+        "count": 309,
+        "pct": 7
+      },
+      {
+        "shown": "height",
+        "count": 205,
+        "pct": 5
+      },
+      {
+        "shown": "Clothes",
+        "count": 140,
+        "pct": 3
+      },
+      {
+        "shown": "teeth",
+        "count": 105,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "selfies",
+      "prompt": "Selfies on vacation?",
+      "a": "Tons of them",
+      "b": "Barely any",
+      "counts": [
+        86,
+        122
+      ],
+      "players": 208
+    },
+    {
+      "id": "matching",
+      "prompt": "Matching couple outfits?",
+      "a": "Cute",
+      "b": "Cringe",
+      "counts": [
+        110,
+        98
+      ],
+      "players": 208
+    },
+    {
+      "id": "unknown",
+      "prompt": "Unknown number calling?",
+      "a": "Answer it",
+      "b": "Let it ring",
+      "counts": [
+        46,
+        162
+      ],
+      "players": 208
+    },
+    {
+      "id": "audiobooks",
+      "prompt": "Audiobooks count as reading?",
+      "a": "Yes",
+      "b": "No",
+      "counts": [
+        79,
+        129
+      ],
+      "players": 208
+    },
+    {
+      "id": "shower",
+      "prompt": "Shower in the…",
+      "a": "Morning",
+      "b": "Evening",
+      "counts": [
+        90,
+        118
+      ],
+      "players": 208
+    },
+    {
+      "id": "avotoast",
+      "prompt": "$14 avocado toast?",
+      "a": "Worth it",
+      "b": "Make it at home",
+      "counts": [
+        23,
+        185
+      ],
+      "players": 208
+    },
+    {
+      "id": "salary",
+      "prompt": "Tell coworkers your salary?",
+      "a": "Yes, be open",
+      "b": "Keep it private",
+      "counts": [
+        62,
+        146
+      ],
+      "players": 208
+    }
+  ],
+  "doodle": {
+    "id": "6524539401928704",
+    "answer": "hockey stick",
+    "key": "hockey stick",
+    "lines": 10,
+    "strokes": [
+      [
+        0,
+        0,
+        10,
+        59,
+        12,
+        98,
+        9,
+        136,
+        15,
+        198,
+        18,
+        203
+      ],
+      [
+        40,
+        3,
+        50,
+        74,
+        54,
+        169,
+        60,
+        185,
+        64,
+        190,
+        83,
+        199,
+        155,
+        208,
+        164,
+        212,
+        167,
+        228,
+        155,
+        241,
+        91,
+        253,
+        64,
+        254,
+        39,
+        249,
+        31,
+        245,
+        25,
+        237,
+        23,
+        230,
+        24,
+        200
+      ],
+      [
+        9,
+        1,
+        5,
+        4,
+        11,
+        5,
+        42,
+        8,
+        45,
+        17
+      ],
+      [
+        31,
+        194,
+        62,
+        197,
+        34,
+        198,
+        27,
+        196,
+        55,
+        196
+      ],
+      [
+        73,
+        217,
+        59,
+        231
+      ],
+      [
+        99,
+        207,
+        66,
+        243,
+        105,
+        217,
+        85,
+        242
+      ],
+      [
+        136,
+        218,
+        119,
+        235
+      ],
+      [
+        149,
+        218,
+        134,
+        239,
+        139,
+        232,
+        155,
+        223,
+        140,
+        239
+      ],
+      [
+        105,
+        207,
+        87,
+        225,
+        71,
+        235,
+        62,
+        235,
+        56,
+        231
+      ],
+      [
+        62,
+        211,
+        49,
+        228,
+        62,
+        203,
+        28,
+        224
+      ]
+    ],
+    "players": 78,
+    "finished": 74,
+    "got": 55,
+    "gotByLine": [
+      2,
+      1,
+      5,
+      6,
+      8,
+      3,
+      3,
+      4,
+      0,
+      23
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 46,
+    "finished": 24,
+    "climbedAll": 11,
+    "rungs": [
+      {
+        "word": "beam",
+        "letters": 4,
+        "reached": 46,
+        "solved": 35,
+        "openers": [
+          {
+            "value": "stop",
+            "count": 4
+          },
+          {
+            "value": "bent",
+            "count": 2
+          },
+          {
+            "value": "road",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "speed",
+        "letters": 5,
+        "reached": 34,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "stare",
+            "count": 3
+          },
+          {
+            "value": "train",
+            "count": 2
+          },
+          {
+            "value": "audio",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "school",
+        "letters": 6,
+        "reached": 30,
+        "solved": 24,
+        "openers": [
+          {
+            "value": "friers",
+            "count": 1
+          },
+          {
+            "value": "stored",
+            "count": 1
+          },
+          {
+            "value": "varied",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "disable",
+        "letters": 7,
+        "reached": 24,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "storage",
+            "count": 2
+          },
+          {
+            "value": "slender",
+            "count": 1
+          },
+          {
+            "value": "fringes",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "harmless",
+        "letters": 8,
+        "reached": 18,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "disables",
+            "count": 1
+          },
+          {
+            "value": "actually",
+            "count": 1
+          },
+          {
+            "value": "enablers",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "hereafter",
+        "letters": 9,
+        "reached": 14,
+        "solved": 13,
+        "openers": [
+          {
+            "value": "brightest",
+            "count": 2
+          },
+          {
+            "value": "streaming",
+            "count": 2
+          },
+          {
+            "value": "daughters",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "antisocial",
+        "letters": 10,
+        "reached": 13,
+        "solved": 11,
+        "openers": [
+          {
+            "value": "government",
+            "count": 1
+          },
+          {
+            "value": "performing",
+            "count": 1
+          },
+          {
+            "value": "chastening",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "wok",
+    "players": 68,
+    "found": 28,
+    "gaveUp": 27,
+    "medianGuesses": 37,
+    "fewestGuesses": 1,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 3
+      },
+      {
+        "value": "carriage",
+        "count": 3
+      },
+      {
+        "value": "pig",
+        "count": 2
+      },
+      {
+        "value": "hot",
+        "count": 2
+      },
+      {
+        "value": "poop",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "pan",
+        "count": 32
+      },
+      {
+        "value": "grill",
+        "count": 22
+      },
+      {
+        "value": "fry",
+        "count": 17
+      },
+      {
+        "value": "skillet",
+        "count": 16
+      },
+      {
+        "value": "griddle",
+        "count": 13
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "converted",
+    "hidden": 45,
+    "players": 62,
+    "foundBigWord": 53,
+    "mostFound": [
+      {
+        "word": "converted",
+        "count": 53
+      },
+      {
+        "word": "cone",
+        "count": 50
+      },
+      {
+        "word": "convert",
+        "count": 49
+      },
+      {
+        "word": "note",
+        "count": 46
+      },
+      {
+        "word": "vote",
+        "count": 45
+      }
+    ],
+    "rarestFound": [
+      "dere",
+      "ront",
+      "dree",
+      "corvee",
+      "erodent"
+    ],
+    "differentWordsFound": 195
+  }
+}
