@@ -486,11 +486,11 @@
             "count": 4
           },
           {
-            "value": "bent",
+            "value": "road",
             "count": 2
           },
           {
-            "value": "road",
+            "value": "fart",
             "count": 2
           }
         ]
@@ -506,11 +506,11 @@
             "count": 3
           },
           {
-            "value": "train",
+            "value": "audio",
             "count": 2
           },
           {
-            "value": "audio",
+            "value": "train",
             "count": 2
           }
         ]
@@ -522,15 +522,15 @@
         "solved": 24,
         "openers": [
           {
-            "value": "friers",
+            "value": "snacks",
             "count": 1
           },
           {
-            "value": "stored",
+            "value": "chaser",
             "count": 1
           },
           {
-            "value": "varied",
+            "value": "plough",
             "count": 1
           }
         ]
@@ -546,11 +546,11 @@
             "count": 2
           },
           {
-            "value": "slender",
+            "value": "pounded",
             "count": 1
           },
           {
-            "value": "fringes",
+            "value": "finding",
             "count": 1
           }
         ]
@@ -562,15 +562,15 @@
         "solved": 15,
         "openers": [
           {
-            "value": "disables",
+            "value": "cheaters",
             "count": 1
           },
           {
-            "value": "actually",
+            "value": "elevator",
             "count": 1
           },
           {
-            "value": "enablers",
+            "value": "manifest",
             "count": 1
           }
         ]
@@ -590,7 +590,7 @@
             "count": 2
           },
           {
-            "value": "daughters",
+            "value": "situation",
             "count": 1
           }
         ]
@@ -602,15 +602,15 @@
         "solved": 11,
         "openers": [
           {
-            "value": "government",
+            "value": "migrations",
             "count": 1
           },
           {
-            "value": "performing",
+            "value": "elementary",
             "count": 1
           },
           {
-            "value": "chastening",
+            "value": "optimistic",
             "count": 1
           }
         ]
@@ -634,15 +634,15 @@
         "count": 3
       },
       {
+        "value": "snow",
+        "count": 2
+      },
+      {
         "value": "pig",
         "count": 2
       },
       {
-        "value": "hot",
-        "count": 2
-      },
-      {
-        "value": "poop",
+        "value": "dog",
         "count": 2
       }
     ],
@@ -692,16 +692,16 @@
         "count": 46
       },
       {
-        "word": "vote",
+        "word": "dent",
         "count": 45
       }
     ],
     "rarestFound": [
+      "ronde",
       "dere",
-      "ront",
+      "terne",
       "dree",
-      "corvee",
-      "erodent"
+      "deev"
     ],
     "differentWordsFound": 195
   }
