@@ -444,11 +444,11 @@
             "count": 3
           },
           {
-            "value": "turn",
+            "value": "oats",
             "count": 2
           },
           {
-            "value": "oats",
+            "value": "game",
             "count": 2
           }
         ]
@@ -468,7 +468,7 @@
             "count": 4
           },
           {
-            "value": "turns",
+            "value": "stare",
             "count": 2
           }
         ]
@@ -488,7 +488,7 @@
             "count": 2
           },
           {
-            "value": "prayer",
+            "value": "player",
             "count": 1
           }
         ]
@@ -504,11 +504,11 @@
             "count": 2
           },
           {
-            "value": "scholar",
+            "value": "trading",
             "count": 1
           },
           {
-            "value": "gardens",
+            "value": "breaker",
             "count": 1
           }
         ]
@@ -524,11 +524,11 @@
             "count": 2
           },
           {
-            "value": "strangle",
+            "value": "idealist",
             "count": 1
           },
           {
-            "value": "chickory",
+            "value": "mangrove",
             "count": 1
           }
         ]
@@ -540,15 +540,15 @@
         "solved": 17,
         "openers": [
           {
-            "value": "countless",
+            "value": "frictions",
             "count": 1
           },
           {
-            "value": "wonderful",
+            "value": "adventure",
             "count": 1
           },
           {
-            "value": "librarian",
+            "value": "mangroves",
             "count": 1
           }
         ]
@@ -564,11 +564,11 @@
             "count": 3
           },
           {
-            "value": "adventures",
+            "value": "isolations",
             "count": 1
           },
           {
-            "value": "xylophones",
+            "value": "antiseptic",
             "count": 1
           }
         ]
@@ -596,11 +596,11 @@
         "count": 3
       },
       {
-        "value": "cold",
+        "value": "banana",
         "count": 2
       },
       {
-        "value": "food",
+        "value": "vacation",
         "count": 2
       }
     ],
@@ -622,7 +622,7 @@
         "count": 4
       },
       {
-        "value": "homey",
+        "value": "spacious",
         "count": 2
       }
     ]
@@ -642,11 +642,11 @@
         "count": 51
       },
       {
-        "word": "routine",
+        "word": "routinely",
         "count": 49
       },
       {
-        "word": "routinely",
+        "word": "routine",
         "count": 49
       },
       {
@@ -655,11 +655,11 @@
       }
     ],
     "rarestFound": [
-      "tourie",
-      "nurl",
-      "tenour",
-      "olein",
-      "oilery"
+      "irone",
+      "outre",
+      "tunier",
+      "elint",
+      "eyot"
     ],
     "differentWordsFound": 214
   }
