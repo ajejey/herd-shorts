@@ -1,0 +1,666 @@
+{
+  "day": 210,
+  "lastFinished": 210,
+  "guesstimate": [
+    {
+      "id": 236,
+      "question": "Roughly how many people lived on Earth in the year 1800?",
+      "unit": "people",
+      "answer": 1000000000,
+      "fact": "It took until about 1927 to reach 2 billion.",
+      "players": 58,
+      "median": 940000000,
+      "exact": 5,
+      "close": 8,
+      "closeRule": "within 10%",
+      "guesses": [
+        20000,
+        52400,
+        75000,
+        750000,
+        999999,
+        1000000,
+        1000000,
+        1200000,
+        1250000,
+        2000000,
+        3000000,
+        4000000,
+        7500000,
+        8000000,
+        15000000,
+        19000000,
+        43000000,
+        50000000,
+        60000000,
+        70000000,
+        100000000,
+        100000000,
+        200000000,
+        500000000,
+        500000000,
+        600000000,
+        800000000,
+        800000000,
+        900000000,
+        980000000,
+        999999999,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1000000000,
+        1400000000,
+        1500000000,
+        1700000000,
+        2000000000,
+        2000000000,
+        2000000000,
+        2500000000,
+        3000000000,
+        3000000000,
+        3000000000,
+        3051007090,
+        3300000000,
+        3674432791,
+        4000000000,
+        4500000000,
+        4800000000,
+        5000000000,
+        5000000000,
+        5600000000,
+        7000000000,
+        26000000000,
+        100000000000080
+      ],
+      "sampled": false
+    },
+    {
+      "id": 111,
+      "question": "Roughly how many beetle species have scientists described?",
+      "unit": "species",
+      "answer": 400000,
+      "fact": "That is roughly one in every four known animal species.",
+      "players": 56,
+      "median": 9000,
+      "exact": 1,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        36,
+        38,
+        50,
+        52,
+        54,
+        56,
+        62,
+        100,
+        180,
+        195,
+        200,
+        200,
+        250,
+        350,
+        375,
+        432,
+        500,
+        500,
+        525,
+        600,
+        1000,
+        1267,
+        2041,
+        2500,
+        2500,
+        2600,
+        2700,
+        8000,
+        10000,
+        12500,
+        13000,
+        15000,
+        18245,
+        20000,
+        20000,
+        22000,
+        25000,
+        50000,
+        59000,
+        80000,
+        100000,
+        100000,
+        100000,
+        100000,
+        111000,
+        200000,
+        400000,
+        1000000,
+        1000000,
+        1200000,
+        1250000,
+        1400000,
+        5800000,
+        9876549,
+        20000000,
+        300000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 237,
+      "question": "Roughly how many life-size terracotta warriors were buried with China's first emperor?",
+      "unit": "warriors",
+      "answer": 8000,
+      "fact": "Each one was given its own face.",
+      "players": 54,
+      "median": 4100,
+      "exact": 2,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        12,
+        15,
+        50,
+        55,
+        100,
+        110,
+        122,
+        200,
+        300,
+        400,
+        450,
+        500,
+        552,
+        625,
+        650,
+        900,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1104,
+        1500,
+        2100,
+        3000,
+        3000,
+        3200,
+        5000,
+        5000,
+        5000,
+        6000,
+        6008,
+        6043,
+        8000,
+        8000,
+        10000,
+        10000,
+        10000,
+        12000,
+        15268,
+        20000,
+        20000,
+        50000,
+        50000,
+        100000,
+        100000,
+        100000,
+        167000,
+        300000,
+        400000,
+        454565,
+        458882,
+        25000000,
+        1000000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people return after the holidays.",
+    "answers": 509,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Gifts",
+        "count": 159,
+        "pct": 31
+      },
+      {
+        "shown": "Clothes",
+        "count": 147,
+        "pct": 29
+      },
+      {
+        "shown": "CAR",
+        "count": 15,
+        "pct": 3
+      },
+      {
+        "shown": "tree",
+        "count": 14,
+        "pct": 3
+      },
+      {
+        "shown": "books",
+        "count": 11,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "snacks",
+      "prompt": "Road trip snacks?",
+      "a": "Gas station surprise",
+      "b": "Packed from home",
+      "counts": [
+        121,
+        119
+      ],
+      "players": 240
+    },
+    {
+      "id": "heat",
+      "prompt": "Spice level?",
+      "a": "Bring the heat",
+      "b": "Mild, please",
+      "counts": [
+        115,
+        125
+      ],
+      "players": 240
+    },
+    {
+      "id": "lend",
+      "prompt": "Lend money to friends?",
+      "a": "Sure, happy to",
+      "b": "Never",
+      "counts": [
+        140,
+        100
+      ],
+      "players": 240
+    },
+    {
+      "id": "bookfirst",
+      "prompt": "Book or movie first?",
+      "a": "Read it first",
+      "b": "Movie is fine",
+      "counts": [
+        123,
+        117
+      ],
+      "players": 240
+    },
+    {
+      "id": "bed",
+      "prompt": "Make your bed?",
+      "a": "Every day",
+      "b": "What for?",
+      "counts": [
+        111,
+        129
+      ],
+      "players": 240
+    },
+    {
+      "id": "crew",
+      "prompt": "Your friend group?",
+      "a": "A big crew",
+      "b": "Two or three close",
+      "counts": [
+        52,
+        188
+      ],
+      "players": 240
+    },
+    {
+      "id": "phone",
+      "prompt": "iPhone or Android?",
+      "a": "iPhone",
+      "b": "Android",
+      "counts": [
+        149,
+        91
+      ],
+      "players": 240
+    }
+  ],
+  "doodle": {
+    "id": "5409262710816768",
+    "answer": "umbrella",
+    "key": "umbrella",
+    "lines": 5,
+    "strokes": [
+      [
+        1,
+        120,
+        1,
+        90,
+        16,
+        54,
+        47,
+        29,
+        85,
+        13,
+        137,
+        11,
+        169,
+        23,
+        187,
+        40,
+        205,
+        96,
+        110,
+        101,
+        11,
+        116
+      ],
+      [
+        108,
+        13,
+        97,
+        14,
+        95,
+        30,
+        97,
+        35,
+        111,
+        36,
+        125,
+        26,
+        131,
+        11,
+        130,
+        2,
+        109,
+        1,
+        100,
+        7,
+        97,
+        15
+      ],
+      [
+        71,
+        101,
+        90,
+        174,
+        103,
+        255,
+        105,
+        245,
+        116,
+        230,
+        119,
+        155,
+        110,
+        124,
+        92,
+        103
+      ],
+      [
+        67,
+        30,
+        60,
+        37,
+        48,
+        60,
+        35,
+        102
+      ],
+      [
+        95,
+        49,
+        123,
+        91
+      ]
+    ],
+    "players": 87,
+    "finished": 83,
+    "got": 73,
+    "gotByLine": [
+      13,
+      4,
+      35,
+      12,
+      9
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 73,
+    "finished": 31,
+    "climbedAll": 15,
+    "rungs": [
+      {
+        "word": "skip",
+        "letters": 4,
+        "reached": 73,
+        "solved": 57,
+        "openers": [
+          {
+            "value": "star",
+            "count": 3
+          },
+          {
+            "value": "turn",
+            "count": 2
+          },
+          {
+            "value": "oats",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "check",
+        "letters": 5,
+        "reached": 54,
+        "solved": 42,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "adieu",
+            "count": 4
+          },
+          {
+            "value": "turns",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "estate",
+        "letters": 6,
+        "reached": 39,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "pearls",
+            "count": 2
+          },
+          {
+            "value": "audios",
+            "count": 2
+          },
+          {
+            "value": "prayer",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "version",
+        "letters": 7,
+        "reached": 32,
+        "solved": 26,
+        "openers": [
+          {
+            "value": "isolate",
+            "count": 2
+          },
+          {
+            "value": "scholar",
+            "count": 1
+          },
+          {
+            "value": "gardens",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "invasion",
+        "letters": 8,
+        "reached": 25,
+        "solved": 22,
+        "openers": [
+          {
+            "value": "isolated",
+            "count": 2
+          },
+          {
+            "value": "strangle",
+            "count": 1
+          },
+          {
+            "value": "chickory",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "vitriolic",
+        "letters": 9,
+        "reached": 22,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "countless",
+            "count": 1
+          },
+          {
+            "value": "wonderful",
+            "count": 1
+          },
+          {
+            "value": "librarian",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "contextual",
+        "letters": 10,
+        "reached": 16,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "elementary",
+            "count": 3
+          },
+          {
+            "value": "adventures",
+            "count": 1
+          },
+          {
+            "value": "xylophones",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "cozy",
+    "players": 66,
+    "found": 25,
+    "gaveUp": 21,
+    "medianGuesses": 27,
+    "fewestGuesses": 3,
+    "firstGuesses": [
+      {
+        "value": "house",
+        "count": 5
+      },
+      {
+        "value": "water",
+        "count": 4
+      },
+      {
+        "value": "dog",
+        "count": 3
+      },
+      {
+        "value": "cold",
+        "count": 2
+      },
+      {
+        "value": "food",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "warm",
+        "count": 19
+      },
+      {
+        "value": "comfortable",
+        "count": 10
+      },
+      {
+        "value": "cosy",
+        "count": 4
+      },
+      {
+        "value": "comfy",
+        "count": 4
+      },
+      {
+        "value": "homey",
+        "count": 2
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "routinely",
+    "hidden": 41,
+    "players": 68,
+    "foundBigWord": 49,
+    "mostFound": [
+      {
+        "word": "route",
+        "count": 61
+      },
+      {
+        "word": "line",
+        "count": 51
+      },
+      {
+        "word": "routine",
+        "count": 49
+      },
+      {
+        "word": "routinely",
+        "count": 49
+      },
+      {
+        "word": "tour",
+        "count": 49
+      }
+    ],
+    "rarestFound": [
+      "tourie",
+      "nurl",
+      "tenour",
+      "olein",
+      "oilery"
+    ],
+    "differentWordsFound": 214
+  }
+}
