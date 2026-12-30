@@ -1,0 +1,729 @@
+{
+  "day": 211,
+  "lastFinished": 211,
+  "guesstimate": [
+    {
+      "id": 13,
+      "question": "Roughly how many stone blocks were used to build the Great Pyramid of Giza?",
+      "unit": "blocks",
+      "answer": 2300000,
+      "fact": "It was built for the pharaoh Khufu around 4,500 years ago.",
+      "players": 70,
+      "median": 175000,
+      "exact": 2,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        50,
+        752,
+        1000,
+        1000,
+        1456,
+        1800,
+        2000,
+        2500,
+        3942,
+        4000,
+        4000,
+        5000,
+        8421,
+        10533,
+        12000,
+        14000,
+        14689,
+        18000,
+        18000,
+        20000,
+        20000,
+        20000,
+        20000,
+        22000,
+        23580,
+        30000,
+        30000,
+        35000,
+        50000,
+        64000,
+        65000,
+        90000,
+        120000,
+        150000,
+        200000,
+        250000,
+        260000,
+        300000,
+        420000,
+        500000,
+        600000,
+        600000,
+        650000,
+        799000,
+        800000,
+        1000000,
+        1000000,
+        1200000,
+        1400000,
+        1500000,
+        2000000,
+        2300000,
+        2300000,
+        2366666,
+        3000000,
+        3200000,
+        4000000,
+        4500000,
+        5000000,
+        5250000,
+        7800000,
+        9993547,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        3000000000,
+        10000000000,
+        10000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 163,
+      "question": "Roughly how deep is the Mariana Trench at its deepest point, in feet?",
+      "unit": "feet",
+      "answer": 36000,
+      "fact": "Mount Everest could sink into it with over a mile of water to spare.",
+      "players": 69,
+      "median": 33000,
+      "exact": 1,
+      "close": 8,
+      "closeRule": "within 10%",
+      "guesses": [
+        36,
+        45,
+        380,
+        400,
+        600,
+        1235,
+        2530,
+        3000,
+        3200,
+        5280,
+        6000,
+        6000,
+        8000,
+        9000,
+        10000,
+        10000,
+        10293,
+        11280,
+        12000,
+        12000,
+        15000,
+        15000,
+        16000,
+        20000,
+        20000,
+        21000,
+        21000,
+        26000,
+        26000,
+        26276,
+        27000,
+        29000,
+        30000,
+        30000,
+        33000,
+        35000,
+        35000,
+        35000,
+        35000,
+        35876,
+        36000,
+        38000,
+        40000,
+        50000,
+        50000,
+        50235,
+        56000,
+        85000,
+        90000,
+        90000,
+        96000,
+        100000,
+        100000,
+        124500,
+        150000,
+        185000,
+        200000,
+        200000,
+        200000,
+        300000,
+        300000,
+        500000,
+        555555,
+        600000,
+        800000,
+        1400000,
+        5000000,
+        5000000,
+        10000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 121,
+      "question": "To the nearest minute, how many minutes does sunlight take to reach Earth?",
+      "unit": "minutes",
+      "answer": 8,
+      "fact": "So you always see the Sun as it was a few minutes ago.",
+      "players": 68,
+      "median": 8,
+      "exact": 25,
+      "close": 26,
+      "closeRule": "within 10%",
+      "guesses": [
+        0.9,
+        1,
+        1,
+        3,
+        3,
+        3.16,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7.6,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        10,
+        10,
+        12,
+        12,
+        14,
+        15,
+        26,
+        32,
+        60,
+        65,
+        87,
+        96,
+        800,
+        1000,
+        1000,
+        1025,
+        1111,
+        10000,
+        10080,
+        25000,
+        30000,
+        60000,
+        525600,
+        1362768,
+        10000000,
+        100000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name a leftover from Christmas dinner.",
+    "answers": 518,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "turkey",
+        "count": 193,
+        "pct": 37
+      },
+      {
+        "shown": "ham",
+        "count": 124,
+        "pct": 24
+      },
+      {
+        "shown": "potatoes",
+        "count": 23,
+        "pct": 4
+      },
+      {
+        "shown": "Mashed potatoes",
+        "count": 20,
+        "pct": 4
+      },
+      {
+        "shown": "stuffing",
+        "count": 15,
+        "pct": 3
+      },
+      {
+        "shown": "chicken",
+        "count": 14,
+        "pct": 3
+      },
+      {
+        "shown": "Pie",
+        "count": 12,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "thumbsup",
+      "prompt": "A thumbs-up emoji reply?",
+      "a": "Friendly",
+      "b": "Passive-aggressive",
+      "counts": [
+        185,
+        107
+      ],
+      "players": 292
+    },
+    {
+      "id": "airport",
+      "prompt": "Get to the airport…",
+      "a": "Three hours early",
+      "b": "Just in time",
+      "counts": [
+        227,
+        65
+      ],
+      "players": 292
+    },
+    {
+      "id": "splitbill",
+      "prompt": "Splitting the bill?",
+      "a": "Split it evenly",
+      "b": "Pay for what you had",
+      "counts": [
+        91,
+        201
+      ],
+      "players": 292
+    },
+    {
+      "id": "frontrow",
+      "prompt": "At a concert?",
+      "a": "Front row",
+      "b": "Near the exit",
+      "counts": [
+        176,
+        116
+      ],
+      "players": 292
+    },
+    {
+      "id": "reunion",
+      "prompt": "School reunion?",
+      "a": "Wouldn’t miss it",
+      "b": "Hard pass",
+      "counts": [
+        127,
+        165
+      ],
+      "players": 292
+    },
+    {
+      "id": "coffee",
+      "prompt": "Your coffee order?",
+      "a": "Black, simple",
+      "b": "Sweet and fancy",
+      "counts": [
+        104,
+        188
+      ],
+      "players": 292
+    },
+    {
+      "id": "fan",
+      "prompt": "Sleep with a fan on?",
+      "a": "Can’t sleep without it",
+      "b": "Total silence",
+      "counts": [
+        163,
+        129
+      ],
+      "players": 292
+    }
+  ],
+  "doodle": {
+    "id": "5530963578716160",
+    "answer": "shark",
+    "key": "shark",
+    "lines": 5,
+    "strokes": [
+      [
+        9,
+        42,
+        21,
+        55,
+        24,
+        75,
+        3,
+        110,
+        2,
+        117,
+        34,
+        99,
+        46,
+        84,
+        47,
+        73,
+        43,
+        64,
+        21,
+        44
+      ],
+      [
+        46,
+        70,
+        63,
+        61,
+        120,
+        42,
+        181,
+        28,
+        200,
+        28,
+        230,
+        36,
+        246,
+        47,
+        255,
+        61,
+        255,
+        69,
+        251,
+        74,
+        235,
+        84,
+        160,
+        97,
+        85,
+        101,
+        50,
+        92
+      ],
+      [
+        131,
+        43,
+        127,
+        30,
+        129,
+        0,
+        169,
+        31
+      ],
+      [
+        250,
+        67,
+        244,
+        67,
+        218,
+        55,
+        200,
+        55,
+        195,
+        59,
+        195,
+        65,
+        206,
+        82,
+        216,
+        89
+      ],
+      [
+        202,
+        60,
+        206,
+        70,
+        217,
+        59,
+        222,
+        73,
+        235,
+        63,
+        241,
+        72,
+        249,
+        70
+      ]
+    ],
+    "players": 85,
+    "finished": 84,
+    "got": 82,
+    "gotByLine": [
+      0,
+      36,
+      35,
+      5,
+      6
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 67,
+    "finished": 36,
+    "climbedAll": 16,
+    "rungs": [
+      {
+        "word": "each",
+        "letters": 4,
+        "reached": 67,
+        "solved": 52,
+        "openers": [
+          {
+            "value": "home",
+            "count": 3
+          },
+          {
+            "value": "star",
+            "count": 3
+          },
+          {
+            "value": "spot",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "word": "match",
+        "letters": 5,
+        "reached": 47,
+        "solved": 41,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "adieu",
+            "count": 3
+          },
+          {
+            "value": "point",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "evolve",
+        "letters": 6,
+        "reached": 39,
+        "solved": 27,
+        "openers": [
+          {
+            "value": "gamers",
+            "count": 2
+          },
+          {
+            "value": "strong",
+            "count": 1
+          },
+          {
+            "value": "repaid",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "weekday",
+        "letters": 7,
+        "reached": 26,
+        "solved": 19,
+        "openers": [
+          {
+            "value": "echidna",
+            "count": 1
+          },
+          {
+            "value": "plunder",
+            "count": 1
+          },
+          {
+            "value": "pleases",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "salesman",
+        "letters": 8,
+        "reached": 18,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "splendor",
+            "count": 1
+          },
+          {
+            "value": "champion",
+            "count": 1
+          },
+          {
+            "value": "halfling",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "disrepute",
+        "letters": 9,
+        "reached": 17,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "brightest",
+            "count": 1
+          },
+          {
+            "value": "elephants",
+            "count": 1
+          },
+          {
+            "value": "serotonin",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "abhorrence",
+        "letters": 10,
+        "reached": 16,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "centurions",
+            "count": 1
+          },
+          {
+            "value": "ornamental",
+            "count": 1
+          },
+          {
+            "value": "measurably",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "amber",
+    "players": 83,
+    "found": 11,
+    "gaveUp": 51,
+    "medianGuesses": 58,
+    "fewestGuesses": 11,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 4
+      },
+      {
+        "value": "house",
+        "count": 4
+      },
+      {
+        "value": "ocean",
+        "count": 3
+      },
+      {
+        "value": "animal",
+        "count": 3
+      },
+      {
+        "value": "cozy",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "blue",
+        "count": 19
+      },
+      {
+        "value": "ruby",
+        "count": 15
+      },
+      {
+        "value": "glass",
+        "count": 14
+      },
+      {
+        "value": "crystal",
+        "count": 7
+      },
+      {
+        "value": "jade",
+        "count": 6
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "educating",
+    "hidden": 40,
+    "players": 69,
+    "foundBigWord": 54,
+    "mostFound": [
+      {
+        "word": "educating",
+        "count": 54
+      },
+      {
+        "word": "gate",
+        "count": 50
+      },
+      {
+        "word": "ding",
+        "count": 44
+      },
+      {
+        "word": "date",
+        "count": 44
+      },
+      {
+        "word": "dating",
+        "count": 42
+      }
+    ],
+    "rarestFound": [
+      "incudate",
+      "tian",
+      "unci",
+      "nudie",
+      "tenia"
+    ],
+    "differentWordsFound": 196
+  }
+}
