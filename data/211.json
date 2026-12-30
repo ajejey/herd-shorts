@@ -507,7 +507,7 @@
             "count": 3
           },
           {
-            "value": "star",
+            "value": "rate",
             "count": 3
           },
           {
@@ -547,11 +547,11 @@
             "count": 2
           },
           {
-            "value": "strong",
+            "value": "eating",
             "count": 1
           },
           {
-            "value": "repaid",
+            "value": "closed",
             "count": 1
           }
         ]
@@ -563,15 +563,15 @@
         "solved": 19,
         "openers": [
           {
-            "value": "echidna",
+            "value": "roasted",
             "count": 1
           },
           {
-            "value": "plunder",
+            "value": "manages",
             "count": 1
           },
           {
-            "value": "pleases",
+            "value": "lampion",
             "count": 1
           }
         ]
@@ -583,15 +583,15 @@
         "solved": 17,
         "openers": [
           {
-            "value": "splendor",
+            "value": "arraigns",
             "count": 1
           },
           {
-            "value": "champion",
+            "value": "gemstone",
             "count": 1
           },
           {
-            "value": "halfling",
+            "value": "breakout",
             "count": 1
           }
         ]
@@ -603,15 +603,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "brightest",
+            "value": "aristotle",
             "count": 1
           },
           {
-            "value": "elephants",
+            "value": "favorites",
             "count": 1
           },
           {
-            "value": "serotonin",
+            "value": "perfected",
             "count": 1
           }
         ]
@@ -623,15 +623,15 @@
         "solved": 16,
         "openers": [
           {
-            "value": "centurions",
+            "value": "disappoint",
             "count": 1
           },
           {
-            "value": "ornamental",
+            "value": "managerial",
             "count": 1
           },
           {
-            "value": "measurably",
+            "value": "connection",
             "count": 1
           }
         ]
@@ -655,15 +655,15 @@
         "count": 4
       },
       {
-        "value": "ocean",
-        "count": 3
-      },
-      {
         "value": "animal",
         "count": 3
       },
       {
-        "value": "cozy",
+        "value": "ocean",
+        "count": 3
+      },
+      {
+        "value": "love",
         "count": 2
       }
     ],
@@ -705,24 +705,24 @@
         "count": 50
       },
       {
-        "word": "ding",
-        "count": 44
-      },
-      {
         "word": "date",
         "count": 44
       },
       {
-        "word": "dating",
+        "word": "ding",
+        "count": 44
+      },
+      {
+        "word": "cane",
         "count": 42
       }
     ],
     "rarestFound": [
-      "incudate",
-      "tian",
-      "unci",
+      "guid",
+      "incaged",
       "nudie",
-      "tenia"
+      "tagine",
+      "degu"
     ],
     "differentWordsFound": 196
   }
