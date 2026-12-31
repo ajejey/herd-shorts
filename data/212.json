@@ -1,0 +1,771 @@
+{
+  "day": 212,
+  "lastFinished": 212,
+  "guesstimate": [
+    {
+      "id": 232,
+      "question": "Roughly how many years ago did the first dinosaurs appear?",
+      "unit": "years",
+      "answer": 230000000,
+      "fact": "Dinosaurs went on to dominate for over 160 million years.",
+      "players": 70,
+      "median": 110000000,
+      "exact": 2,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        5.5,
+        250,
+        1000,
+        2000,
+        5000,
+        10000,
+        10000,
+        50000,
+        100000,
+        100000,
+        200000,
+        500000,
+        1000000,
+        1200000,
+        2000000,
+        2000000,
+        2345678,
+        2500000,
+        5000000,
+        10000000,
+        13000000,
+        15000000,
+        23000000,
+        30000000,
+        40000000,
+        50000000,
+        50000000,
+        66000000,
+        66000000,
+        67676767,
+        70000000,
+        100000000,
+        100000000,
+        100000000,
+        120000000,
+        160000000,
+        200000000,
+        200000000,
+        200000000,
+        200000000,
+        216000000,
+        230000000,
+        230000000,
+        256000000,
+        300000000,
+        300000000,
+        300000000,
+        300000000,
+        300000000,
+        360000000,
+        360000000,
+        400000000,
+        400000000,
+        400000000,
+        500000000,
+        750000000,
+        750000000,
+        1000000000,
+        2000000000,
+        4000000000,
+        16000000000,
+        68000000000,
+        80000000000,
+        99999999997,
+        100000000000,
+        100000000000,
+        500000000088,
+        980000000000,
+        10000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 94,
+      "question": "Per a 2022 estimate, roughly how many ants are there for every person on Earth?",
+      "unit": "ants",
+      "answer": 2500000,
+      "fact": "All the world's ants together outweigh all wild birds and mammals combined.",
+      "players": 67,
+      "median": 16000,
+      "exact": 1,
+      "close": 1,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        5,
+        6,
+        10,
+        12,
+        14,
+        16,
+        25,
+        50,
+        100,
+        100,
+        150,
+        150,
+        152,
+        200,
+        200,
+        500,
+        500,
+        1000,
+        1000,
+        1234,
+        1270,
+        2022,
+        4587,
+        6100,
+        9000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        12501,
+        15000,
+        16000,
+        20000,
+        20000,
+        50000,
+        100000,
+        100000,
+        100000,
+        100000,
+        222000,
+        250000,
+        300000,
+        300000,
+        500000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1700000,
+        2000000,
+        2500000,
+        4000000,
+        10000000,
+        10000000,
+        10000000,
+        20000000,
+        100000000,
+        100000000,
+        1000000000,
+        100000000000,
+        58000000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 190,
+      "question": "Per the USGS, roughly how many cubic miles of water are on Earth?",
+      "unit": "cubic miles",
+      "answer": 332500000,
+      "fact": "Gathered into one ball, it would be only about 860 miles across.",
+      "players": 66,
+      "median": 50000000,
+      "exact": 1,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        39450,
+        45000,
+        90000,
+        100000,
+        100000,
+        150000,
+        220000,
+        356000,
+        400000,
+        425611,
+        475000,
+        789000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1500000,
+        3300000,
+        5000000,
+        5000000,
+        6000000,
+        6000000,
+        7250000,
+        10000000,
+        12000000,
+        15000000,
+        28000000,
+        30000000,
+        30000000,
+        49000000,
+        50000000,
+        50000000,
+        75000000,
+        100000000,
+        110000000,
+        140000000,
+        200000000,
+        240000000,
+        250000000,
+        300000000,
+        332500000,
+        400000000,
+        500000000,
+        650000000,
+        700000000,
+        786556556,
+        950000000,
+        1000000000,
+        1000000000,
+        1200000000,
+        3000000000,
+        3400000000,
+        3456789953,
+        3500000000,
+        5678900987,
+        10000000000,
+        22222222222,
+        35000000000,
+        42000000000,
+        50000000000,
+        60000000000,
+        99000000000,
+        1700000000000,
+        100000000000000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people do on the day after Christmas.",
+    "answers": 540,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Sleep",
+        "count": 159,
+        "pct": 29
+      },
+      {
+        "shown": "shop",
+        "count": 49,
+        "pct": 9
+      },
+      {
+        "shown": "relax",
+        "count": 48,
+        "pct": 9
+      },
+      {
+        "shown": "eat leftovers",
+        "count": 41,
+        "pct": 8
+      },
+      {
+        "shown": "clean",
+        "count": 40,
+        "pct": 7
+      },
+      {
+        "shown": "Return gifts",
+        "count": 33,
+        "pct": 6
+      },
+      {
+        "shown": "eat",
+        "count": 31,
+        "pct": 6
+      },
+      {
+        "shown": "Open presents",
+        "count": 15,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "coldpizza",
+      "prompt": "Cold pizza for breakfast?",
+      "a": "Yes, perfect",
+      "b": "Heat it or skip it",
+      "counts": [
+        110,
+        145
+      ],
+      "players": 255
+    },
+    {
+      "id": "fourday",
+      "prompt": "4-day week for 10% less pay?",
+      "a": "Take it",
+      "b": "Keep 5 days",
+      "counts": [
+        130,
+        125
+      ],
+      "players": 255
+    },
+    {
+      "id": "voicemail",
+      "prompt": "Leave a voicemail?",
+      "a": "Yes",
+      "b": "Never, just text",
+      "counts": [
+        82,
+        173
+      ],
+      "players": 255
+    },
+    {
+      "id": "sports",
+      "prompt": "Big sports games?",
+      "a": "Watch every one",
+      "b": "Only the final",
+      "counts": [
+        76,
+        179
+      ],
+      "players": 255
+    },
+    {
+      "id": "season",
+      "prompt": "Best season?",
+      "a": "Summer",
+      "b": "Fall",
+      "counts": [
+        116,
+        139
+      ],
+      "players": 255
+    },
+    {
+      "id": "board",
+      "prompt": "Boarding the plane?",
+      "a": "Line up early",
+      "b": "Board last",
+      "counts": [
+        170,
+        85
+      ],
+      "players": 255
+    },
+    {
+      "id": "camroll",
+      "prompt": "Your camera roll?",
+      "a": "Thousands of photos",
+      "b": "I delete as I go",
+      "counts": [
+        185,
+        70
+      ],
+      "players": 255
+    }
+  ],
+  "doodle": {
+    "id": "6079591254851584",
+    "answer": "violin",
+    "key": "violin",
+    "lines": 10,
+    "strokes": [
+      [
+        192,
+        50,
+        191,
+        58,
+        177,
+        77,
+        151,
+        109,
+        136,
+        121
+      ],
+      [
+        161,
+        42,
+        148,
+        57,
+        124,
+        73,
+        98,
+        99
+      ],
+      [
+        161,
+        47,
+        136,
+        23,
+        173,
+        2,
+        182,
+        0,
+        187,
+        3,
+        195,
+        20,
+        216,
+        47,
+        223,
+        60,
+        222,
+        64,
+        194,
+        80,
+        189,
+        67
+      ],
+      [
+        136,
+        124,
+        141,
+        201,
+        136,
+        219,
+        125,
+        235,
+        98,
+        251,
+        72,
+        255,
+        44,
+        254,
+        19,
+        238,
+        2,
+        201,
+        0,
+        169,
+        2,
+        160,
+        14,
+        137,
+        24,
+        127,
+        94,
+        87
+      ],
+      [
+        113,
+        131,
+        106,
+        148,
+        76,
+        199,
+        61,
+        215
+      ],
+      [
+        94,
+        106,
+        77,
+        143,
+        48,
+        182,
+        31,
+        198
+      ],
+      [
+        56,
+        96,
+        35,
+        133,
+        14,
+        202
+      ],
+      [
+        169,
+        52,
+        160,
+        65,
+        112,
+        114,
+        60,
+        177
+      ],
+      [
+        148,
+        53,
+        94,
+        103,
+        49,
+        172
+      ],
+      [
+        155,
+        92,
+        132,
+        111,
+        91,
+        172,
+        67,
+        201
+      ]
+    ],
+    "players": 87,
+    "finished": 75,
+    "got": 61,
+    "gotByLine": [
+      0,
+      2,
+      1,
+      2,
+      9,
+      5,
+      3,
+      3,
+      2,
+      34
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 55,
+    "finished": 31,
+    "climbedAll": 14,
+    "rungs": [
+      {
+        "word": "desk",
+        "letters": 4,
+        "reached": 55,
+        "solved": 46,
+        "openers": [
+          {
+            "value": "love",
+            "count": 2
+          },
+          {
+            "value": "eats",
+            "count": 1
+          },
+          {
+            "value": "boat",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "fraud",
+        "letters": 5,
+        "reached": 42,
+        "solved": 33,
+        "openers": [
+          {
+            "value": "audio",
+            "count": 4
+          },
+          {
+            "value": "house",
+            "count": 3
+          },
+          {
+            "value": "ocean",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "vector",
+        "letters": 6,
+        "reached": 32,
+        "solved": 26,
+        "openers": [
+          {
+            "value": "reacts",
+            "count": 1
+          },
+          {
+            "value": "pearls",
+            "count": 1
+          },
+          {
+            "value": "pointy",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "verbose",
+        "letters": 7,
+        "reached": 25,
+        "solved": 20,
+        "openers": [
+          {
+            "value": "victory",
+            "count": 2
+          },
+          {
+            "value": "reactor",
+            "count": 1
+          },
+          {
+            "value": "giraffe",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "pedantic",
+        "letters": 8,
+        "reached": 20,
+        "solved": 17,
+        "openers": [
+          {
+            "value": "elephant",
+            "count": 2
+          },
+          {
+            "value": "heartens",
+            "count": 1
+          },
+          {
+            "value": "lodgings",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "perpetual",
+        "letters": 9,
+        "reached": 17,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "elephants",
+            "count": 2
+          },
+          {
+            "value": "platonics",
+            "count": 1
+          },
+          {
+            "value": "available",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "impossibly",
+        "letters": 10,
+        "reached": 15,
+        "solved": 14,
+        "openers": [
+          {
+            "value": "ridgelines",
+            "count": 1
+          },
+          {
+            "value": "managerial",
+            "count": 1
+          },
+          {
+            "value": "chocolates",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "porridge",
+    "players": 56,
+    "found": 25,
+    "gaveUp": 21,
+    "medianGuesses": 34,
+    "fewestGuesses": 11,
+    "firstGuesses": [
+      {
+        "value": "food",
+        "count": 4
+      },
+      {
+        "value": "animal",
+        "count": 3
+      },
+      {
+        "value": "pizza",
+        "count": 2
+      },
+      {
+        "value": "sport",
+        "count": 2
+      },
+      {
+        "value": "yellow",
+        "count": 1
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "cereal",
+        "count": 16
+      },
+      {
+        "value": "oatmeal",
+        "count": 13
+      },
+      {
+        "value": "oats",
+        "count": 6
+      },
+      {
+        "value": "pudding",
+        "count": 3
+      },
+      {
+        "value": "muesli",
+        "count": 2
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "forwarded",
+    "hidden": 27,
+    "players": 61,
+    "foundBigWord": 51,
+    "mostFound": [
+      {
+        "word": "forward",
+        "count": 57
+      },
+      {
+        "word": "forwarded",
+        "count": 51
+      },
+      {
+        "word": "ward",
+        "count": 50
+      },
+      {
+        "word": "word",
+        "count": 48
+      },
+      {
+        "word": "fore",
+        "count": 45
+      }
+    ],
+    "rarestFound": [
+      "redd",
+      "dowf",
+      "dewar",
+      "dado",
+      "defo"
+    ],
+    "differentWordsFound": 114
+  }
+}
