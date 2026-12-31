@@ -549,11 +549,11 @@
             "count": 2
           },
           {
-            "value": "eats",
+            "value": "line",
             "count": 1
           },
           {
-            "value": "boat",
+            "value": "load",
             "count": 1
           }
         ]
@@ -573,7 +573,7 @@
             "count": 3
           },
           {
-            "value": "ocean",
+            "value": "stare",
             "count": 2
           }
         ]
@@ -585,15 +585,15 @@
         "solved": 26,
         "openers": [
           {
-            "value": "reacts",
+            "value": "hearty",
             "count": 1
           },
           {
-            "value": "pearls",
+            "value": "presto",
             "count": 1
           },
           {
-            "value": "pointy",
+            "value": "appeal",
             "count": 1
           }
         ]
@@ -609,11 +609,11 @@
             "count": 2
           },
           {
-            "value": "reactor",
+            "value": "isolate",
             "count": 1
           },
           {
-            "value": "giraffe",
+            "value": "tractor",
             "count": 1
           }
         ]
@@ -629,11 +629,11 @@
             "count": 2
           },
           {
-            "value": "heartens",
+            "value": "planters",
             "count": 1
           },
           {
-            "value": "lodgings",
+            "value": "delivery",
             "count": 1
           }
         ]
@@ -649,11 +649,11 @@
             "count": 2
           },
           {
-            "value": "platonics",
+            "value": "landscape",
             "count": 1
           },
           {
-            "value": "available",
+            "value": "knowledge",
             "count": 1
           }
         ]
@@ -665,15 +665,15 @@
         "solved": 14,
         "openers": [
           {
-            "value": "ridgelines",
+            "value": "abdication",
             "count": 1
           },
           {
-            "value": "managerial",
+            "value": "university",
             "count": 1
           },
           {
-            "value": "chocolates",
+            "value": "connection",
             "count": 1
           }
         ]
@@ -705,7 +705,7 @@
         "count": 2
       },
       {
-        "value": "yellow",
+        "value": "chocolate",
         "count": 1
       }
     ],
@@ -727,7 +727,7 @@
         "count": 3
       },
       {
-        "value": "muesli",
+        "value": "quinoa",
         "count": 2
       }
     ]
@@ -760,11 +760,11 @@
       }
     ],
     "rarestFound": [
-      "redd",
-      "dowf",
       "dewar",
-      "dado",
-      "defo"
+      "eddo",
+      "frae",
+      "orra",
+      "deaw"
     ],
     "differentWordsFound": 114
   }
