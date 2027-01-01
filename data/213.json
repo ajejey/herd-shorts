@@ -1,0 +1,847 @@
+{
+  "day": 213,
+  "lastFinished": 213,
+  "guesstimate": [
+    {
+      "id": 270,
+      "question": "How many regular-season points did Michael Jordan score in his NBA career?",
+      "unit": "points",
+      "answer": 32292,
+      "fact": "He led the league in scoring a record 10 times.",
+      "players": 62,
+      "median": 2775,
+      "exact": 2,
+      "close": 6,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        27,
+        30,
+        45,
+        50,
+        125,
+        150,
+        180,
+        237,
+        250,
+        250,
+        298,
+        300,
+        500,
+        500,
+        700,
+        810,
+        898,
+        987,
+        987,
+        999,
+        1000,
+        1000,
+        1000,
+        1050,
+        1200,
+        1700,
+        1900,
+        2000,
+        2000,
+        2050,
+        3500,
+        3800,
+        3900,
+        4500,
+        5000,
+        5000,
+        5230,
+        6243,
+        6558,
+        7000,
+        10000,
+        10000,
+        12000,
+        15000,
+        15000,
+        18000,
+        21000,
+        23000,
+        25000,
+        29000,
+        30000,
+        32000,
+        32292,
+        32292,
+        33000,
+        35000,
+        40000,
+        45000,
+        50000,
+        66666,
+        300000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 317,
+      "question": "Roughly how many hot dogs do Americans eat over the Fourth of July holiday?",
+      "unit": "hot dogs",
+      "answer": 150000000,
+      "fact": "Laid end to end, they would stretch from Washington, D.C. to Los Angeles five times.",
+      "players": 58,
+      "median": 2500000,
+      "exact": 3,
+      "close": 3,
+      "closeRule": "within 10%",
+      "guesses": [
+        4,
+        4,
+        5,
+        30,
+        1000,
+        1111,
+        5000,
+        5600,
+        10000,
+        12000,
+        24000,
+        100000,
+        100000,
+        111111,
+        200000,
+        300000,
+        500000,
+        500000,
+        500000,
+        750000,
+        900000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1500000,
+        2000000,
+        2000000,
+        3000000,
+        3485924,
+        5000000,
+        10000000,
+        10000000,
+        10000000,
+        10000000,
+        11000000,
+        15000000,
+        25000000,
+        30000000,
+        30000000,
+        30000000,
+        32000000,
+        32000000,
+        50000000,
+        90000000,
+        100000000,
+        100000000,
+        100000000,
+        100000000,
+        120000000,
+        150000000,
+        150000000,
+        150000000,
+        300000000,
+        500000000,
+        1300000000,
+        3000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 50,
+      "question": "Roughly how many liters of blood are in an average adult body?",
+      "unit": "liters",
+      "answer": 5,
+      "fact": "Blood makes up about 7 to 8 percent of your body weight.",
+      "players": 57,
+      "median": 12,
+      "exact": 8,
+      "close": 8,
+      "closeRule": "within 10%",
+      "guesses": [
+        2,
+        2.178384,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        9,
+        9,
+        10,
+        10,
+        12,
+        12,
+        12,
+        13,
+        15,
+        15,
+        16,
+        16,
+        18,
+        20,
+        24,
+        28,
+        32,
+        40,
+        40,
+        45,
+        48,
+        50,
+        70,
+        70,
+        78,
+        80,
+        80,
+        82,
+        100,
+        100,
+        1000,
+        2001,
+        300000
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people buy on sale after Christmas.",
+    "answers": 569,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "clothes",
+        "count": 156,
+        "pct": 27
+      },
+      {
+        "shown": "Decorate",
+        "count": 75,
+        "pct": 13
+      },
+      {
+        "shown": "Electronics",
+        "count": 49,
+        "pct": 9
+      },
+      {
+        "shown": "candy",
+        "count": 37,
+        "pct": 7
+      },
+      {
+        "shown": "wrapping paper",
+        "count": 34,
+        "pct": 6
+      },
+      {
+        "shown": "Tv",
+        "count": 33,
+        "pct": 6
+      },
+      {
+        "shown": "chocolate",
+        "count": 21,
+        "pct": 4
+      },
+      {
+        "shown": "Tree",
+        "count": 15,
+        "pct": 3
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "groupchat",
+      "prompt": "Group chats?",
+      "a": "I live in them",
+      "b": "Muted, all of them",
+      "counts": [
+        83,
+        129
+      ],
+      "players": 212
+    },
+    {
+      "id": "speed",
+      "prompt": "Podcasts at…",
+      "a": "Normal speed",
+      "b": "2x speed",
+      "counts": [
+        139,
+        73
+      ],
+      "players": 212
+    },
+    {
+      "id": "ketchup",
+      "prompt": "Where does ketchup live?",
+      "a": "In the fridge",
+      "b": "In the cupboard",
+      "counts": [
+        181,
+        31
+      ],
+      "players": 212
+    },
+    {
+      "id": "armrest",
+      "prompt": "Middle seat gets both armrests?",
+      "a": "Yes, it’s only fair",
+      "b": "First come, first served",
+      "counts": [
+        84,
+        128
+      ],
+      "players": 212
+    },
+    {
+      "id": "hustle",
+      "prompt": "Hustle culture?",
+      "a": "Grind now, rest later",
+      "b": "Rest is productive",
+      "counts": [
+        80,
+        132
+      ],
+      "players": 212
+    },
+    {
+      "id": "naps",
+      "prompt": "Afternoon naps?",
+      "a": "Yes, bliss",
+      "b": "I’d never sleep tonight",
+      "counts": [
+        111,
+        101
+      ],
+      "players": 212
+    },
+    {
+      "id": "endings",
+      "prompt": "Movie endings?",
+      "a": "Happy",
+      "b": "Leave me wrecked",
+      "counts": [
+        124,
+        88
+      ],
+      "players": 212
+    }
+  ],
+  "doodle": {
+    "id": "5369250409611264",
+    "answer": "pig",
+    "key": "pig",
+    "lines": 12,
+    "strokes": [
+      [
+        128,
+        31,
+        109,
+        21,
+        70,
+        20,
+        45,
+        39,
+        12,
+        89,
+        1,
+        127,
+        2,
+        179,
+        12,
+        203,
+        36,
+        227,
+        69,
+        242,
+        120,
+        254,
+        152,
+        255,
+        161,
+        252,
+        183,
+        238,
+        197,
+        222,
+        233,
+        158,
+        241,
+        125,
+        241,
+        92,
+        232,
+        69,
+        216,
+        44,
+        192,
+        25,
+        156,
+        13,
+        125,
+        13,
+        117,
+        24
+      ],
+      [
+        93,
+        122,
+        130,
+        121
+      ],
+      [
+        97,
+        128,
+        90,
+        132,
+        87,
+        143,
+        86,
+        170,
+        102,
+        185,
+        125,
+        188,
+        141,
+        178,
+        147,
+        169,
+        152,
+        152,
+        152,
+        134,
+        147,
+        126,
+        139,
+        122,
+        128,
+        119,
+        121,
+        121
+      ],
+      [
+        104,
+        148,
+        102,
+        152,
+        104,
+        158,
+        107,
+        160,
+        110,
+        155,
+        110,
+        144,
+        106,
+        144
+      ],
+      [
+        137,
+        143,
+        122,
+        152,
+        120,
+        156,
+        126,
+        159,
+        136,
+        157,
+        147,
+        147,
+        136,
+        145
+      ],
+      [
+        90,
+        40,
+        79,
+        40,
+        65,
+        52,
+        61,
+        60,
+        62,
+        69,
+        75,
+        78,
+        93,
+        80,
+        104,
+        76,
+        114,
+        66,
+        116,
+        49,
+        113,
+        41,
+        97,
+        35,
+        91,
+        36,
+        89,
+        43
+      ],
+      [
+        190,
+        40,
+        179,
+        40,
+        167,
+        46,
+        152,
+        62,
+        150,
+        81,
+        160,
+        90,
+        168,
+        91,
+        182,
+        88,
+        196,
+        73,
+        196,
+        57,
+        178,
+        40
+      ],
+      [
+        180,
+        70,
+        182,
+        68
+      ],
+      [
+        85,
+        63,
+        89,
+        54
+      ],
+      [
+        112,
+        231,
+        139,
+        231,
+        148,
+        228,
+        167,
+        211,
+        175,
+        195
+      ],
+      [
+        200,
+        27,
+        225,
+        0,
+        238,
+        0,
+        245,
+        5,
+        248,
+        16,
+        245,
+        32,
+        234,
+        47,
+        219,
+        59
+      ],
+      [
+        36,
+        59,
+        37,
+        41,
+        29,
+        31,
+        6,
+        29,
+        1,
+        37,
+        1,
+        61,
+        11,
+        70,
+        31,
+        81
+      ]
+    ],
+    "players": 95,
+    "finished": 86,
+    "got": 85,
+    "gotByLine": [
+      0,
+      2,
+      1,
+      19,
+      28,
+      9,
+      14,
+      4,
+      1,
+      4,
+      2,
+      1
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 54,
+    "finished": 31,
+    "climbedAll": 16,
+    "rungs": [
+      {
+        "word": "upon",
+        "letters": 4,
+        "reached": 54,
+        "solved": 38,
+        "openers": [
+          {
+            "value": "read",
+            "count": 2
+          },
+          {
+            "value": "game",
+            "count": 2
+          },
+          {
+            "value": "star",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "chess",
+        "letters": 5,
+        "reached": 38,
+        "solved": 34,
+        "openers": [
+          {
+            "value": "stare",
+            "count": 5
+          },
+          {
+            "value": "adieu",
+            "count": 3
+          },
+          {
+            "value": "audio",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "entire",
+        "letters": 6,
+        "reached": 33,
+        "solved": 26,
+        "openers": [
+          {
+            "value": "charms",
+            "count": 2
+          },
+          {
+            "value": "lovers",
+            "count": 2
+          },
+          {
+            "value": "fences",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "program",
+        "letters": 7,
+        "reached": 26,
+        "solved": 24,
+        "openers": [
+          {
+            "value": "roasted",
+            "count": 1
+          },
+          {
+            "value": "tuesday",
+            "count": 1
+          },
+          {
+            "value": "thunder",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "downhill",
+        "letters": 8,
+        "reached": 22,
+        "solved": 18,
+        "openers": [
+          {
+            "value": "financed",
+            "count": 1
+          },
+          {
+            "value": "monetary",
+            "count": 1
+          },
+          {
+            "value": "moribund",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "lethargic",
+        "letters": 9,
+        "reached": 18,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "mountains",
+            "count": 3
+          },
+          {
+            "value": "automated",
+            "count": 1
+          },
+          {
+            "value": "champions",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "intertwine",
+        "letters": 10,
+        "reached": 16,
+        "solved": 16,
+        "openers": [
+          {
+            "value": "domination",
+            "count": 1
+          },
+          {
+            "value": "lavatories",
+            "count": 1
+          },
+          {
+            "value": "managerial",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "possum",
+    "players": 59,
+    "found": 28,
+    "gaveUp": 20,
+    "medianGuesses": 37,
+    "fewestGuesses": 9,
+    "firstGuesses": [
+      {
+        "value": "cat",
+        "count": 3
+      },
+      {
+        "value": "hot",
+        "count": 2
+      },
+      {
+        "value": "snake",
+        "count": 2
+      },
+      {
+        "value": "party",
+        "count": 2
+      },
+      {
+        "value": "person",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "fur",
+        "count": 14
+      },
+      {
+        "value": "raccoon",
+        "count": 14
+      },
+      {
+        "value": "rabbit",
+        "count": 13
+      },
+      {
+        "value": "squirrel",
+        "count": 12
+      },
+      {
+        "value": "opossum",
+        "count": 7
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "disgusted",
+    "hidden": 40,
+    "players": 59,
+    "foundBigWord": 54,
+    "mostFound": [
+      {
+        "word": "disgusted",
+        "count": 54
+      },
+      {
+        "word": "gust",
+        "count": 46
+      },
+      {
+        "word": "disgust",
+        "count": 43
+      },
+      {
+        "word": "dust",
+        "count": 43
+      },
+      {
+        "word": "site",
+        "count": 42
+      }
+    ],
+    "rarestFound": [
+      "degus",
+      "tiges",
+      "tegus",
+      "studdie",
+      "studdies"
+    ],
+    "differentWordsFound": 144
+  }
+}
