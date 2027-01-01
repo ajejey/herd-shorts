@@ -621,15 +621,15 @@
         "solved": 38,
         "openers": [
           {
-            "value": "read",
-            "count": 2
-          },
-          {
-            "value": "game",
-            "count": 2
-          },
-          {
             "value": "star",
+            "count": 2
+          },
+          {
+            "value": "food",
+            "count": 2
+          },
+          {
+            "value": "read",
             "count": 2
           }
         ]
@@ -669,7 +669,7 @@
             "count": 2
           },
           {
-            "value": "fences",
+            "value": "sinter",
             "count": 1
           }
         ]
@@ -681,15 +681,15 @@
         "solved": 24,
         "openers": [
           {
-            "value": "roasted",
-            "count": 1
-          },
-          {
             "value": "tuesday",
             "count": 1
           },
           {
-            "value": "thunder",
+            "value": "variety",
+            "count": 1
+          },
+          {
+            "value": "roasted",
             "count": 1
           }
         ]
@@ -705,11 +705,11 @@
             "count": 1
           },
           {
-            "value": "monetary",
+            "value": "stearing",
             "count": 1
           },
           {
-            "value": "moribund",
+            "value": "managers",
             "count": 1
           }
         ]
@@ -741,7 +741,7 @@
         "solved": 16,
         "openers": [
           {
-            "value": "domination",
+            "value": "managerial",
             "count": 1
           },
           {
@@ -749,7 +749,7 @@
             "count": 1
           },
           {
-            "value": "managerial",
+            "value": "domination",
             "count": 1
           }
         ]
@@ -769,7 +769,7 @@
         "count": 3
       },
       {
-        "value": "hot",
+        "value": "person",
         "count": 2
       },
       {
@@ -777,21 +777,21 @@
         "count": 2
       },
       {
-        "value": "party",
+        "value": "dog",
         "count": 2
       },
       {
-        "value": "person",
+        "value": "party",
         "count": 2
       }
     ],
     "closeCalls": [
       {
-        "value": "fur",
+        "value": "raccoon",
         "count": 14
       },
       {
-        "value": "raccoon",
+        "value": "fur",
         "count": 14
       },
       {
@@ -836,11 +836,11 @@
       }
     ],
     "rarestFound": [
-      "degus",
-      "tiges",
+      "tuis",
       "tegus",
-      "studdie",
-      "studdies"
+      "seis",
+      "sudd",
+      "degus"
     ],
     "differentWordsFound": 144
   }
