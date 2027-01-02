@@ -468,7 +468,7 @@
             "count": 2
           },
           {
-            "value": "real",
+            "value": "idea",
             "count": 2
           }
         ]
@@ -484,11 +484,11 @@
             "count": 3
           },
           {
-            "value": "audio",
+            "value": "stare",
             "count": 2
           },
           {
-            "value": "rates",
+            "value": "crane",
             "count": 2
           }
         ]
@@ -524,11 +524,11 @@
             "count": 2
           },
           {
-            "value": "traitor",
+            "value": "claimed",
             "count": 1
           },
           {
-            "value": "clunker",
+            "value": "pleased",
             "count": 1
           }
         ]
@@ -540,15 +540,15 @@
         "solved": 15,
         "openers": [
           {
-            "value": "pheasant",
+            "value": "smartest",
             "count": 1
           },
           {
-            "value": "argument",
+            "value": "pointers",
             "count": 1
           },
           {
-            "value": "straight",
+            "value": "tracheas",
             "count": 1
           }
         ]
@@ -564,11 +564,11 @@
             "count": 2
           },
           {
-            "value": "adventure",
+            "value": "daughters",
             "count": 1
           },
           {
-            "value": "mangroves",
+            "value": "enlarging",
             "count": 1
           }
         ]
@@ -584,11 +584,11 @@
             "count": 2
           },
           {
-            "value": "thoughtful",
+            "value": "chameleons",
             "count": 1
           },
           {
-            "value": "compulsive",
+            "value": "fraudulent",
             "count": 1
           }
         ]
@@ -608,19 +608,19 @@
         "count": 3
       },
       {
-        "value": "food",
-        "count": 2
-      },
-      {
-        "value": "ocean",
-        "count": 2
-      },
-      {
         "value": "water",
         "count": 2
       },
       {
         "value": "person",
+        "count": 2
+      },
+      {
+        "value": "music",
+        "count": 2
+      },
+      {
+        "value": "ocean",
         "count": 2
       }
     ],
@@ -634,7 +634,7 @@
         "count": 7
       },
       {
-        "value": "bedtime",
+        "value": "asleep",
         "count": 5
       },
       {
@@ -642,7 +642,7 @@
         "count": 5
       },
       {
-        "value": "asleep",
+        "value": "bedtime",
         "count": 5
       }
     ]
@@ -666,20 +666,20 @@
         "count": 44
       },
       {
-        "word": "cost",
+        "word": "most",
         "count": 38
       },
       {
-        "word": "most",
+        "word": "cost",
         "count": 38
       }
     ],
     "rarestFound": [
-      "conus",
-      "incus",
-      "nous",
       "tuis",
-      "miscut"
+      "mucins",
+      "coniums",
+      "nutso",
+      "outsin"
     ],
     "differentWordsFound": 149
   }
