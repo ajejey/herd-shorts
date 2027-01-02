@@ -1,0 +1,686 @@
+{
+  "day": 214,
+  "lastFinished": 214,
+  "guesstimate": [
+    {
+      "id": 142,
+      "question": "How many constellations do astronomers officially recognize?",
+      "unit": "constellations",
+      "answer": 88,
+      "fact": "The International Astronomical Union adopted the official list in 1922.",
+      "players": 57,
+      "median": 1000,
+      "exact": 1,
+      "close": 2,
+      "closeRule": "within 10%",
+      "guesses": [
+        8,
+        10,
+        12,
+        12,
+        16,
+        25,
+        29,
+        36,
+        58,
+        63,
+        67,
+        75,
+        80,
+        88,
+        100,
+        100,
+        100,
+        108,
+        112,
+        150,
+        350,
+        350,
+        400,
+        412,
+        450,
+        500,
+        803,
+        1000,
+        1000,
+        1021,
+        1200,
+        1200,
+        1500,
+        2000,
+        2000,
+        2000,
+        3000,
+        3270,
+        4000,
+        5200,
+        7000,
+        8247,
+        9000,
+        10279,
+        22000,
+        100000,
+        100000,
+        1000000,
+        1000000,
+        1000000,
+        5000000,
+        5000000,
+        10000000,
+        94646462.25,
+        160000000,
+        250000000,
+        1000000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 56,
+      "question": "How many chromosomes are in a typical human cell?",
+      "unit": "chromosomes",
+      "answer": 46,
+      "fact": "They come in 23 pairs, one set from each parent.",
+      "players": 56,
+      "median": 29.5,
+      "exact": 12,
+      "close": 13,
+      "closeRule": "within 10%",
+      "guesses": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        4,
+        10,
+        12,
+        16,
+        21,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        24,
+        26,
+        26,
+        28,
+        31,
+        32,
+        32,
+        32,
+        36,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        46,
+        48,
+        64,
+        102,
+        251,
+        298,
+        1500,
+        10000,
+        22000,
+        100000,
+        104075,
+        1000000
+      ],
+      "sampled": false
+    },
+    {
+      "id": 110,
+      "question": "How old was Tish, the oldest goldfish on record, in years?",
+      "unit": "years",
+      "answer": 43,
+      "fact": "He was won at a fairground stall in England in 1956.",
+      "players": 55,
+      "median": 33,
+      "exact": 1,
+      "close": 7,
+      "closeRule": "within 10%",
+      "guesses": [
+        5,
+        9,
+        10,
+        10,
+        12,
+        12,
+        12,
+        14,
+        14,
+        15,
+        15,
+        16,
+        17,
+        18,
+        18,
+        18,
+        20,
+        20,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        31,
+        32,
+        33,
+        35,
+        36,
+        36,
+        37,
+        39,
+        39,
+        42,
+        43,
+        45,
+        45,
+        46,
+        50,
+        54,
+        55,
+        67,
+        70,
+        76,
+        76,
+        80,
+        85,
+        116,
+        117,
+        120,
+        125,
+        150,
+        234,
+        500
+      ],
+      "sampled": false
+    }
+  ],
+  "topAnswers": {
+    "question": "Name something people wear to a New Year's Eve party.",
+    "answers": 476,
+    "survey": true,
+    "tiles": [
+      {
+        "shown": "Dress",
+        "count": 122,
+        "pct": 26
+      },
+      {
+        "shown": "Hat",
+        "count": 97,
+        "pct": 20
+      },
+      {
+        "shown": "Sparkles",
+        "count": 47,
+        "pct": 10
+      },
+      {
+        "shown": "Glasses",
+        "count": 45,
+        "pct": 9
+      },
+      {
+        "shown": "clothes",
+        "count": 20,
+        "pct": 4
+      },
+      {
+        "shown": "suit",
+        "count": 11,
+        "pct": 2
+      },
+      {
+        "shown": "Sequins",
+        "count": 10,
+        "pct": 2
+      }
+    ]
+  },
+  "hotTakes": [
+    {
+      "id": "fries",
+      "prompt": "Dip your fries in…",
+      "a": "Ketchup",
+      "b": "Mayo",
+      "counts": [
+        165,
+        49
+      ],
+      "players": 214
+    },
+    {
+      "id": "driver",
+      "prompt": "On a long drive you’d rather…",
+      "a": "Drive",
+      "b": "Be the DJ",
+      "counts": [
+        82,
+        132
+      ],
+      "players": 214
+    },
+    {
+      "id": "darkmode",
+      "prompt": "Dark mode?",
+      "a": "Always",
+      "b": "Light mode",
+      "counts": [
+        147,
+        67
+      ],
+      "players": 214
+    },
+    {
+      "id": "dogcat",
+      "prompt": "Dog person or cat person?",
+      "a": "Dog",
+      "b": "Cat",
+      "counts": [
+        105,
+        109
+      ],
+      "players": 214
+    },
+    {
+      "id": "oldmusic",
+      "prompt": "Your music?",
+      "a": "Old favorites",
+      "b": "Whatever’s new",
+      "counts": [
+        145,
+        69
+      ],
+      "players": 214
+    },
+    {
+      "id": "subscriptions",
+      "prompt": "Your subscriptions?",
+      "a": "Cancel them all",
+      "b": "Keep them all",
+      "counts": [
+        110,
+        104
+      ],
+      "players": 214
+    },
+    {
+      "id": "heating",
+      "prompt": "Turn the heating on…",
+      "a": "The first chilly day",
+      "b": "Sweater first",
+      "counts": [
+        84,
+        130
+      ],
+      "players": 214
+    }
+  ],
+  "doodle": {
+    "id": "6449711240183808",
+    "answer": "dresser",
+    "key": "dresser",
+    "lines": 5,
+    "strokes": [
+      [
+        6,
+        7,
+        3,
+        79,
+        5,
+        102,
+        0,
+        133,
+        2,
+        143,
+        23,
+        138,
+        242,
+        138,
+        252,
+        102,
+        255,
+        68,
+        240,
+        5,
+        231,
+        0,
+        3,
+        0
+      ],
+      [
+        29,
+        18,
+        26,
+        46,
+        30,
+        51,
+        233,
+        51,
+        228,
+        16,
+        224,
+        12,
+        38,
+        14
+      ],
+      [
+        140,
+        29,
+        136,
+        32,
+        147,
+        34,
+        148,
+        31,
+        142,
+        29
+      ],
+      [
+        31,
+        68,
+        36,
+        85,
+        49,
+        89,
+        234,
+        89,
+        236,
+        83,
+        230,
+        72,
+        220,
+        66,
+        35,
+        66
+      ],
+      [
+        35,
+        105,
+        42,
+        118,
+        70,
+        128,
+        199,
+        125,
+        223,
+        119,
+        231,
+        113,
+        224,
+        108,
+        211,
+        106,
+        65,
+        106
+      ]
+    ],
+    "players": 84,
+    "finished": 75,
+    "got": 65,
+    "gotByLine": [
+      1,
+      1,
+      5,
+      28,
+      30
+    ],
+    "credit": "Doodles from Quick, Draw! by Google, CC BY 4.0"
+  },
+  "wordClimb": {
+    "players": 47,
+    "finished": 26,
+    "climbedAll": 12,
+    "rungs": [
+      {
+        "word": "wren",
+        "letters": 4,
+        "reached": 47,
+        "solved": 34,
+        "openers": [
+          {
+            "value": "star",
+            "count": 4
+          },
+          {
+            "value": "rise",
+            "count": 2
+          },
+          {
+            "value": "real",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "claim",
+        "letters": 5,
+        "reached": 33,
+        "solved": 31,
+        "openers": [
+          {
+            "value": "plate",
+            "count": 3
+          },
+          {
+            "value": "audio",
+            "count": 2
+          },
+          {
+            "value": "rates",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "word": "sphere",
+        "letters": 6,
+        "reached": 31,
+        "solved": 22,
+        "openers": [
+          {
+            "value": "string",
+            "count": 2
+          },
+          {
+            "value": "audios",
+            "count": 2
+          },
+          {
+            "value": "trades",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "fragile",
+        "letters": 7,
+        "reached": 21,
+        "solved": 20,
+        "openers": [
+          {
+            "value": "roasted",
+            "count": 2
+          },
+          {
+            "value": "traitor",
+            "count": 1
+          },
+          {
+            "value": "clunker",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "honorary",
+        "letters": 8,
+        "reached": 19,
+        "solved": 15,
+        "openers": [
+          {
+            "value": "pheasant",
+            "count": 1
+          },
+          {
+            "value": "argument",
+            "count": 1
+          },
+          {
+            "value": "straight",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "recession",
+        "letters": 9,
+        "reached": 14,
+        "solved": 12,
+        "openers": [
+          {
+            "value": "brightest",
+            "count": 2
+          },
+          {
+            "value": "adventure",
+            "count": 1
+          },
+          {
+            "value": "mangroves",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "word": "apostrophe",
+        "letters": 10,
+        "reached": 12,
+        "solved": 12,
+        "openers": [
+          {
+            "value": "recessions",
+            "count": 2
+          },
+          {
+            "value": "thoughtful",
+            "count": 1
+          },
+          {
+            "value": "compulsive",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "secretWord": {
+    "word": "nap",
+    "players": 53,
+    "found": 27,
+    "gaveUp": 12,
+    "medianGuesses": 33,
+    "fewestGuesses": 15,
+    "firstGuesses": [
+      {
+        "value": "house",
+        "count": 3
+      },
+      {
+        "value": "food",
+        "count": 2
+      },
+      {
+        "value": "ocean",
+        "count": 2
+      },
+      {
+        "value": "water",
+        "count": 2
+      },
+      {
+        "value": "person",
+        "count": 2
+      }
+    ],
+    "closeCalls": [
+      {
+        "value": "sleep",
+        "count": 23
+      },
+      {
+        "value": "sleeping",
+        "count": 7
+      },
+      {
+        "value": "bedtime",
+        "count": 5
+      },
+      {
+        "value": "awake",
+        "count": 5
+      },
+      {
+        "value": "asleep",
+        "count": 5
+      }
+    ]
+  },
+  "wordsFrom": {
+    "word": "communist",
+    "hidden": 34,
+    "players": 57,
+    "foundBigWord": 53,
+    "mostFound": [
+      {
+        "word": "communist",
+        "count": 53
+      },
+      {
+        "word": "mist",
+        "count": 47
+      },
+      {
+        "word": "must",
+        "count": 44
+      },
+      {
+        "word": "cost",
+        "count": 38
+      },
+      {
+        "word": "most",
+        "count": 38
+      }
+    ],
+    "rarestFound": [
+      "conus",
+      "incus",
+      "nous",
+      "tuis",
+      "miscut"
+    ],
+    "differentWordsFound": 149
+  }
+}
